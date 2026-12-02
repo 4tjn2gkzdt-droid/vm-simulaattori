@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Valtiovarainministeriö-simulaattori</title>
+<title>Valtiovarainministerisimulaattori</title>
 <meta name="description" content="Olet valtiovarainministeri. Tee Suomen budjetti valtiovarainministeriön omilla luvuilla ja katso, mihin velka päätyy.">
-<meta property="og:title" content="Valtiovarainministeriö-simulaattori">
+<meta property="og:title" content="Valtiovarainministerisimulaattori">
 <meta property="og:description" content="Tee Suomen budjetti VM:n omilla luvuilla. Mitä halutaan, mihin on varaa?">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,7 +186,14 @@ a{color:var(--accent)}
 .scene h2{overflow-wrap:anywhere;font-size:clamp(2.1rem,10.5vw,4.2rem);font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:.95;animation:titlein .5s .15s ease-out both}
 .scene p{font-size:1.08rem;max-width:40ch;animation:titlein .5s .45s ease-out both}
 .scene .btn{align-self:flex-start;background:#f3f5f7;color:#0b1422;border-color:#f3f5f7;animation:titlein .4s .8s ease-out both}
-.sc-icon{width:96px;height:96px;animation:titlein .5s ease-out both}
+.sc-icon{width:100%;max-width:360px;animation:titlein .5s ease-out both}.sc-icon svg{display:block;width:100%;height:auto}
+.sc-icon .breath{animation:bob 3.2s ease-in-out infinite}
+.sc-icon .eyes{transform-origin:58px 61px;animation:eyeblink 4s infinite}
+@keyframes eyeblink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.1)}}
+table.pay{width:100%;border-collapse:collapse;font-size:.82rem;font-variant-numeric:tabular-nums}
+table.pay th,table.pay td{padding:4px 0;border-bottom:1px solid var(--rule);text-align:left}table.pay .r{text-align:right}
+table.pay th{font-weight:500;color:var(--muted);font-size:.74rem}
+.paybox{gap:6px}
 .sc-icon .bob{animation:bob 1.6s ease-in-out infinite}
 .sc-icon .st{animation:steam 1.8s ease-in-out infinite}.sc-icon .s2{animation-delay:.3s}.sc-icon .s3{animation-delay:.6s}
 .sc-icon .sl{animation:slide 2.2s ease-in-out infinite}
@@ -229,7 +236,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 
 <main class="wrap">
   <section class="intro" id="intro">
-    <span class="eyebrow">Valtiovarainministeriö-simulaattori</span>
+    <span class="eyebrow">Valtiovarainministerisimulaattori</span>
     <span class="eyebrow" style="color:var(--accent,inherit)">Toimeksianto</span>
     <h2>Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.</h2>
     <p class="lede">Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.</p>
@@ -239,7 +246,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
   </section>
   <header style="padding-top:22px;display:flex;flex-direction:column;gap:6px">
     <span class="eyebrow">Prototyyppi 6 · 10 aihetta · 61 korttia · tiedot 3.12.2026</span>
-    <h1>Valtiovarainministeriö-simulaattori</h1>
+    <h1 style="overflow-wrap:anywhere;font-size:clamp(1.45rem,6.6vw,2.4rem)">Valtiovarain&shy;ministeri&shy;simulaattori</h1>
   </header>
 
   <nav class="steps" id="steps" aria-label="Pelin vaiheet"></nav>
@@ -396,7 +403,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
     <p>Peli ei ole valtiovarainministeriön tuottama eikä ota kantaa siihen, mitä pitäisi valita. Apurit ovat keksittyjä hahmoja.</p>
   </footer>
 </main>
-<div class="scene" id="scene" hidden><div class="scene-in"><svg id="scIcon" class="sc-icon" viewBox="0 0 96 96" aria-hidden="true"></svg><span class="stamp" id="scStamp"></span><div class="bar"></div><h2 id="scTitle"></h2><p id="scText"></p><button class="btn" type="button" id="scBtn">Jatka</button></div></div>
+<div class="scene" id="scene" hidden><div class="scene-in"><div id="scIcon" class="sc-icon"></div><span class="stamp" id="scStamp"></span><div class="bar"></div><h2 id="scTitle"></h2><p id="scText"></p><button class="btn" type="button" id="scBtn">Jatka</button></div></div>
 
 <script src="data.js"></script>
 <script>
@@ -501,6 +508,14 @@ function renderHud(){
 }
 function confHTML(c){ const n=4-c.conf; return `<span class="conf c${c.conf}"><span class="dots">${[1,2,3].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>${c.src==='own'?'Oma valinta':CONF[c.conf]}</span>`; }
 function empTxt(e){ const f=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toString().replace(/\B(?=(\d{3})+$)/g,' '); return e[0]===e[1]?f(e[0]):f(e[0])+' … '+f(e[1]); }
+function taxable(m){ return Math.max(0, m*12.5*0.91-750); }
+function scaleTax(x,f){ let t=0; for(const [lo,base,r] of SCALE27){ if(x>=lo*f) t=base*f+(x-lo*f)*r; } return t; }
+function payHTML(p){
+  const eur=n=>(n>0?'+':'')+Math.round(n).toString().replace('-','−')+' €';
+  const row=m=>{ const x=taxable(m); const dy = p.k==='pp' ? x*p.v/100 : scaleTax(x,1)-scaleTax(x,1+p.v/100); return `<tr><td>${m.toString().replace(/\B(?=(\d{3})+$)/g,' ')} €/kk</td><td class="r">${eur(dy/12)}</td><td class="r">${eur(dy)}</td></tr>`; };
+  const note = p.k==='pp' ? 'Jokainen asteikon prosentti nousee yhdellä.' : `Oletus: tulorajoja olisi muuten nostettu ${String(p.v).replace('.',',')} %. Mukana on vain asteikon vaikutus; työtulo- ja perusvähennyksen tarkistuksen jääminen pois kiristää verotusta tämän lisäksi.`;
+  return `<div class="rel paybox"><span class="cap" style="color:var(--ink)"><b>Esimerkki: palkansaajan vero kasvaa</b></span><table class="pay"><thead><tr><th>Bruttopalkka</th><th class="r">/ kk</th><th class="r">/ vuosi</th></tr></thead><tbody>${PAYS.map(row).join('')}</tbody></table><span class="cap"><span class="tag calc">Pelin laskelma</span> ${note} Laskettu vuoden 2027 tuloveroasteikolla; vuosiansio 12,5 kuukauden palkka, josta vähennetty noin 9 % vakuutusmaksuja ja 750 € tulonhankkimisvähennys.</span></div>`;
+}
 function cardHTML(c,topic){
   const on=S.picked.has(c.id); const cls=c.full>0||c.y1>0?'gain':c.full<0?'cost':'zero'; const hasF=!!(c.ffull||c.fy1);
   const amt = c.full===0&&c.y1===0 ? (c.long?'0 € vuoteen 2031':'±0 €') : (c.y1!==c.full ? `2028: ${fmtM(c.y1)} · 2031: ${fmtM(c.full)}` : fmtM(c.full)+' / v');
@@ -511,6 +526,7 @@ function cardHTML(c,topic){
     <div class="card-top"><h3>${c.t}</h3><span class="amt ${cls}">${amt}</span></div>
     ${c.full!==0?`<div class="rel"><div class="track"><div class="fill ${c.full<0?'neg':''}" style="width:${Math.min(100,share*100)}%"></div></div><span class="cap">${c.full<0?'Kasvattaa tarvetta':'Kattaa'} ${pct(share)} vaalikauden tavoitteesta${lo!==hi?` · haarukka ${fmtB(lo,2)}–${fmtB(hi,2)} mrd €`:''}</span></div>`:''}
     ${hasF?`<div class="rel"><span class="amt gain" style="align-self:flex-start">Rahastoihin 2031: ${fmtM(c.ffull)}</span><span class="cap">Yllä oleva luku on vaikutus valtioon ja kuntiin. Rahastojen säästö lasketaan mukaan vain, jos se kanavoidaan valtiolle.</span></div>`:''}
+    ${c.pay?payHTML(c.pay):''}
     ${c.long?`<div class="rel"><span class="cap"><b>Pitkä aikaväli:</b> ${c.long}</span></div>`:''}
     ${c.emp?`<span class="emp">VM:n suuntaa-antava työllisyysarvio: ${empTxt(c.emp)} henkilötyövuotta. Ei mukana euroluvussa.</span>`:''}
     <div class="tags">${confHTML(c)}<span class="tag ${SRC[c.src][0]}">${SRC[c.src][1]}</span>${hasF?'<span class="tag fund">Säästö syntyy rahastoon</span>':''}${c.group?'<span class="tag">Vaihtoehtoinen toisen indeksikortin kanssa</span>':''}</div>
@@ -614,6 +630,20 @@ function render(){
 }
 const W='stroke="#f3f5f7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"';
 const steam='<path class="st s1" d="M36 30c-4-5 4-8 0-13" '+W+'/><path class="st s2" d="M48 30c-4-5 4-8 0-13" '+W+'/><path class="st s3" d="M60 30c-4-5 4-8 0-13" '+W+'/>';
+const MIN = (mood)=>'<g class="breath"><path d="M34 132V104c0-12 10-20 24-20s24 8 24 20v28" '+W+'/><path d="M58 86l-6 10 6 26 6-26z" fill="#7fa8ee"/><circle cx="58" cy="60" r="19" '+W+'/><path d="M40 54c4-12 30-14 36-2" '+W+'/><g class="eyes"><circle cx="51" cy="61" r="2.2" fill="#f3f5f7"/><circle cx="65" cy="61" r="2.2" fill="#f3f5f7"/></g>'+(mood==='bad'?'<path d="M51 72c4-4 10-4 14 0" '+W+'/><path class="drop" d="M82 44c3 5 3 8 0 9s-3-4 0-9z" fill="#7fa8ee"/>':mood==='hm'?'<path d="M52 71h12" '+W+'/><path d="M47 53l8 2M69 53l-8 2" '+W+'/>':'<path d="M51 69c4 4 10 4 14 0" '+W+'/>')+'</g>';
+const EXTRA = {
+ ansio:'<path class="bob" d="M250 20h40v26h-40zM256 28h28M256 36h20" '+W+'/>',
+ kulutus:'<text class="blink" x="268" y="40" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="15" fill="#7fa8ee">13,70</text>',
+ paaoma:'<path class="st s1" d="M276 34c6-4 12-4 18 0M270 44c10-6 20-6 30 0" '+W+'/>',
+ elake:'<path d="M132 30h22M143 20v20" stroke="#7fa8ee" stroke-width="3" stroke-linecap="round" class="blink"/>',
+ sote:'<g class="bob"><circle cx="270" cy="96" r="7" '+W+'/><path d="M260 132v-18c0-6 20-6 20 0v18" '+W+'/></g><g><circle cx="296" cy="100" r="6" '+W+'/><path d="M288 132v-16c0-5 16-5 16 0v16" '+W+'/></g>',
+ hallinto:'<path class="sl" d="M262 118h34v14h-34zM268 118v-8h22v8" '+W+'/>',
+ hext:'<path d="M270 22a14 14 0 1 0 14 18 11 11 0 0 1-14-18z" '+W+'/><text class="st s1" x="120" y="40" font-family="IBM Plex Mono,monospace" font-size="16" fill="#9aa9bc">z</text><text class="st s2" x="132" y="28" font-family="IBM Plex Mono,monospace" font-size="20" fill="#9aa9bc">z</text>',
+ hbad:'<g class="st s1"><path d="M250 20l6 8M276 14v10M300 22l-6 8" stroke="#7fa8ee" stroke-width="3" stroke-linecap="round"/></g><g class="st s3"><path d="M240 44l8 2M306 46l-8 2" stroke="#f3f5f7" stroke-width="3" stroke-linecap="round"/></g>',
+ call:'<path class="st s2" d="M118 60c8-6 8-14 0-20M128 68c14-10 14-26 0-36" '+W+'/>'
+};
+function stage(key,s){ const mood = key==='hext'||key==='hbad' ? 'bad' : key==='elake'||key==='sote'||key==='hallinto' ? 'hm' : 'ok';
+  return '<svg viewBox="0 0 320 150" role="img" aria-label="Piirros: ministeri ja '+s.title.toLowerCase()+'"><path d="M8 132h304" '+W+'/><path d="M150 132v-22h130v22" stroke="#9aa9bc" stroke-width="3" fill="none" stroke-linejoin="round"/>'+MIN(mood)+'<g transform="translate(166,2) scale(1.12)">'+(ICONS[s.icon]||'').replace(/<path d="M(10 82h76|22 84h44|34 82h28)"[^>]*\/>/,'')+'</g>'+(EXTRA[key]||'')+'</svg>'; }
 const ICONS = {
  stack:'<g class="bob"><rect x="26" y="22" width="44" height="12" '+W+'/><rect x="22" y="38" width="44" height="12" '+W+'/><rect x="28" y="54" width="44" height="12" '+W+'/></g><path d="M10 82h76" '+W+'/>',
  bun:'<g class="bob"><ellipse cx="48" cy="56" rx="30" ry="18" '+W+'/><path d="M30 56c6-12 30-12 36 0M40 58c4-6 12-6 16 0" '+W+'/></g><path d="M10 82h76" '+W+'/>',
@@ -629,7 +659,7 @@ const ICONS = {
 function scene(key,then){
   if(!S.scenes||(S.seen[key]&&key[0]!=='h')) return then();
   S.seen[key]=1; const s=SCENES[key];
-  $('scIcon').innerHTML=ICONS[s.icon]||''; $('scStamp').textContent=s.stamp; $('scTitle').textContent=s.title; $('scText').textContent=s.text;
+  $('scIcon').innerHTML=stage(key,s); $('scStamp').textContent=s.stamp; $('scTitle').textContent=s.title; $('scText').textContent=s.text;
   $('scene').hidden=false; $('scBtn').onclick=()=>{ $('scene').hidden=true; then(); }; $('scBtn').focus();
 }
 function go(n){
@@ -702,7 +732,7 @@ function reportHTML(){
   const {z,p,b,rows,name,date}=reportData();
   const tr=rows.map(c=>`<tr><td><b>${esc(c.t)}</b><br><small>${esc(c.topic.name)} · ${esc(CONF[c.conf])}${c.ffull?(S.kanav?' · rahastosäästö kanavoitu mukaan':' · rahastosäästö '+esc(fmtM(c.ffull))+' ei summassa'):''}${c.emp?' · VM:n työllisyysarvio '+esc(empTxt(c.emp))+' htv':''}<br>${esc(c.talous)}<br><i>Lähde: ${esc(c.lahde)}</i></small></td><td class="r">${esc(tM(c.y1+(S.kanav?(c.fy1||0):0)))}</td><td class="r">${esc(tM(c.full+(S.kanav?(c.ffull||0):0)))}</td></tr>`).join('');
   return `<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minun valintani valtiovarainministerinä</title><style>body{font:16px/1.5 system-ui,sans-serif;color:#12233b;max-width:760px;margin:0 auto;padding:24px}h1{font-size:2rem;line-height:1.1;border-top:8px solid #1f4fa3;padding-top:16px}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #d5dbe3;padding:8px 4px;text-align:left;vertical-align:top}.r{text-align:right;white-space:nowrap;font-family:ui-monospace,monospace}small{color:#5b6b80}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.k div{border:1px solid #d5dbe3;border-radius:8px;padding:12px}.k b{display:block;font-size:1.5rem;font-family:ui-monospace,monospace}.n{background:#f6ecd2;border-left:4px solid #8a6100;padding:10px 12px;font-size:.9rem}</style></head><body>
-<p><small>Valtiovarainministeriö-simulaattori · ${esc(date)}</small></p><h1>Minun valintani valtiovarainministerinä</h1>${name?`<p><b>${esc(name)}</b></p>`:''}
+<p><small>Valtiovarainministerisimulaattori · ${esc(date)}</small></p><h1>Minun valintani valtiovarainministerinä</h1>${name?`<p><b>${esc(name)}</b></p>`:''}
 <div class="k"><div>Sopeutus vuoteen 2031<b>${esc(fmtB(z.full))} mrd €</b><small>tavoite ${esc(fmtB(S.target))} mrd € · haarukka ${esc(fmtB(z.lo))}–${esc(fmtB(z.hi))}</small></div><div>Valtionvelka 2037<b>${esc(pct(p[10].ratio))}</b><small>BKT:sta · ilman toimia ${esc(pct(b[10].ratio))}</small></div><div>Tulot / menot<b>${esc(tM(z.tax))} / ${esc(tM(z.spend))}</b><small>milj. € vuoden 2031 tasossa</small></div><div>Alijäämä 2031<b>${esc(fmtB(p[4].deficit))} mrd €</b><small>korkomenot ${esc(fmtB(p[4].interest))} mrd €</small></div></div>
 <p><small>Oletukset: reaalikasvu ${esc(S.g.toFixed(1).replace('.',','))} % vuodessa, korkotason muutos ${esc(S.r.toFixed(2).replace('.',','))} %-yks.${z.ffull?(S.kanav?' Rahastosäästöt on kanavoitu valtiolle.':' Rahastoihin jää '+esc(fmtM(z.ffull))+', jota ei ole laskettu summaan.'):''}</small></p>
 <h2>Päätökseni</h2><table><thead><tr><th>Toimi, milj. €</th><th class="r">2028</th><th class="r">2031</th></tr></thead><tbody>${tr||'<tr><td colspan="3">Ei uusia toimia.</td></tr>'}</tbody><tfoot><tr><td><b>Yhteensä tavoitteeseen</b></td><td class="r"><b>${esc(tM(z.y1))}</b></td><td class="r"><b>${esc(tM(z.full))}</b></td></tr></tfoot></table>

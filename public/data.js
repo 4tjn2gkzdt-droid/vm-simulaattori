@@ -6,13 +6,13 @@ const TOPICS = [
    lede:'Palkoista, eläkkeistä ja pääomatuloista kerättävä valtion tulovero on tulopuolen suurin erä. VM:n mukaan työn verotuksen kiristäminen haittaa kasvua ja työllisyyttä enemmän kuin kulutusverojen korotus.',
    scale:{v:27200,of:80200,txt:'Ansio- ja pääomatuloverot 27,2 mrd € = 34 % valtion tuloista'},
    cards:[
-    { id:'a1', age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
+    { id:'a1', pay:{k:'idx',v:2.5}, age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
       talous:'VM:n staattinen arvio on 815 milj. €. Kun tulorajoja ei koroteta ansiotason nousun mukana, verotus kiristyy ilman, että yhtäkään prosenttia muutetaan. VM:n mukaan työn verotuksen kiristäminen heikentää työllisyyttä, mutta laajalle joukolle jaettuna maltillisen kiristyksen työllisyyshaitta jää todennäköisesti suhteellisen pieneksi.',
       ihmiset:'Osuu kaikkiin ansiotuloa saaviin; palkkatuloon enemmän kuin eläkkeisiin ja päivärahoihin. Tuloerot kapenevat VM:n mukaan hieman (Gini −0,03).',
       aika:'Tuotto syntyy heti ja jää pysyväksi. Jos tarkistus jätetään väliin useana vuonna, vaikutus kertautuu.',
       laki:'Tuloveroasteikosta säädetään joka vuosi lailla. Kansainvälisiä esteitä ei ole.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.' },
-    { id:'a6', age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
+    { id:'a6', pay:{k:'pp',v:1}, age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
       talous:'VM:n staattinen arvio on noin 1,5 mrd € (sisältää valtion, kuntien, Kelan ja seurakuntien verot). Luku ei huomioi sitä, että työnteko voi vähentyä; VM toteaa toimen heikentävän työllisyyttä mutta ei anna sille lukua.',
       ihmiset:'Osuu kaikkiin ansiotuloveroa maksaviin. Euromääräisesti eniten maksavat suurituloiset.',
       aika:'Staattinen tuotto heti. Työllisyysvaikutus syntyy vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.',
@@ -460,4 +460,6 @@ const AGEING = {
   'VM: ikääntyminen kasvattaa julkisia menoja automaattisesti samaan aikaan, kun työikäisten määrän kasvu hidastuu ja talouskasvu jää vaimeaksi.' ],
  note:'Pelin perusura sisältää tämän kasvun: velka nousee, vaikka et päätä mitään. Vertaa lukuja siihen, mitä yksittäinen kortti säästää.' };
 const AGES = { old:['Eläkeläiset ja ikääntyneet','#b3401c'], work:['Työikäiset ja yritykset','#1f4fa3'], young:['Lapset, nuoret ja opiskelijat','#3f8f8a'], all:['Kaikki ikäryhmät','#8b98a8'] };
-if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES };
+const SCALE27 = [[0,0,.1264],[22700,2869.28,.19],[33600,4940.28,.3025],[41400,7299.78,.3325],[53800,11422.78,.375]];
+const PAYS = [2500,3500,5000,8000];
+if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES, SCALE27, PAYS };

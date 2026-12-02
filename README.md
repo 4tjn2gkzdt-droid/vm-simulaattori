@@ -1,4 +1,4 @@
-# Valtiovarainministeriö-simulaattori
+# Valtiovarainministerisimulaattori
 
 Selainpeli: tee Suomen budjetti valtiovarainministeriön omilla luvuilla.
 
