@@ -222,6 +222,12 @@ table.pay th{font-weight:500;color:var(--muted);font-size:.74rem}
 .intro h2{font-size:clamp(1.7rem,7.5vw,2.6rem);line-height:1.12}
 body:not(.is-intro) .intro{display:none}
 body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro main>.sheet,body.is-intro footer,body.is-intro main~*:not(script){display:none!important}
+.dec{display:flex;gap:4px;align-items:flex-end}
+.dc{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0}
+.dc .num{font-size:.62rem;font-family:var(--mono);white-space:nowrap}
+.db{width:100%;height:90px;display:flex;align-items:flex-end;border-bottom:1px solid var(--rule)}
+.db i{display:block;width:100%;background:#1f4fa3;border-radius:2px 2px 0 0}.db i.neg{background:#b3401c}
+.dc .dl{font-size:.7rem;color:var(--muted)}
 </style>
 </head>
 <body class="is-intro">
@@ -551,6 +557,9 @@ function renderTopic(){
   $('tScale').textContent=t.scale.txt; $('tScaleF').style.width=(t.scale.v/t.scale.of*100)+'%';
   const extra=t.cards.filter(c=>c.more), showMore=S.more[t.id]||extra.some(c=>S.picked.has(c.id));
   $('cards').innerHTML=t.cards.filter(c=>!c.more||showMore).map(c=>cardHTML(c,t)).join('')+(extra.length&&!showMore?`<button class="more" type="button" data-more="${t.id}">Näytä ${extra.length} vaihtoehtoa lisää</button>`:'');
+  if(t.dec){ const D=t.dec, mx=Math.max(...D.v.map(Math.abs));
+    $('tInfo').innerHTML = `<details class="box info" ${S.info?'open':''}><summary><b>${D.title}</b></summary><p class="small">${D.lead}</p><div class="dec" role="img" aria-label="Tulomuutos tulokymmenyksittäin">${D.v.map((v,i)=>`<div class="dc"><span class="num">${v>0?'+':v<0?'−':''}${Math.abs(v)}</span><div class="db"><i class="${v<0?'neg':''}" style="height:${Math.max(2,Math.abs(v)/mx*100)}%"></i></div><span class="dl">${i+1}</span></div>`).join('')}</div><p class="small muted">Keskimääräinen muutos, euroa vuodessa, tulokymmenykset 1–10.</p><ul class="plain">${D.facts.map(f=>`<li>${f}</li>`).join('')}</ul><p class="small"><b>${D.note}</b></p><p class="small muted">Lähde: ${D.src}</p></details>`;
+  } else
   $('tInfo').innerHTML = t.info ? `<details class="box info" ${S.info?'open':''}><summary><b>${t.info.title}</b></summary><p class="small">${t.info.lead}</p><ul class="plain">${t.info.facts.map(f=>`<li>${f}</li>`).join('')}</ul><h3>${t.info.formsTitle}</h3><ul class="plain">${t.info.forms.map(f=>`<li><b>${f[0]}.</b> ${f[1]}</li>`).join('')}</ul><h3>${t.info.leversTitle}</h3><ul class="plain">${t.info.levers.map(f=>`<li>${f}</li>`).join('')}</ul><p class="small muted">${t.info.src}</p></details>` : '';
   $('tFund').innerHTML = t.cards.some(c=>(c.ffull||c.fy1)&&S.picked.has(c.id)) ? fundBox() : '';
   $('prevBtn').textContent = S.step===1?'Tilannekuva':'Edellinen: '+TOPICS[S.step-2].name;

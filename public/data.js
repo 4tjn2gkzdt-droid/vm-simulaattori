@@ -2,7 +2,10 @@
 // conf: 1 budjettiluku, 2 staattinen arvio, 3 epävarma arvio. src: vm | calc | own. fund: säästö syntyy sosiaaliturvarahastoon.
 const MRK = 'VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026';
 const TOPICS = [
- { id:'ansio', name:'Ansiotuloverot', kind:'Tulot',
+ { id:'ansio', dec:{ title:'Kehen verot osuvat: vuoden 2027 muutokset tulokymmenyksittäin', v:[-43,-1,125,205,303,403,478,548,597,818],
+   lead:'VM:n arvio siitä, miten vuoden 2027 budjetin veromuutokset muuttavat kotitalouden käytettävissä olevia tuloja vuodessa. Kymmenys 1 on pienituloisin kymmenesosa väestöstä.',
+   facts:['Suurin erä on tuloveroasteikon indeksitarkistus, 768 milj. €. Sen peruminen on tämän aiheen ensimmäinen kortti: vaikutus kääntyisi silloin toisin päin samassa muodossa.','Tuloveron kevennykset kasvattavat tuloja keskimäärin 0,56 %, pienituloisimmalla kymmenyksellä 0,05 % ja suurituloisimmalla 0,58 %. Pienituloisimmissa on vähän palkansaajia, eikä pienimmistä työtuloista makseta veroa.','Tupakka- ja polttoaineveron muutokset pienentävät pienituloisimman kymmenyksen tuloja 0,34 %. Kulutusverot osuvat suhteessa eniten pienituloisiin.','Tuloerot kasvavat hieman: Gini-kerroin nousee noin 0,05 prosenttiyksikköä (taso 28,4 vuonna 2024).'],
+   note:'Laskelma on staattinen ja VM:n mukaan suuntaa antava. Se kuvaa koko vuoden 2027 pakettia; yksittäisille korteille VM ei ole julkaissut vastaavaa jakaumaa, joten peli ei esitä sellaista.', src:'VM, vero-osasto: TAE 2027 veromuutosten tulonjakovaikutukset, muistio 21.9.2026 (SISU-mikrosimulointi).' }, name:'Ansiotuloverot', kind:'Tulot',
    lede:'Palkoista, eläkkeistä ja pääomatuloista kerättävä valtion tulovero on tulopuolen suurin erä. VM:n mukaan työn verotuksen kiristäminen haittaa kasvua ja työllisyyttä enemmän kuin kulutusverojen korotus.',
    scale:{v:27200,of:80200,txt:'Ansio- ja pääomatuloverot 27,2 mrd € = 34 % valtion tuloista'},
    cards:[
