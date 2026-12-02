@@ -211,9 +211,13 @@ a{color:var(--accent)}
 @keyframes barin{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes titlein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.scene .bar,.scene h2,.scene p,.scene .btn{animation:none}}
+.intro{min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px);display:flex;flex-direction:column;justify-content:center;gap:16px;padding:24px 4px}
+.intro h2{font-size:clamp(1.7rem,7.5vw,2.6rem);line-height:1.12}
+body:not(.is-intro) .intro{display:none}
+body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro main>.sheet,body.is-intro footer,body.is-intro main~*:not(script){display:none!important}
 </style>
 </head>
-<body>
+<body class="is-intro">
 
 <div class="hud" role="status" aria-live="polite">
   <div class="hud-in">
@@ -224,6 +228,15 @@ a{color:var(--accent)}
 </div>
 
 <main class="wrap">
+  <section class="intro" id="intro">
+    <span class="eyebrow">Valtiovarainministeriö-simulaattori</span>
+    <span class="eyebrow" style="color:var(--accent,inherit)">Toimeksianto</span>
+    <h2>Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.</h2>
+    <p class="lede">Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.</p>
+    <p class="lede"><b>Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.</b></p>
+    <p class="muted small">Pelissä ei voiteta. Jokaisen päätöksen kohdalla näet, mitä valtiovarainministeriö siitä arvioi, kehen se osuu, mikä sitä rajoittaa ja kuinka varma luku on.</p>
+    <div><button class="btn primary" type="button" id="introBtn">Ota tehtävä vastaan</button></div>
+  </section>
   <header style="padding-top:22px;display:flex;flex-direction:column;gap:6px">
     <span class="eyebrow">Prototyyppi 6 · 9 aihetta · 55 korttia · tiedot 3.12.2026</span>
     <h1>Valtiovarainministeriö-simulaattori</h1>
@@ -232,10 +245,9 @@ a{color:var(--accent)}
   <nav class="steps" id="steps" aria-label="Pelin vaiheet"></nav>
 
   <section class="sheet" data-step="0">
-    <span class="eyebrow">Toimeksianto</span>
-    <h2>Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.</h2>
-    <p class="lede">Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi. Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.</p>
-    <p class="muted small">Pelissä ei voiteta. Jokaisen päätöksen kohdalla näet, mitä valtiovarainministeriö siitä arvioi, kehen se osuu, mikä sitä rajoittaa ja kuinka varma luku on.</p>
+    <span class="eyebrow">Tilannekuva</span>
+    <h2>Ennen kuin aloitat: tavoite ja lähtötilanne</h2>
+    <p class="lede">Valitse ensin, kuinka paljon aiot sopeuttaa. Sen alla näet, mihin rahat menevät, mistä ne tulevat ja miksi menot kasvavat.</p>
 
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Valitse vaalikauden tavoite</h3>
@@ -473,7 +485,7 @@ function stack(el,leg,data){
   leg.innerHTML = data.map(d=>`<span class="k"><span class="sw" style="background:${d[2]}"></span><span>${d[0]}</span></span><span class="v">${fmtB(d[1])} mrd € · ${pct(d[1]/tot)}</span>`).join('');
 }
 function renderSteps(){
-  const names = ['Toimeksianto',...TOPICS.map(t=>t.name),'Velka ja yhteenveto'];
+  const names = ['Tilannekuva',...TOPICS.map(t=>t.name),'Velka ja yhteenveto'];
   $('steps').innerHTML = names.map((n,i)=>{
     let cnt=''; if(i>=1&&i<=N){ const k=TOPICS[i-1].cards.filter(c=>S.picked.has(c.id)&&!c.def).length; if(k) cnt=`<span class="cnt">${k}</span>`; }
     return `<button type="button" data-go="${i}" ${i===S.step?'aria-current="step"':''}>${n}${cnt}</button>`; }).join('');
@@ -525,7 +537,7 @@ function renderTopic(){
   $('cards').innerHTML=t.cards.filter(c=>!c.more||showMore).map(c=>cardHTML(c,t)).join('')+(extra.length&&!showMore?`<button class="more" type="button" data-more="${t.id}">Näytä ${extra.length} vaihtoehtoa lisää</button>`:'');
   $('tInfo').innerHTML = t.info ? `<details class="box info" ${S.info?'open':''}><summary><b>${t.info.title}</b></summary><p class="small">${t.info.lead}</p><ul class="plain">${t.info.facts.map(f=>`<li>${f}</li>`).join('')}</ul><h3>${t.info.formsTitle}</h3><ul class="plain">${t.info.forms.map(f=>`<li><b>${f[0]}.</b> ${f[1]}</li>`).join('')}</ul><h3>${t.info.leversTitle}</h3><ul class="plain">${t.info.levers.map(f=>`<li>${f}</li>`).join('')}</ul><p class="small muted">${t.info.src}</p></details>` : '';
   $('tFund').innerHTML = t.cards.some(c=>(c.ffull||c.fy1)&&S.picked.has(c.id)) ? fundBox() : '';
-  $('prevBtn').textContent = S.step===1?'Toimeksianto':'Edellinen: '+TOPICS[S.step-2].name;
+  $('prevBtn').textContent = S.step===1?'Tilannekuva':'Edellinen: '+TOPICS[S.step-2].name;
   $('nextBtn').textContent = S.step===N?'Katso velka ja yhteenveto':'Seuraava: '+TOPICS[S.step].name;
 }
 function renderChart(p,b,pl,ph,pn){
@@ -642,6 +654,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.includes('p1')||a.picks.includes('p3')||a.picks.includes('p0')?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
   if(b.dataset.open){ const id=b.dataset.open; S.open[id]=S.open[id]?null:'talous'; return render(); }
   if(b.dataset.view){ const [id,v]=b.dataset.view.split(':'); S.open[id]=v; return render(); }
+  if(b.id==='introBtn'){ document.body.classList.remove('is-intro'); window.scrollTo({top:0,behavior:'auto'}); return; }
   if(b.id==='startBtn') return go(1);
   if(b.id==='prevBtn') return go(S.step-1);
   if(b.id==='nextBtn') return go(S.step+1);
