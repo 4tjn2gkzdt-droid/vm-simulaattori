@@ -347,6 +347,43 @@ const TOPICS = [
       talous:'VM:n arvio: 35 milj. € vuodesta 2031, kun vähennys on 100 henkilötyövuotta vuodessa.',
       laki:'Lakisääteiset vaatimukset ja poliisitoiminnan vähimmäistaso rajaavat.',
       lahde:MRK+', luku 5.7.' }
+   ]},
+ { id:'hallinto', name:'Hallinto, henkilöstö ja T&K', kind:'Menot',
+   lede:'Excel-liitteen suurimmat yksittäiset rivit löytyvät täältä. Moni niistä on VM:n omin sanoin esimerkinomainen: luku kertoo mittakaavan, ei valmista suunnitelmaa.',
+   scale:{v:3400,of:92500,txt:'Valtion T&K-rahoitus 3,4 mrd € = 4 % valtion menoista (2027)'},
+   cards:[
+    { id:'h1', age:'work', t:'Jätä eläkkeelle jäävien tilalle palkkaamatta koko julkisella sektorilla', y1:1230, full:2458, conf:3, src:'vm',
+      talous:'VM:n esimerkkilaskelma: julkiselta sektorilta jää eläkkeelle noin 33 000 ihmistä, eikä ketään korvata. Vuositasolla valtio 399, kunnat 936 ja hyvinvointialueet 1 123 milj. €. Jos joka kolmas korvataan, valtion osuus putoaa 133 milj. euroon.',
+      ihmiset:'Pääosa eläköityvistä työskentelee kouluissa, hoivassa ja terveydenhuollossa. Samaan aikaan ikääntyminen lisää juuri näiden palvelujen tarvetta.',
+      aika:'Säästö syntyy vain, jos työt oikeasti jäävät tekemättä tai tehdään toisin. Muuten kustannus palaa ostopalveluina ja jonoina.',
+      laki:'Valtio ei voi määrätä kuntien ja hyvinvointialueiden rekrytoinneista; käytännössä toimi tarkoittaisi rahoituksen leikkausta.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'h2', age:'work', t:'Puolita julkisen sektorin lomarahat', y1:0, full:813, conf:3, src:'vm',
+      talous:'VM:n arvio vuositasolla: valtio 137, kunnat 328 ja hyvinvointialueet 349 milj. €.',
+      ihmiset:'Osuu kaikkiin julkisen sektorin työntekijöihin, joista suuri osa on hoitajia ja opettajia.',
+      laki:'Lomarahoista on sovittu virka- ja työehtosopimuksissa. VM:n mukaan muutos vaatii neuvottelut ja järjestöjen suostumuksen.',
+      esim:'Kilpailukykysopimus leikkasi julkisen sektorin lomarahoja 30 % vuosina 2017–2019.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'h3', group:'tk', t:'Kumoa T&K-rahoituslaki ja pysäytä rahoituksen kasvu', y1:300, full:790, conf:2, src:'vm',
+      talous:'Jo myönnetty rahoitus säilyy, mutta laissa luvattu kasvu jää pois. VM huomauttaa, että T&K on tuottavuuskasvun keskeinen lähde, mutta julkinen raha ei yksin takaa tuloksia.',
+      aika:'Vaikutus talouskasvuun näkyisi vasta vuosien päästä ja on vaikea mitata. Siksi luku on merkitty staattiseksi.',
+      laki:'T&K-rahoituslaki (1092/2022) on voimassa vuoteen 2030. Sen taustalla on parlamentaarinen sopu neljän prosentin BKT-tavoitteesta.',
+      inv:'Ennakoitava T&K-rahoitus on yksi niistä tekijöistä, joiden uskotaan houkuttelevan yritysten tutkimusinvestointeja Suomeen.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'h4', group:'tk', more:true, t:'Kumoa T&K-rahoituslaki ja palauta rahoitus vuoden 2023 tasolle', y1:1350, full:1840, conf:2, src:'vm',
+      talous:'T&K-rahoitus palaisi noin 2,35 mrd euroon. VM:n mukaan tämä voi vähentää Suomessa tehtävää tutkimus- ja kehitystyötä.',
+      aika:'Pitkän aikavälin kasvuvaikutus on negatiivinen mutta sen suuruutta ei tunneta.',
+      laki:'Sama kuin edellä; lisäksi jo tehtyjä monivuotisia rahoituspäätöksiä ei voi perua.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'h5', t:'Kokoa valtionavustukset 63 viranomaiselta yhdelle–kolmelle', y1:0, full:800, conf:3, src:'vm',
+      talous:'Valtionavustuksia myönnettiin 4,3 mrd € vuonna 2025, 150 budjettimomentilta ja lähes 67 000 päätöksellä. VM:n 800 milj. € on esimerkinomainen ja toteutuisi aikaisintaan 2031.',
+      ihmiset:'Säästö ei synny hallinnosta vaan siitä, että avustuksia jaetaan vähemmän: järjestöille, kulttuurille, liikunnalle ja yrityksille.',
+      aika:'Iso uudistus; vaalikauden aikana ehtii voimaan vasta viimeisenä vuonna.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'h6', t:'Rajoita valtion hankintoja prosenttiyksiköllä vuodessa', y1:44, full:173, conf:3, src:'vm',
+      talous:'Valtio hankki 10,6 mrd eurolla vuonna 2025, josta 4,4 mrd € toimintamenoista. VM viittaa tutkimuksiin, joiden mukaan yhteishankinnat säästävät keskimäärin 16 %.',
+      aika:'VM:n mukaan sovitettava yhteen muiden toimintamenosäästöjen kanssa, muuten sama säästö lasketaan kahdesti.',
+      lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' }
    ]}
 ];
 // Keksityt apurit. Eivät esitä ketään todellista henkilöä.
@@ -374,6 +411,7 @@ const SCENES = {
  koulutus:{ icon:'hand', stamp:'Alakoulun liikuntasali · torstai klo 9.00', title:'Kysymystunti', text:'Kolmasluokkalainen kysyy, mikä on miljardi. Tuhat miljoonaa, vastaat. Onko sinulla niitä? Ei ole, ja siksi olet täällä.' },
  puol:{ icon:'bowl', stamp:'Varuskunta · torstai klo 13.30', title:'Hernekeitto', text:'Kenraali esittelee kaluston. Hintalaput on jätetty kohteliaisuudesta pois. Hernekeitto on erinomaista.' },
  tuet:{ icon:'ribbon', stamp:'Maakuntakierros · perjantai klo 10.20', title:'Nauha poikki', text:'Avaat liikenneympyrän. Kunnanjohtaja kiittää tuesta ja kysyy samalla hengenvedolla seuraavasta. Nauhan saat pitää.' },
+ hallinto:{ icon:'stack', stamp:'Virasto · perjantai klo 15.45', title:'Läksiäiskahvit', text:'Kolmekymmentä vuotta talossa ollut ylitarkastaja jää eläkkeelle. Hän ojentaa sinulle mapin ja sanoo, että kaikki on siinä. Mappeja on neljätoista.' },
  hext:{ icon:'phone', stamp:'Makuuhuone · tiistai klo 3.10', title:'Mitä ihmettä?', text:'Puhelin värisee yöpöydällä. Uutistoimiston otsikossa on sana, jota et ole nähnyt sitten vuoden 2008.' },
  hbad:{ icon:'slides', stamp:'Tiedotustilaisuus · torstai klo 12.00', title:'Kaikki voittavat', text:'Veroja alennetaan, menoja lisätään ja leikkaukset perutaan. Toimittaja kysyy, millä tämä maksetaan. Kasvulla, vastaat. Salissa on hetken hyvin hiljaista.' },
  call:{ icon:'phone', stamp:'Ministerin työhuone · perjantai klo 16.55', title:'Puhelin soi', text:'Luottoluokittaja ei soita usein. Kun se soittaa, se kysyy aina samaa: paljonko ja mihin mennessä.' }
@@ -381,6 +419,9 @@ const SCENES = {
 const SOTEMEANS='Indeksijäädytys leikkaa jo alueiden rahoitusta. Tämä toimi on yksi keinoista, joilla alueet voisivat siihen sopeutua. Kun lasket molemmat, rahoitus pienenee kummankin verran ja riski lakisääteisten palvelujen pettämisestä kasvaa.';
 // Päällekkäisyydet. cut = milj. €, joka vähennetään summasta, kun molemmat on valittu (vain kun luku on perusteltavissa).
 const OVERLAPS = [
+ { a:'h3', b:'h4', cut:790, txt:'Nämä ovat VM:n vaihtoehtoja samalle toimelle. Tason palautus sisältää jo kasvun pysäyttämisen, joten peli laskee vain suuremman.' },
+ { a:'h1', b:'h2', cut:0, txt:'Molemmat osuvat samaan henkilöstöön. Jos väkeä on vähemmän, lomarahojen leikkaus tuottaa vastaavasti vähemmän.' },
+ { a:'h1', b:'h6', cut:0, txt:'VM: hankintasäästö on sovitettava yhteen muiden toimintamenosäästöjen kanssa. Jos työtä siirtyy ostopalveluiksi, hankinnat kasvavat.' },
  { a:'t1', b:'t5', cut:118, txt:'Yksinhuoltajakorotus on osa lapsilisää. Jos lapsilisä lakkautetaan, korotuksen poisto ei tuo mitään lisää, joten peli vähentää sen summasta.' },
  { a:'y1', b:'y3', cut:30, txt:'Yhteisöveron korotus pienentää jaettavaa voittoa ja siten osinkoverojen tuottoa. VM:n mukaan vaikutus on 10–20 milj. € prosenttiyksikköä kohden; peli vähentää 30 milj. €.' },
  { a:'t2', b:'a7', cut:0, txt:'Jäädytyksen säästöstä noin 460 milj. € on jo eläkeläisten verotuksen kiristymistä. Erillinen eläketulon veronkiristys osuu samoihin ihmisiin toistamiseen.' },
