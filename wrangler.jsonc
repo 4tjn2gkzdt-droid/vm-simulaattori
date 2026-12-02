@@ -1,0 +1,6 @@
+{
+  // Valtiovarainministeriö-simulaattori: pelkkä staattinen sivu, ei Worker-koodia.
+  "name": "vm-simulaattori",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" }
+}
