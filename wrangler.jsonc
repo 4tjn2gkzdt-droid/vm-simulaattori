@@ -1,8 +1,16 @@
 {
-  // Valtiovarainministerisimulaattori: pelkkä staattinen sivu, ei Worker-koodia.
+  // Valtiovarainministerisimulaattori: staattinen peli + pieni Worker kävijälaskurille (src/index.js).
   "name": "vm-simulaattori",
+  "main": "src/index.js",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": true,
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "vars": { "GAME": "vm" },
+  // Yhteinen D1-tietokanta molemmille peleille. Taulu: hits(game, day, event, n).
+  // Omassa asennuksessa: luo oma tietokanta (npx wrangler d1 create ...) tai poista tämä lohko,
+  // jolloin peli toimii ilman laskuria.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "simulaattori-laskuri", "database_id": "06dd3772-0e9e-4941-8d8d-ea9fd3530a7f" }
+  ]
 }
