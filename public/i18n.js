@@ -262,14 +262,14 @@ function tr(s){
 function trDom(root){
   if(!root) return;
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT); let n; const nodes=[];
-  while(n=w.nextNode()){ const p=n.parentElement; if(!p||p.closest('script,style,#intro,.langs')) continue; nodes.push(n); }
+  while(n=w.nextNode()){ const p=n.parentElement; if(!p||p.closest('script,style,#intro,#title,.langs')) continue; nodes.push(n); }
   for(const n of nodes){
     if(n.__tr!==undefined && n.nodeValue===n.__tr){ /* jo käännetty: käännä alkuperäisestä uudelleen */ } else { n.__fi=n.nodeValue; }
     const src=n.__fi, core=src.replace(/\s+/g,' ').trim(); if(!core){ continue; }
     const out = LANG==='fi' ? src : src.replace(/^(\s*)[\s\S]*?(\s*)$/,(m,a,b)=>a+tr(core)+b);
     if(out!==n.nodeValue) n.nodeValue=out; n.__tr=out;
   }
-  root.querySelectorAll && root.querySelectorAll('[aria-label],[placeholder]').forEach(e=>{ if(e.closest('#intro')) return; ['aria-label','placeholder'].forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const k='data-fi-'+a; if(e.getAttribute('data-tr-'+a)!==v) e.setAttribute(k,v); const t=LANG==='fi'?e.getAttribute(k):tr(e.getAttribute(k)); e.setAttribute(a,t); e.setAttribute('data-tr-'+a,t); }); });
+  root.querySelectorAll && root.querySelectorAll('[aria-label],[placeholder]').forEach(e=>{ if(e.closest('#intro,#title')) return; ['aria-label','placeholder'].forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const k='data-fi-'+a; if(e.getAttribute('data-tr-'+a)!==v) e.setAttribute(k,v); const t=LANG==='fi'?e.getAttribute(k):tr(e.getAttribute(k)); e.setAttribute(a,t); e.setAttribute('data-tr-'+a,t); }); });
 }
 let trObs=null;
 function trStart(){
