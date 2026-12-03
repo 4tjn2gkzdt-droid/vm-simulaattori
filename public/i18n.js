@@ -1,6 +1,12 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Hyvinvointialueet':['Välfärdsområdena','Wellbeing services counties'],
+ 'Koulutus ja kulttuuri':['Utbildning och kultur','Education and culture'],
+ 'Puolustus':['Försvar','Defence'],
+ 'Ansio- ja pääomatuloverot':['Skatt på förvärvs- och kapitalinkomster','Taxes on earned and capital income'],
+ 'Arvonlisävero':['Mervärdesskatt','Value added tax'],
+ 'Yhteisövero':['Samfundsskatt','Corporate income tax'],
  'MINUN VALINTANI VALTIOVARAINMINISTERINÄ':['MINA VAL SOM FINANSMINISTER','MY CHOICES AS FINANCE MINISTER'],
  'VALTIOVARAINMINISTERISIMULAATTORI':['FINANSMINISTERSIMULATORN','FINANCE MINISTER SIMULATOR'],
  'Päätökseni:':['Mina beslut:','My decisions:'],
@@ -170,6 +176,7 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^(Ulkoinen sokki|Omat päätökset): (.+)$/, '{1}: {2}', '{1}: {2}'],
  [/^Prototyyppi (\d+)$/, 'Prototyp $1', 'Prototype $1'],
  [/^(\d+) aihetta$/, '$1 ämnen', '$1 topics'],
  [/^(\d+) korttia$/, '$1 kort', '$1 cards'],
