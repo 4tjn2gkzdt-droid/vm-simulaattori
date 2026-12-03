@@ -523,5 +523,361 @@ Object.assign(L_CONTENT, {
 "Pelin perusura sisältää tämän kasvun: velka nousee, vaikka et päätä mitään. Vertaa lukuja siihen, mitä yksittäinen kortti säästää.": [
 "Spelets basbana innehåller den här ökningen: skulden stiger även om du inte beslutar någonting. Jämför siffrorna med vad ett enskilt kort sparar.",
 "The game's baseline includes this growth: debt rises even if you decide nothing. Compare the figures with what a single card saves."
+],
+"Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028": [
+"Låt bli att indexjustera inkomstskatteskalan 2028",
+"Skip the inflation adjustment of the income tax schedule in 2028"
+],
+"VM:n staattinen arvio on 815 milj. €. Kun tulorajoja ei koroteta ansiotason nousun mukana, verotus kiristyy ilman, että yhtäkään prosenttia muutetaan. VM:n mukaan työn verotuksen kiristäminen heikentää työllisyyttä, mutta laajalle joukolle jaettuna maltillisen kiristyksen työllisyyshaitta jää todennäköisesti suhteellisen pieneksi.": [
+"FM:s statiska uppskattning är 815 mn €. När inkomstgränserna inte höjs i takt med inkomstnivån skärps beskattningen utan att en enda procentsats ändras. Enligt FM försvagar skärpt beskattning av arbete sysselsättningen, men när en måttlig skärpning fördelas på en bred grupp blir skadan för sysselsättningen sannolikt relativt liten.",
+"The Ministry's static estimate is €815m. When thresholds are not raised in line with earnings, tax tightens without a single rate being changed. According to the Ministry, heavier taxation of work weakens employment, but a moderate tightening spread across a wide group probably does relatively little harm to employment."
+],
+"Osuu kaikkiin ansiotuloa saaviin; palkkatuloon enemmän kuin eläkkeisiin ja päivärahoihin. Tuloerot kapenevat VM:n mukaan hieman (Gini −0,03).": [
+"Träffar alla som har förvärvsinkomst; löneinkomst mer än pensioner och dagpenningar. Inkomstskillnaderna minskar enligt FM något (Gini −0,03).",
+"Affects everyone with earned income; wages more than pensions and daily allowances. According to the Ministry, income differences narrow slightly (Gini −0.03)."
+],
+"Tuotto syntyy heti ja jää pysyväksi. Jos tarkistus jätetään väliin useana vuonna, vaikutus kertautuu.": [
+"Intäkten uppstår genast och blir bestående. Om justeringen hoppas över flera år i rad ackumuleras effekten.",
+"The revenue arrives immediately and is permanent. If the adjustment is skipped several years running, the effect compounds."
+],
+"Tuloveroasteikosta säädetään joka vuosi lailla. Kansainvälisiä esteitä ei ole.": [
+"Inkomstskatteskalan stiftas genom lag varje år. Det finns inga internationella hinder.",
+"The income tax schedule is enacted by law every year. There are no international obstacles."
+],
+"Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä": [
+"Höj alla procentsatser i inkomstskatteskalan med en procentenhet",
+"Raise every rate in the income tax schedule by one percentage point"
+],
+"VM:n staattinen arvio on noin 1,5 mrd € (sisältää valtion, kuntien, Kelan ja seurakuntien verot). Luku ei huomioi sitä, että työnteko voi vähentyä; VM toteaa toimen heikentävän työllisyyttä mutta ei anna sille lukua.": [
+"FM:s statiska uppskattning är cirka 1,5 md € (inklusive statens, kommunernas, FPA:s och församlingarnas skatter). Siffran beaktar inte att arbetet kan minska; FM konstaterar att åtgärden försvagar sysselsättningen men ger ingen siffra.",
+"The Ministry's static estimate is about €1.5bn (including state, municipal, Kela and church taxes). The figure ignores the possibility that people work less; the Ministry says the measure weakens employment but gives no number."
+],
+"Osuu kaikkiin ansiotuloveroa maksaviin. Euromääräisesti eniten maksavat suurituloiset.": [
+"Träffar alla som betalar skatt på förvärvsinkomst. I euro betalar höginkomsttagarna mest.",
+"Affects everyone who pays tax on earned income. In euros, high earners pay the most."
+],
+"Staattinen tuotto heti. Työllisyysvaikutus syntyy vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.": [
+"Statisk intäkt genast. Sysselsättningseffekten uppstår under flera år, och forskarna är oeniga om dess storlek.",
+"Static revenue immediately. The employment effect builds over years, and researchers disagree about its size."
+],
+"Säädetään vuotuisella tuloveroasteikkolailla.": [
+"Stiftas genom den årliga lagen om inkomstskatteskalan.",
+"Enacted through the annual income tax schedule act."
+],
+"Peru ylimmän marginaaliveron alennus": [
+"Återta sänkningen av den högsta marginalskatten",
+"Reverse the cut in the top marginal tax rate"
+],
+"Ylin marginaalivero laskettiin noin 52 %:iin vuonna 2026; budjetin mukaan alennus pienensi verotuottoa 552 milj. €. Hallitus perusteli alennusta työnteon kannustimilla. Jos korkeampi vero vähentää työntekoa tai lisää tulonmuuntoa, tuotto jää pienemmäksi.": [
+"Den högsta marginalskatten sänktes till cirka 52 % år 2026; enligt budgeten minskade sänkningen skatteintäkterna med 552 mn €. Regeringen motiverade sänkningen med incitamenten att arbeta. Om en högre skatt minskar arbetet eller ökar inkomstomvandlingen blir intäkten mindre.",
+"The top marginal rate was cut to about 52% in 2026; according to the budget the cut reduced revenue by €552m. The government justified it by work incentives. If a higher rate reduces work or increases income shifting, the yield will be smaller."
+],
+"Kohdistuu suurituloisimpiin palkansaajiin. Vuoden 2026 ansiotuloveromuutokset kasvattivat VM:n mukaan ylimmän tulokymmenyksen tuloja 1,63 % ja alimman 0,06 %.": [
+"Gäller de löntagare som har högst inkomster. Ändringarna i förvärvsinkomstbeskattningen 2026 ökade enligt FM den högsta decilens inkomster med 1,63 % och den lägstas med 0,06 %.",
+"Falls on the highest-paid employees. According to the Ministry, the 2026 earned income tax changes raised incomes in the top decile by 1.63% and in the bottom one by 0.06%."
+],
+"Staattinen tuotto heti. Pitkän ajan tuotosta on erimielisyyttä.": [
+"Statisk intäkt genast. Om intäkten på lång sikt råder oenighet.",
+"Static revenue immediately. There is disagreement about the long-run yield."
+],
+"Talousarvioesitys 2026: alennuksen vaikutus −552 milj. € vuositasolla. Peruminen laskettu samansuuruiseksi.": [
+"Budgetpropositionen 2026: sänkningens effekt −552 mn € på årsnivå. Återtagandet har räknats som lika stort.",
+"2026 budget proposal: the cut's effect was −€552m a year. The reversal is assumed to be the same size."
+],
+"Peru vuoden 2026 työtulovähennyksen korotus": [
+"Återta 2026 års höjning av arbetsinkomstavdraget",
+"Reverse the 2026 increase in the earned income tax credit"
+],
+"Vuonna 2026 pieni- ja keskituloisten työn verotusta kevennettiin noin 600 milj. eurolla. Peruminen kiristää työn verotusta juuri näillä tulotasoilla.": [
+"År 2026 lättades beskattningen av arbete för låg- och medelinkomsttagare med cirka 600 mn euro. Ett återtagande skärper beskattningen av arbete på just dessa inkomstnivåer.",
+"In 2026 tax on work was cut by about €600m for low and middle earners. Reversing it tightens tax on work at exactly those income levels."
+],
+"Osuu pieni- ja keskituloisiin palkansaajiin ja yrittäjiin. Ei koske eläkkeitä eikä etuuksia.": [
+"Träffar löntagare och företagare med låga och medelhöga inkomster. Gäller inte pensioner eller förmåner.",
+"Affects low- and middle-income employees and the self-employed. Does not apply to pensions or benefits."
+],
+"Tuotto heti. Työn vastaanottamisen kannustin heikkenee.": [
+"Intäkt genast. Incitamentet att ta emot arbete försvagas.",
+"Revenue immediately. The incentive to take up work weakens."
+],
+"Säädetään tuloverolaissa.": [
+"Stiftas i inkomstskattelagen.",
+"Enacted in the Income Tax Act."
+],
+"Talousarvioesitys 2026: kevennykset −505 ja −89 milj. € vuositasolla.": [
+"Budgetpropositionen 2026: lättnaderna −505 och −89 mn € på årsnivå.",
+"2026 budget proposal: the cuts were −€505m and −€89m a year."
+],
+"Poista kotitalousvähennys": [
+"Slopa hushållsavdraget",
+"Abolish the household services tax credit"
+],
+"Vähennys maksaa valtiolle noin 360 milj. € vuodessa. Jos poisto vähentää remontti- ja kotipalveluostoja tai lisää harmaata työtä, nettotuotto jää pienemmäksi.": [
+"Avdraget kostar staten cirka 360 mn € per år. Om slopandet minskar köpen av renoverings- och hushållstjänster eller ökar svartarbetet blir nettointäkten mindre.",
+"The credit costs the state about €360m a year. If abolishing it reduces purchases of renovation and household services or increases undeclared work, the net yield will be smaller."
+],
+"Vähennystä käyttävät eniten ne, joilla on varaa ostaa palveluja. Myös iäkkäät käyttävät sitä kotona asumisen tukena.": [
+"Avdraget används mest av dem som har råd att köpa tjänster. Också äldre använder det som stöd för att bo hemma.",
+"The credit is used most by those who can afford to buy services. Older people also use it to help them keep living at home."
+],
+"VM: Verokartoitus 2026, liite 1: koko verotuen määrä noin 360 milj. € vuoden 2028 tasossa.": [
+"FM: Skattekartläggning 2026, bilaga 1: skattestödets hela belopp cirka 360 mn € på 2028 års nivå.",
+"Ministry of Finance: Tax review 2026, annex 1: total value of the tax expenditure about €360m at the 2028 level."
+],
+"Kiristä eläketulon verotusta": [
+"Skärp beskattningen av pensionsinkomst",
+"Tighten the taxation of pension income"
+],
+"VM:n esimerkkiluku on 100 milj. €; tuotto riippuu toteutusmallista. Eläketulon lisäveron prosenttiyksikkö tuottaa noin 15 milj. €. VM:n mukaan kiristys suhteessa työtuloon parantaa eläkeikäisten työnteon kannustimia.": [
+"FM:s exempelsiffra är 100 mn €; intäkten beror på modellen. En procentenhet i tilläggsskatten på pensionsinkomst ger cirka 15 mn €. Enligt FM förbättrar en skärpning i förhållande till arbetsinkomst incitamenten att arbeta för personer i pensionsåldern.",
+"The Ministry's illustrative figure is €100m; the yield depends on the design. One percentage point on the additional tax on pension income raises about €15m. According to the Ministry, tightening relative to earned income improves work incentives for people of pension age."
+],
+"Osuu eläkeläisiin, mallista riippuen keski- ja suurituloisiin.": [
+"Träffar pensionärer, beroende på modell dem med medelhöga och höga inkomster.",
+"Affects pensioners; depending on the design, those on middle and high incomes."
+],
+"Kevennä työn verotusta 500 milj. eurolla": [
+"Lätta beskattningen av arbete med 500 mn euro",
+"Cut tax on work by €500 million"
+],
+"Kevennys lisää ostovoimaa ja voi tukea työllisyyttä. Alijäämä kasvaa täydellä summalla, ellei työllisyys parane.": [
+"Lättnaden ökar köpkraften och kan stödja sysselsättningen. Underskottet växer med hela beloppet om inte sysselsättningen förbättras.",
+"The cut raises purchasing power and may support employment. The deficit grows by the full amount unless employment improves."
+],
+"Riippuu kohdennuksesta: työtulovähennys suosii pieni- ja keskituloisia, asteikon alennus kaikkia.": [
+"Beror på inriktningen: arbetsinkomstavdraget gynnar låg- och medelinkomsttagare, en sänkning av skalan alla.",
+"Depends on targeting: the earned income credit favours low and middle earners, a schedule cut everyone."
+],
+"EU:n alijäämämenettely edellyttää, että kevennys katetaan muualta.": [
+"EU:s underskottsförfarande förutsätter att lättnaden täcks på annat håll.",
+"The EU's excessive deficit procedure requires the cut to be funded elsewhere."
+],
+"Summa on pelaajan valinta, ei VM:n ehdotus.": [
+"Beloppet är spelarens val, inte FM:s förslag.",
+"The amount is the player's choice, not a Ministry proposal."
+],
+"Eduskunnan tietopalvelu laski vuonna 2023 miljardin euron tasaisen kevennyksen (0,65 % ansiotulosta). Tämä kortti on puolet siitä, joten luvut on puolitettu. Tasainen prosentti antaa euroissa eniten suurituloisille; tietopalvelun mukaan miljardin kevennys nostaa Gini-kerrointa 0,1 prosenttiyksikköä.": [
+"Riksdagens informationstjänst räknade 2023 på en jämn lättnad på en miljard euro (0,65 % av förvärvsinkomsten). Det här kortet är hälften av det, så siffrorna har halverats. En jämn procent ger i euro mest åt höginkomsttagare; enligt informationstjänsten höjer en lättnad på en miljard Gini-koefficienten med 0,1 procentenheter.",
+"In 2023 the Parliament research service calculated a flat €1 billion cut (0.65% of earned income). This card is half of that, so the figures have been halved. A flat percentage gives the most euros to high earners; according to the research service a €1 billion cut raises the Gini coefficient by 0.1 percentage points."
+],
+"Eduskunnan tietopalvelu, muistio TAH20230112b, 22.2.2023 (SISU, vuoden 2023 lainsäädäntö). Puolitus on pelin oma laskutoimitus.": [
+"Riksdagens informationstjänst, promemoria TAH20230112b, 22.2.2023 (SISU, 2023 års lagstiftning). Halveringen är spelets egen räkneoperation.",
+"Parliament research service, memo TAH20230112b, 22 February 2023 (SISU, 2023 legislation). The halving is the game's own arithmetic."
+],
+"Nosta ruoan ja ravintoloiden arvonlisävero 13,5 %:sta 18 %:iin": [
+"Höj momsen på mat och restauranger från 13,5 % till 18 %",
+"Raise VAT on food and restaurants from 13.5% to 18%"
+],
+"Staattinen verotuotto on 1,18 mrd €. Koska hintojen nousu korottaa indeksisidonnaisia etuuksia, julkinen talous vahvistuu VM:n mukaan noin 920 milj. €. Lehdet siirtyisivät samalla 13,5 %:n kantaan.": [
+"Den statiska skatteintäkten är 1,18 md €. Eftersom prisökningen höjer de indexbundna förmånerna stärks de offentliga finanserna enligt FM med cirka 920 mn €. Tidningarna skulle samtidigt flyttas till skattesatsen 13,5 %.",
+"The static revenue is €1.18bn. Because higher prices raise index-linked benefits, public finances strengthen by about €920m according to the Ministry. Newspapers would move to the 13.5% rate at the same time."
+],
+"VM:n laskelmassa 13,5 %:n kannan yhden prosenttiyksikön korotus vie alimmalta tulokymmenykseltä noin 50 € ja ylimmältä noin 160 € vuodessa. Tuloihin suhteutettuna korotus osuu voimakkaammin pienituloisiin; indeksietuudet tasoittavat eroa jonkin verran.": [
+"I FM:s beräkning tar en höjning av skattesatsen 13,5 % med en procentenhet cirka 50 € av den lägsta decilen och cirka 160 € av den högsta per år. I förhållande till inkomsten träffar höjningen låginkomsttagare hårdare; indexförmånerna jämnar ut skillnaden något.",
+"In the Ministry's calculation a one-point rise in the 13.5% rate costs the bottom decile about €50 and the top decile about €160 a year. Relative to income the rise hits low earners harder; index-linked benefits even this out somewhat."
+],
+"Tuotto heti. Vaikutus näkyy kuluttajahinnoissa ja sitä kautta indeksikorotuksissa seuraavina vuosina.": [
+"Intäkt genast. Effekten syns i konsumentpriserna och därigenom i indexhöjningarna under följande år.",
+"Revenue immediately. The effect shows in consumer prices and, through them, in index increases over the following years."
+],
+"EU:n arvonlisäverodirektiivi sallii: alennetun kannan on oltava vähintään 5 %.": [
+"EU:s mervärdesskattedirektiv tillåter detta: en reducerad skattesats ska vara minst 5 %.",
+"The EU VAT Directive allows this: a reduced rate must be at least 5%."
+],
+"Tanskassa ei ole alennettuja ALV-kantoja lainkaan: ruokaan sovelletaan yleistä 25 %:n kantaa. (Tax Foundation 2026)": [
+"I Danmark finns inga reducerade momssatser alls: på mat tillämpas den allmänna satsen 25 %. (Tax Foundation 2026)",
+"Denmark has no reduced VAT rates at all: food is taxed at the standard 25%. (Tax Foundation 2026)"
+],
+"Nosta yleinen arvonlisävero 25,5 %:sta 26,5 %:iin": [
+"Höj den allmänna momsen från 25,5 % till 26,5 %",
+"Raise the standard VAT rate from 25.5% to 26.5%"
+],
+"Staattinen tuotto on 694 milj. €; kun indeksisidonnaisten etuuksien nousu huomioidaan, julkinen talous vahvistuu noin 570 milj. €. Vakuutusmaksuvero seuraa yleensä perässä ja toisi noin 47 milj. € lisää.": [
+"Den statiska intäkten är 694 mn €; när ökningen av indexbundna förmåner beaktas stärks de offentliga finanserna med cirka 570 mn €. Skatten på försäkringspremier brukar följa efter och skulle ge cirka 47 mn € till.",
+"The static yield is €694m; once the rise in index-linked benefits is counted, public finances strengthen by about €570m. Insurance premium tax usually follows and would bring in about €47m more."
+],
+"VM:n laskelmassa ylimmän tulokymmenyksen ostovoima pienenee noin 300 € ja alimman noin 60 € vuodessa. Tuloihin suhteutettuna vaikutus on suurempi pienituloisilla.": [
+"I FM:s beräkning minskar den högsta decilens köpkraft med cirka 300 € och den lägstas med cirka 60 € per år. I förhållande till inkomsten är effekten större för låginkomsttagare.",
+"In the Ministry's calculation purchasing power falls by about €300 a year in the top decile and about €60 in the bottom one. Relative to income the effect is larger for low earners."
+],
+"Tuotto heti, mutta kotimainen kysyntä heikkenee korotusvuonna.": [
+"Intäkt genast, men den inhemska efterfrågan försvagas under höjningsåret.",
+"Revenue immediately, but domestic demand weakens in the year of the rise."
+],
+"EU ei aseta ylärajaa. Suomen kanta olisi EU:n toiseksi korkein Unkarin 27 %:n jälkeen.": [
+"EU sätter ingen övre gräns. Finlands skattesats skulle bli den näst högsta i EU efter Ungerns 27 %.",
+"The EU sets no upper limit. Finland's rate would be the second highest in the EU after Hungary's 27%."
+],
+"Virossa yleinen ALV nousi 22 %:sta 24 %:iin 1.7.2025, ja korotus tehtiin pysyväksi puolustusmenojen rahoittamiseksi. OECD:n arvion mukaan Viron veromuutokset lisäävät köyhyyttä ja eriarvoisuutta.": [
+"I Estland höjdes den allmänna momsen från 22 % till 24 % den 1.7.2025, och höjningen gjordes bestående för att finansiera försvarsutgifterna. Enligt OECD:s bedömning ökar Estlands skatteändringar fattigdomen och ojämlikheten.",
+"Estonia raised its standard VAT rate from 22% to 24% on 1 July 2025 and made the rise permanent to fund defence spending. The OECD estimates that Estonia's tax changes increase poverty and inequality."
+],
+"Yhdistä alennetut ALV-kannat yhdeksi 16 %:n kannaksi": [
+"Slå ihop de reducerade momssatserna till en sats på 16 %",
+"Merge the reduced VAT rates into a single 16% rate"
+],
+"Nykyiset 13,5 ja 10 %:n kannat yhdistetään. Staattinen tuotto 820 milj. €, etuuksien nousun jälkeen noin 630 milj. €. 15 %:n kannalla luvut olisivat 500 ja 380 milj. €.": [
+"De nuvarande satserna 13,5 och 10 % slås ihop. Statisk intäkt 820 mn €, efter ökningen av förmånerna cirka 630 mn €. Med en sats på 15 % skulle siffrorna vara 500 och 380 mn €.",
+"The current 13.5% and 10% rates are merged. Static yield €820m, about €630m after the rise in benefits. At 15% the figures would be €500m and €380m."
+],
+"Koskee ruokaa, lääkkeitä, kirjoja, liikennettä ja majoitusta. Tuloihin suhteutettuna raskain pienituloisille.": [
+"Gäller mat, läkemedel, böcker, trafik och inkvartering. I förhållande till inkomsten tyngst för låginkomsttagare.",
+"Covers food, medicines, books, transport and accommodation. Heaviest, relative to income, for low earners."
+],
+"EU:n arvonlisäverodirektiivin mukainen.": [
+"Förenligt med EU:s mervärdesskattedirektiv.",
+"Consistent with the EU VAT Directive."
+],
+"Korota ajoneuvoveron perusveroa 100 eurolla": [
+"Höj fordonsskattens grundskatt med 100 euro",
+"Raise the basic vehicle tax by €100"
+],
+"Staattinen tuotto 306 milj. €, vaikutus julkiseen talouteen noin 230 milj. €. VM:n mukaan tällä voi paikata liikenteen sähköistymisestä johtuvaa verotulojen laskua. Toteutettavissa vuoden 2029 alusta.": [
+"Statisk intäkt 306 mn €, effekt på de offentliga finanserna cirka 230 mn €. Enligt FM kan detta täcka det skattebortfall som trafikens elektrifiering orsakar. Kan genomföras från början av 2029.",
+"Static yield €306m, effect on public finances about €230m. According to the Ministry this can offset the revenue lost as transport electrifies. Can be implemented from the start of 2029."
+],
+"Sama korotus jokaiselle autolle auton arvosta ja ajomäärästä riippumatta; painaa eniten pienituloisia ja haja-asutusalueita.": [
+"Samma höjning för varje bil oberoende av bilens värde och körsträcka; tynger mest låginkomsttagare och glesbygden.",
+"The same increase for every car regardless of its value or mileage; weighs most on low earners and sparsely populated areas."
+],
+"Puolita dieselin verotuki": [
+"Halvera skattestödet för diesel",
+"Halve the tax subsidy for diesel"
+],
+"Staattinen tuotto 200 milj. €, hintajousto huomioiden 180 ja vaikutus julkiseen talouteen noin 150 milj. €. Kohdistuu paketti-, kuorma- ja linja-autoihin, koska henkilöautojen käyttövoimaveroa alennetaan vastaavasti. Toteutettavissa vuoden 2029 alusta.": [
+"Statisk intäkt 200 mn €, med priselasticiteten beaktad 180 och effekt på de offentliga finanserna cirka 150 mn €. Gäller paket-, last- och linjebilar, eftersom drivkraftsskatten för personbilar sänks i motsvarande grad. Kan genomföras från början av 2029.",
+"Static yield €200m, €180m allowing for price elasticity, and an effect on public finances of about €150m. Falls on vans, lorries and buses, because the tax on driving power for passenger cars is lowered correspondingly. Can be implemented from the start of 2029."
+],
+"Nostaa kuljetusten ja joukkoliikenteen kustannuksia; siirtyy osin hintoihin.": [
+"Höjer kostnaderna för transporter och kollektivtrafik; förs delvis över på priserna.",
+"Raises freight and public transport costs; partly passed on in prices."
+],
+"Ota käyttöön lento- ja laivalippuvero": [
+"Inför en skatt på flyg- och fartygsbiljetter",
+"Introduce a tax on air and ferry tickets"
+],
+"VM:n arvio on 200–400 milj. € verotasosta riippuen. Vero vaatisi erillisen selvityksen, mutta olisi VM:n mukaan suhteellisen nopeasti toteutettavissa.": [
+"FM:s uppskattning är 200–400 mn € beroende på skattenivån. Skatten skulle kräva en separat utredning men kunde enligt FM genomföras relativt snabbt.",
+"The Ministry's estimate is €200–400m depending on the tax level. The tax would need a separate study but could, according to the Ministry, be introduced fairly quickly."
+],
+"Osuu matkustajiin; lentäminen painottuu suurituloisiin. Vaikuttaa matkailualaan ja saavutettavuuteen.": [
+"Träffar passagerare; flygandet är koncentrerat till höginkomsttagare. Påverkar turistnäringen och tillgängligheten.",
+"Falls on passengers; flying is concentrated among high earners. Affects tourism and accessibility."
+],
+"Kansainvälisen liikenteen polttoaineet ovat sopimuksin verovapaita, lippuvero kiertää tämän.": [
+"Bränslen i internationell trafik är skattefria enligt avtal, en biljettskatt kringgår detta.",
+"Fuel for international transport is tax-exempt by treaty; a ticket tax gets round this."
+],
+"Peru yhteisöveron alennus: 18 % takaisin 20 %:iin": [
+"Återta sänkningen av samfundsskatten: 18 % tillbaka till 20 %",
+"Reverse the corporate tax cut: 18% back to 20%"
+],
+"VM:n mukaan yhden prosenttiyksikön staattinen tuotto on noin 430 milj. €. Voitonsiirrot, investoinnit ja rahoitusvalinnat voivat VM:n käyttämien arvioiden mukaan viedä 20–35 % staattisesta tuotosta, ja osinkoverot pienenevät 10–20 milj. € prosenttiyksikköä kohden.": [
+"Enligt FM är den statiska intäkten av en procentenhet cirka 430 mn €. Vinstöverföringar, investeringar och finansieringsval kan enligt de uppskattningar FM använder äta upp 20–35 % av den statiska intäkten, och dividendskatterna minskar med 10–20 mn € per procentenhet.",
+"According to the Ministry the static yield of one percentage point is about €430m. Profit shifting, investment and financing choices may, by the estimates the Ministry uses, eat up 20–35% of the static yield, and dividend taxes fall by €10–20m per percentage point."
+],
+"Kohdistuu yritysten omistajiin. Osa rasituksesta voi siirtyä palkkoihin ja hintoihin.": [
+"Gäller företagens ägare. En del av bördan kan föras över på löner och priser.",
+"Falls on company owners. Part of the burden may be passed on to wages and prices."
+],
+"VM: osa käyttäytymisvaikutuksista toteutuu vasta vuosien kuluttua, ja niiden suuruuteen ja ajoitukseen liittyy merkittävää epävarmuutta. Pitkän ajan työllisyysvaikutusta ei ole arvioitu.": [
+"FM: en del av beteendeeffekterna förverkligas först efter flera år, och deras storlek och tidpunkt är förenade med betydande osäkerhet. Effekten på sysselsättningen på lång sikt har inte bedömts.",
+"Ministry: some behavioural effects materialise only after years, and their size and timing are highly uncertain. The long-run employment effect has not been estimated."
+],
+"Ei kansainvälisiä esteitä. OECD:n vähimmäisverosopimus asettaa suurille konserneille 15 %:n alarajan.": [
+"Inga internationella hinder. OECD:s avtal om minimiskatt sätter en nedre gräns på 15 % för stora koncerner.",
+"No international obstacles. The OECD minimum tax agreement sets a 15% floor for large groups."
+],
+"Alennusta perusteltiin sillä, että se houkuttelee investointeja. VM:n mukaan korotus voi pienentää veropohjaa voitonsiirtojen, investointien ja rahoitusvalintojen kautta 20–35 % staattisesta tuotosta. Kukaan ei tiedä etukäteen, kuinka moni hanke jää tulematta yhden tai kahden prosenttiyksikön takia.": [
+"Sänkningen motiverades med att den lockar investeringar. Enligt FM kan en höjning krympa skattebasen via vinstöverföringar, investeringar och finansieringsval med 20–35 % av den statiska intäkten. Ingen vet på förhand hur många projekt som uteblir på grund av en eller två procentenheter.",
+"The cut was justified as a way to attract investment. According to the Ministry a rise may shrink the tax base through profit shifting, investment and financing choices by 20–35% of the static yield. Nobody knows in advance how many projects would stay away because of one or two percentage points."
+],
+"Laskettu VM:n yksikkötuotosta (Verokartoitus 2026, luku 6.3). Kahden prosenttiyksikön korotus ei ole VM:n ehdotus.": [
+"Beräknat utifrån FM:s enhetsintäkt (Skattekartläggning 2026, kapitel 6.3). En höjning med två procentenheter är inte FM:s förslag.",
+"Calculated from the Ministry's per-point yield (Tax review 2026, chapter 6.3). A two-point rise is not a Ministry proposal."
+],
+"Uudista listaamattomien yhtiöiden osinkoverotus": [
+"Reformera dividendbeskattningen i onoterade bolag",
+"Reform dividend taxation in unlisted companies"
+],
+"VM:n malli: tuottoraja sidotaan markkinakorkoon, 150 000 euron raja poistuu ja pääomatulo-osingosta 40 % on veronalaista. Staattinen tuotto 370 milj. €, mutta VM:n mukaan todellinen tuotto jää pienemmäksi, koska osingonjako muuttuu. Pelin alaraja (puolet) on oma oletus.": [
+"FM:s modell: avkastningsgränsen binds till marknadsräntan, gränsen på 150 000 euro slopas och 40 % av kapitalinkomstdividenden är skattepliktig. Statisk intäkt 370 mn €, men enligt FM blir den verkliga intäkten mindre eftersom dividendutdelningen ändras. Spelets nedre gräns (hälften) är ett eget antagande.",
+"The Ministry's model: the return threshold is tied to the market interest rate, the €150,000 cap is removed and 40% of capital-income dividends are taxable. Static yield €370m, but according to the Ministry the actual yield will be lower because dividend payouts change. The game's lower bound (half) is its own assumption."
+],
+"Kohdistuu listaamattomien yhtiöiden omistajiin, joiden osingoista suuri osa on nyt kevyesti verotettua.": [
+"Gäller ägare till onoterade bolag, vars dividender nu till stor del är lätt beskattade.",
+"Falls on owners of unlisted companies, much of whose dividend income is currently lightly taxed."
+],
+"Tuotto riippuu siitä, kuinka paljon osinkoja nostetaan uuden säännön aikana.": [
+"Intäkten beror på hur mycket dividender som lyfts under den nya regeln.",
+"The yield depends on how much is paid out in dividends under the new rule."
+],
+"Nosta pääomatuloveron molempia prosentteja yhdellä prosenttiyksiköllä": [
+"Höj båda procentsatserna i kapitalinkomstskatten med en procentenhet",
+"Raise both capital income tax rates by one percentage point"
+],
+"VM:n staattinen arvio: alempi kanta noin 70 ja ylempi noin 75 milj. €.": [
+"FM:s statiska uppskattning: den lägre satsen cirka 70 och den högre cirka 75 mn €.",
+"The Ministry's static estimate: about €70m from the lower rate and about €75m from the higher one."
+],
+"Pääomatulot keskittyvät suurituloisimmille.": [
+"Kapitalinkomsterna är koncentrerade till dem som har högst inkomster.",
+"Capital income is concentrated among the highest earners."
+],
+"Ota maapohjien uudet verotusarvot käyttöön kiinteistöverossa": [
+"Ta i bruk de nya beskattningsvärdena för mark i fastighetsskatten",
+"Introduce the new taxable values for land in property tax"
+],
+"Staattinen tuotto 690 milj. €, josta noin 98 % jää jäljelle yhteisöverovaikutusten jälkeen. Veronsaajia ovat kunnat. VM pitää kiinteistöveroa kasvun kannalta vähiten haitallisten verojen joukossa.": [
+"Statisk intäkt 690 mn €, varav cirka 98 % återstår efter effekterna på samfundsskatten. Skattetagare är kommunerna. FM anser att fastighetsskatten hör till de skatter som är minst skadliga för tillväxten.",
+"Static yield €690m, of which about 98% remains after effects on corporate tax. The revenue goes to the municipalities. The Ministry regards property tax as among the taxes least harmful to growth."
+],
+"Osuu maan ja asuntojen omistajiin, eniten kasvukeskuksissa, joissa maan arvo on noussut. Voi siirtyä vuokriin.": [
+"Träffar ägare av mark och bostäder, mest i tillväxtcentra där markvärdet har stigit. Kan föras över på hyrorna.",
+"Falls on owners of land and housing, most in growth centres where land values have risen. May be passed on in rents."
+],
+"Tuotto on vakaa, koska maata ei voi siirtää pois.": [
+"Intäkten är stabil, eftersom mark inte kan flyttas bort.",
+"The yield is stable, because land cannot be moved away."
+],
+"Poista yritysten sukupolvenvaihdosten verohuojennukset": [
+"Slopa skattelättnaderna vid generationsväxlingar i företag",
+"Abolish the tax reliefs for business succession"
+],
+"240 milj. € on huojennusten muodostaman verotuen arvioitu määrä. Todellinen tuotto riippuu siitä, miten omistusjärjestelyt muuttuvat.": [
+"240 mn € är det uppskattade beloppet av det skattestöd lättnaderna utgör. Den verkliga intäkten beror på hur ägararrangemangen ändras.",
+"€240m is the estimated value of the tax expenditure these reliefs represent. The actual yield depends on how ownership arrangements change."
+],
+"Kohdistuu perheyritysten ja maatilojen jatkajiin.": [
+"Gäller dem som tar över familjeföretag och lantgårdar.",
+"Falls on those taking over family businesses and farms."
+],
+"Korota perintö- ja lahjaveroa yhdellä prosenttiyksiköllä": [
+"Höj arvs- och gåvoskatten med en procentenhet",
+"Raise inheritance and gift tax by one percentage point"
+],
+"VM:n staattinen arvio on 80 milj. €.": [
+"FM:s statiska uppskattning är 80 mn €.",
+"The Ministry's static estimate is €80m."
+],
+"Kohdistuu perinnön- ja lahjansaajiin kaikissa veroluokissa.": [
+"Gäller mottagare av arv och gåvor i alla skatteklasser.",
+"Falls on recipients of inheritances and gifts in every tax class."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
 ]
 });

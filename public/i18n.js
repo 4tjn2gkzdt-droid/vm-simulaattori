@@ -1,6 +1,7 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Vaihtoehto: vain toinen voidaan valita':['Alternativ: bara det ena kan väljas','Alternative: only one of the two can be chosen'],
  'Hyvinvointialueet':['Välfärdsområdena','Wellbeing services counties'],
  'Koulutus ja kulttuuri':['Utbildning och kultur','Education and culture'],
  'Puolustus':['Försvar','Defence'],

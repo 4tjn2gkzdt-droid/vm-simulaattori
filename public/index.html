@@ -561,7 +561,7 @@ function cardHTML(c,topic){
     ${c.dec?(()=>{ const mx=Math.max(...c.dec.v); return `<div class="rel paybox"><span class="cap" style="color:var(--ink)"><b>Kehen osuu: tulot kasvavat, euroa vuodessa kotitaloutta kohden</b></span><div class="dec" role="img" aria-label="Vaikutus tulokymmenyksittäin">${c.dec.v.map((v,i)=>`<div class="dc"><span class="num">+${v}</span><div class="db" style="height:60px"><i style="height:${v/mx*100}%"></i></div><span class="dl">${i+1}</span></div>`).join('')}</div><span class="cap">Tulokymmenykset 1 (pienituloisin) – 10. ${c.dec.txt}</span><span class="cap"><span class="tag vm">Tietopalvelun laskelma</span> ${c.dec.src}</span></div>`; })():''}
     ${c.long?`<div class="rel"><span class="cap"><b>Pitkä aikaväli:</b> ${c.long}</span></div>`:''}
     ${c.emp?`<span class="emp">VM:n suuntaa-antava työllisyysarvio: ${empTxt(c.emp)} henkilötyövuotta. Ei mukana euroluvussa.</span>`:''}
-    <div class="tags">${confHTML(c)}<span class="tag ${SRC[c.src][0]}">${SRC[c.src][1]}</span>${hasF?'<span class="tag fund">Säästö syntyy rahastoon</span>':''}${c.group?'<span class="tag">Vaihtoehtoinen toisen indeksikortin kanssa</span>':''}</div>
+    <div class="tags">${confHTML(c)}<span class="tag ${SRC[c.src][0]}">${SRC[c.src][1]}</span>${hasF?'<span class="tag fund">Säästö syntyy rahastoon</span>':''}${c.group?'<span class="tag">Vaihtoehto: vain toinen voidaan valita</span>':''}</div>
     ${overlapsFor(c.id).map(x=>`<div class="note small"><b>Päällekkäinen: ${x.other.t}.</b> ${x.o.txt}</div>`).join('')}
     <div class="card-act">
       <button class="btn pick" type="button" data-pick="${c.id}" aria-pressed="${on}">${on?(topic.radio?'Valittu':'Valittu · poista'):'Valitse'}</button>
