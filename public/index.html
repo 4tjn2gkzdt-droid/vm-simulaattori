@@ -259,6 +259,15 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 .slends{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
 .slread{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .slread b{font-size:1.08rem}
+#targetSeg{display:grid;grid-template-columns:repeat(2,1fr)}
+.slopts{display:flex;flex-direction:column;gap:6px}
+.slopt{display:flex;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);font:inherit;padding:9px 10px;min-height:46px;cursor:pointer}
+.slopt .dot{flex:0 0 16px;height:16px;border-radius:50%;border:2px solid var(--muted)}
+.slopt .lab{flex:1;font-weight:500}
+.slopt.on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.slopt.on .dot{border-color:var(--accent);background:radial-gradient(var(--accent) 45%,transparent 50%)}
+.slopt:focus-visible{outline:3px solid #7fa8ee;outline-offset:2px}
+details.bg[open]{display:flex;flex-direction:column;gap:14px}
 </style>
 </head>
 <body class="is-intro is-title">
@@ -281,6 +290,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
     <h1 class="gname" data-i="nameBig"></h1>
     <p class="slogan" data-i="slogan"></p>
     <div><button class="btn primary big" type="button" id="playBtn" data-i="play"></button></div>
+    <p class="small muted" id="resumeNote" data-i="resume" hidden></p>
   </section>
   <section class="intro" id="intro">
     <span class="eyebrow" data-i="name"></span>
@@ -310,6 +320,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
         <button type="button" data-t="8000"><b>8 mrd €</b><span>EU-sääntöjen minimi</span></button>
         <button type="button" data-t="9500"><b>9,5 mrd €</b><span>haarukan keskikohta</span></button>
         <button type="button" data-t="11000"><b>11 mrd €</b><span>alijäämä 2 % BKT:sta</span></button>
+        <button type="button" data-t="0"><b>Ei tavoitetta</b><span>tutki vapaasti</span></button>
       </div>
       <p class="muted small">Parlamentaarinen työryhmä asetti helmikuussa 2026 alustavaksi tavoitteeksi 8–11 miljardin euron sopeutuksen. Ensimmäisen vuoden osuus on pelissä neljännes tavoitteesta.</p>
     </div>
@@ -317,12 +328,13 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
     <div><button class="btn primary" type="button" id="startBtn" style="width:100%">Käy aiheet itse läpi</button></div>
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Pikapeli: kokeile valmista linjaa</h3>
-      <p class="muted small">Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti.</p>
+      <p class="muted small">Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti. Hahmot eivät edusta ammattikuntansa näkemystä.</p>
       <div class="advs" id="advs"></div>
     </div>
 
     <label class="switch small"><input type="checkbox" id="sceneChk" checked>Näytä välikohtaukset</label>
-    <h3 style="margin-top:6px">Taustaa ennen kuin aloitat</h3>
+    <details class="box info bg">
+      <summary><b>Taustaa: mihin rahat menevät ja miksi menot kasvavat</b></summary>
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Mihin rahat menevät: 92,5 mrd €</h3>
       <div class="stack" id="expStack" role="img" aria-label="Valtion menot 2027 osina"></div>
@@ -351,6 +363,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
       </div>
     </div>
 
+    </details>
     <div class="navrow"><span></span><button class="btn primary" type="button" id="startBtn2">Käy aiheet itse läpi</button></div>
   </section>
 
@@ -397,6 +410,20 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
       <span class="muted small">Perusura on kalibroitu VM:n kehysehdotukseen (helmikuu 2026): velka noin 260 mrd € ja korkomenot 5,9 mrd € vuonna 2030. Sen jälkeen keskikorko nousee 3,0 %:iin. Muutos siirtyy velkaan kuudessa vuodessa.</span>
     </div>
 
+    <div class="box" id="reportBox">
+      <h3>Minun valintani valtiovarainministerinä</h3>
+      <p class="small">Tallenna valintasi jaettavaksi: kuva sopii viestiin tai someen, koko raportissa ovat mukana perustelut ja lähteet.</p>
+      <label class="small" for="nameIn">Nimi raporttiin (ei pakollinen)</label>
+      <input id="nameIn" type="text" maxlength="40" autocomplete="off" style="font:inherit;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink)">
+      <div class="card-act">
+        <button class="btn primary" type="button" id="dlPng" hidden>Lataa kuva jaettavaksi</button>
+        <button class="btn" type="button" id="dlHtml" hidden>Lataa koko raportti</button>
+        <button class="btn ghost" type="button" id="cpTxt">Kopioi tekstinä</button>
+      </div>
+      <p class="small muted" id="repMsg" role="status"></p>
+      <textarea id="repTxt" hidden readonly rows="8" style="font:inherit;font-size:.85rem;width:100%;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink)"></textarea>
+    </div>
+
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Mitä ihmettä täällä tapahtuu?</h3>
       <p class="small muted">Kaksi kauhuskenaariota samalle budjetille. Toinen tulee ulkoa, toinen tehdään itse.</p>
@@ -429,19 +456,6 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
       <p class="muted small" id="sumNote"></p>
     </div>
 
-    <div class="box" id="reportBox">
-      <h3>Minun valintani valtiovarainministerinä</h3>
-      <p class="small">Tallenna valintasi jaettavaksi: kuva sopii viestiin tai someen, koko raportissa ovat mukana perustelut ja lähteet.</p>
-      <label class="small" for="nameIn">Nimi raporttiin (ei pakollinen)</label>
-      <input id="nameIn" type="text" maxlength="40" autocomplete="off" style="font:inherit;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink)">
-      <div class="card-act">
-        <button class="btn primary" type="button" id="dlPng" hidden>Lataa kuva jaettavaksi</button>
-        <button class="btn" type="button" id="dlHtml" hidden>Lataa koko raportti</button>
-        <button class="btn ghost" type="button" id="cpTxt">Kopioi tekstinä</button>
-      </div>
-      <p class="small muted" id="repMsg" role="status"></p>
-      <textarea id="repTxt" hidden readonly rows="8" style="font:inherit;font-size:.85rem;width:100%;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);color:var(--ink)"></textarea>
-    </div>
 
     <div class="note">
       <b>Mitä laskuri ei huomioi.</b> Luvut ovat pääosin VM:n staattisia arvioita. VM:n mukaan sen työllisyysarviot ovat suuntaa-antavia, kokonaiskysynnän vaikutukset eivät ole mukana, eikä toimien summia voi suoraan laskea yhteen, koska osa on päällekkäisiä. Velkakäyrä on pelin oma yksinkertaistus, ei VM:n ennuste.
@@ -553,18 +567,18 @@ function renderSteps(){
 }
 function renderHud(){
   const z=sums(); const t1=S.target/4;
-  $('hY1').textContent = `${fmtB(z.y1)} / ${fmtB(t1)} mrd €`;
-  $('hY4').textContent = `${fmtB(z.full)} / ${fmtB(S.target)} mrd €`;
-  const f=(el,v,t)=>{ el.style.width=Math.max(0,Math.min(100,Math.abs(v)/t*100))+'%'; el.classList.toggle('neg',v<0); };
+  $('hY1').textContent = S.target ? `${fmtB(z.y1)} / ${fmtB(t1)} mrd €` : `${fmtB(z.y1)} mrd €`;
+  $('hY4').textContent = S.target ? `${fmtB(z.full)} / ${fmtB(S.target)} mrd €` : `${fmtB(z.full)} mrd €`;
+  const f=(el,v,t)=>{ el.style.width=(t?Math.max(0,Math.min(100,Math.abs(v)/t*100)):0)+'%'; el.classList.toggle('neg',v<0); };
   f($('hY1f'),z.y1,t1); f($('hY4f'),z.full,S.target);
   $('hDebtV').textContent = pct(project(z.y1,z.full,S.g/100,S.r/100)[4].ratio);
 }
 function confHTML(c){ const n=4-c.conf; return `<span class="conf c${c.conf}"><span class="dots">${[1,2,3].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>${c.src==='own'?'Oma valinta':CONF[c.conf]}</span>`; }
 function empTxt(e){ const f=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toString().replace(/\B(?=(\d{3})+$)/g,' '); return e[0]===e[1]?f(e[0]):f(e[0])+' … '+f(e[1]); }
 const INTRO = {
- fi:{ nameBig:'Valtiovarain\u00ADministeri\u00ADsimulaattori', slogan:'Ota valtio haltuun', play:'Pelaa', name:'Valtiovarainministerisimulaattori', brief:'Toimeksianto', h:'Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.', p1:'Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.', p2:'Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.', p3:'Peliä ei voi voittaa, mutta kun pelaat sen läpi, saat jaettavan raportin omista valinnoistasi.', p4:'Voit pelata nopeasti: valitse vain sinulle tärkeät aiheet, ja kaikki muu jää nykyisten suunnitelmien mukaiseksi. Tarjolla on myös neljän apurin valmiit linjat, joita voit kokeilla ja muokata.', go:'Ota tehtävä vastaan', note:'' },
- sv:{ nameBig:'Finansminister\u00ADsimulatorn', slogan:'Ta över staten', play:'Spela', name:'Finansministersimulatorn', brief:'Uppdraget', h:'Våren 2027. Regeringsförhandlingarna börjar, och du ansvarar för pengarna.', p1:'Staten använder i år 92,5 miljarder euro och får in 80,2 miljarder. Skillnaden, 12,3 miljarder, lånas.', p2:'Din uppgift är att göra budgeten för 2028 och dra upp linjen för hela valperioden 2028–2031.', p3:'Spelet går inte att vinna, men när du har spelat igenom det får du en rapport över dina egna val som du kan dela.', p4:'Du kan spela snabbt: välj bara de ämnen som är viktiga för dig, så förblir allt annat enligt de nuvarande planerna. Det finns också fyra rådgivares färdiga linjer som du kan pröva och ändra.', go:'Ta emot uppdraget', note:'' },
- en:{ nameBig:'Finance Minister Simulator', slogan:'Take over the state', play:'Play', name:'Finance Minister Simulator', brief:'Your brief', h:'Spring 2027. Coalition talks begin, and the money is your job.', p1:'This year the Finnish state spends €92.5 billion and takes in €80.2 billion. The gap, €12.3 billion, is borrowed.', p2:'Your task is to write the 2028 budget and set the course for the whole 2028–2031 term.', p3:'You cannot win the game, but once you play it through you get a shareable report on your own choices.', p4:'You can play quickly: pick only the topics that matter to you, and everything else stays as currently planned. There are also four advisers with ready-made lines you can try and adjust.', go:'Accept the brief', note:'' } };
+ fi:{ resume:'Aiemmat valintasi ovat tallessa tällä laitteella.', nameBig:'Valtiovarain\u00ADministeri\u00ADsimulaattori', slogan:'Ota valtio haltuun', play:'Pelaa', name:'Valtiovarainministerisimulaattori', brief:'Toimeksianto', h:'Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.', p1:'Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.', p2:'Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.', p3:'Peliä ei voi voittaa, mutta kun pelaat sen läpi, saat jaettavan raportin omista valinnoistasi.', p4:'Voit pelata nopeasti: valitse vain sinulle tärkeät aiheet, ja kaikki muu jää nykyisten suunnitelmien mukaiseksi. Tarjolla on myös neljän apurin valmiit linjat, joita voit kokeilla ja muokata.', go:'Ota tehtävä vastaan', note:'' },
+ sv:{ resume:'Dina tidigare val finns sparade på den här enheten.', nameBig:'Finansminister\u00ADsimulatorn', slogan:'Ta över staten', play:'Spela', name:'Finansministersimulatorn', brief:'Uppdraget', h:'Våren 2027. Regeringsförhandlingarna börjar, och du ansvarar för pengarna.', p1:'Staten använder i år 92,5 miljarder euro och får in 80,2 miljarder. Skillnaden, 12,3 miljarder, lånas.', p2:'Din uppgift är att göra budgeten för 2028 och dra upp linjen för hela valperioden 2028–2031.', p3:'Spelet går inte att vinna, men när du har spelat igenom det får du en rapport över dina egna val som du kan dela.', p4:'Du kan spela snabbt: välj bara de ämnen som är viktiga för dig, så förblir allt annat enligt de nuvarande planerna. Det finns också fyra rådgivares färdiga linjer som du kan pröva och ändra.', go:'Ta emot uppdraget', note:'' },
+ en:{ resume:'Your earlier choices are saved on this device.', nameBig:'Finance Minister Simulator', slogan:'Take over the state', play:'Play', name:'Finance Minister Simulator', brief:'Your brief', h:'Spring 2027. Coalition talks begin, and the money is your job.', p1:'This year the Finnish state spends €92.5 billion and takes in €80.2 billion. The gap, €12.3 billion, is borrowed.', p2:'Your task is to write the 2028 budget and set the course for the whole 2028–2031 term.', p3:'You cannot win the game, but once you play it through you get a shareable report on your own choices.', p4:'You can play quickly: pick only the topics that matter to you, and everything else stays as currently planned. There are also four advisers with ready-made lines you can try and adjust.', go:'Accept the brief', note:'' } };
 function setLang(l){ S.lang=l; LANG=l; const T=INTRO[l]; document.documentElement.lang=l; trStart();
   document.querySelectorAll('#intro [data-i],#title [data-i]').forEach(e=>{ e.textContent=T[e.dataset.i]||''; });
   document.querySelector('#intro .langnote').hidden=!T.note;
@@ -581,16 +595,17 @@ function payHTML(p){
 function cardHTML(c,topic){
   const on=S.picked.has(c.id); const cls=c.full>0||c.y1>0?'gain':c.full<0?'cost':'zero'; const hasF=!!(c.ffull||c.fy1);
   const amt = c.full===0&&c.y1===0 ? (c.long?'0 € vuoteen 2031':'±0 €') : (c.y1!==c.full ? `2028: ${fmtM(c.y1)} · 2031: ${fmtM(c.full)}` : fmtM(c.full)+' / v');
-  const share = Math.abs(c.full)/S.target; const [lo,hi]=range(c);
+  const share = S.target ? Math.abs(c.full)/S.target : 0; const [lo,hi]=range(c);
   const views=[['talous','Talous'],['ihmiset','Ihmiset'],['aika','Aikajänne'],['laki','Laki ja sopimukset'],['inv','Investoinnit'],['esim','Muualla'],['lahde','Lähde']].filter(v=>c[v[0]]);
   const ov=S.open[c.id];
   return `<article class="card ${on?'on':''}" id="c-${c.id}">
     <div class="card-top"><h3>${c.t}</h3><span class="amt ${cls}">${amt}</span></div>
-    ${c.full!==0?`<div class="rel"><div class="track"><div class="fill ${c.full<0?'neg':''}" style="width:${Math.min(100,share*100)}%"></div></div><span class="cap">${c.full<0?'Kasvattaa tarvetta':'Kattaa'} ${pct(share)} vaalikauden tavoitteesta${lo!==hi?` · haarukka ${fmtB(lo,2)}–${fmtB(hi,2)} mrd €`:''}</span></div>`:''}
+    ${c.full!==0?`<div class="rel"><div class="track"><div class="fill ${c.full<0?'neg':''}" style="width:${Math.min(100,share*100)}%"></div></div><span class="cap">${S.target?`${c.full<0?'Kasvattaa tarvetta':'Kattaa'} ${pct(share)} vaalikauden tavoitteesta`:''}${lo!==hi?`${S.target?' · ':''}haarukka ${fmtB(lo,2)}–${fmtB(hi,2)} mrd €`:''}</span></div>`:''}
     ${hasF?`<div class="rel"><span class="amt gain" style="align-self:flex-start">Rahastoihin 2031: ${fmtM(c.ffull)}</span><span class="cap">Yllä oleva luku on vaikutus valtioon ja kuntiin. Rahastojen säästö lasketaan mukaan vain, jos se kanavoidaan valtiolle.</span></div>`:''}
     ${c.pay?payHTML(c.pay):''}
     ${c.dec?(()=>{ const mx=Math.max(...c.dec.v); return `<div class="rel paybox"><span class="cap" style="color:var(--ink)"><b>Kehen osuu: tulot kasvavat, euroa vuodessa kotitaloutta kohden</b></span><div class="dec" role="img" aria-label="Vaikutus tulokymmenyksittäin">${c.dec.v.map((v,i)=>`<div class="dc"><span class="num">+${v}</span><div class="db" style="height:60px"><i style="height:${v/mx*100}%"></i></div><span class="dl">${i+1}</span></div>`).join('')}</div><span class="cap">Tulokymmenykset 1 (pienituloisin) – 10. ${c.dec.txt}</span><span class="cap"><span class="tag vm">Tietopalvelun laskelma</span> ${c.dec.src}</span></div>`; })():''}
     ${c.long?`<div class="rel"><span class="cap"><b>Pitkä aikaväli:</b> ${c.long}</span></div>`:''}
+    ${c.staff?`<span class="emp">Suora henkilöstövähennys: ${empTxt([c.staff,c.staff])} henkilötyövuotta. Ei mukana työllisyysarvioiden summassa.</span>`:''}
     ${c.emp?`<span class="emp">VM:n suuntaa-antava työllisyysarvio: ${empTxt(c.emp)} henkilötyövuotta. Ei mukana euroluvussa.</span>`:''}
     <div class="tags">${confHTML(c)}<span class="tag ${SRC[c.src][0]}">${SRC[c.src][1]}</span>${hasF?'<span class="tag fund">Säästö syntyy rahastoon</span>':''}${c.group?'<span class="tag">Vaihtoehto: vain toinen voidaan valita</span>':''}</div>
     ${overlapsFor(c.id).map(x=>`<div class="note small"><b>Päällekkäinen: ${x.other.t}.</b> ${x.o.txt}</div>`).join('')}
@@ -610,11 +625,10 @@ function fundBox(){
 }
 function slideHTML(t){
   const groups=[...new Set(t.cards.filter(c=>c.slide).map(c=>c.slide))];
-  return groups.map(g=>{ const G=SLIDES[g], cs=t.cards.filter(c=>c.slide===g), cur=cs.find(c=>S.picked.has(c.id)), zero=[...Array(G.n).keys()].find(i=>!cs.some(c=>c.pos===i)), i=cur?cur.pos:zero;
+  return groups.map(g=>{ const G=SLIDES[g], cs=t.cards.filter(c=>c.slide===g), cur=cs.find(c=>S.picked.has(c.id));
+    const opt=(i,c)=>`<button type="button" class="slopt ${(c?cur===c:!cur)?'on':''}" data-slopt="${g}:${i}" role="radio" aria-checked="${c?cur===c:!cur}"><span class="dot"></span><span class="lab">${c?c.sl:G.zero}</span><span class="amt ${c?(c.full>0?'gain':'cost'):'zero'}">${c?fmtM(c.full):'±0 €'}</span></button>`;
     return `<div class="card slidebox ${cur?'on':''}"><h3>${G.title}</h3><p class="small muted">${G.lead}</p>
-      <div class="slrow"><button class="btn" type="button" data-slstep="${g}:-1" aria-label="${G.lo}" ${i<=0?'disabled':''}>−</button><input type="range" data-slide="${g}" min="0" max="${G.n-1}" step="1" value="${i}" aria-label="${G.title}"><button class="btn" type="button" data-slstep="${g}:1" aria-label="${G.hi}" ${i>=G.n-1?'disabled':''}>+</button></div>
-      <div class="slends"><span>← ${G.lo}</span><span>${i+1} / ${G.n}</span><span>${G.hi} →</span></div>
-      <div class="slread"><b>${cur?cur.sl:G.zero}</b><span class="amt ${cur?(cur.full>0?'gain':'cost'):'zero'}">${cur?fmtM(cur.full)+' / v':'±0 €'}</span></div>
+      <div class="slopts" role="radiogroup" aria-label="${G.title}">${[...Array(G.n).keys()].map(i=>opt(i,cs.find(c=>c.pos===i))).join('')}</div>
       ${cur?'':`<p class="small">${G.zeroTxt}</p>`}</div>${cur?cardHTML(cur,t):''}`; }).join('');
 }
 function setSlide(g,i){ const t=TOPICS.find(t=>t.cards.some(c=>c.slide===g)); t.cards.filter(c=>c.slide===g).forEach(c=>S.picked.delete(c.id)); const c=t.cards.find(c=>c.slide===g&&c.pos===i); if(c) S.picked.add(c.id); render(); }
@@ -654,7 +668,7 @@ function renderChart(p,b,pl,ph,pn){
 function advisorSay(z,p){
   const a=ADVISORS.find(a=>a.id===S.adv); if(!a) return '';
   let t;
-  if(a.id==='kam') t = z.full>=S.target ? 'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.' : `Puuttuu ${fmtB(S.target-z.full)} mrd €. Jokainen puuttuva miljardi jää velaksi, ja sen korot maksetaan ensi vaalikaudella.`;
+  if(a.id==='kam') t = !S.target ? 'Et asettanut tavoitetta, joten en voi sanoa, riittääkö tämä. Parlamentaarisen työryhmän haarukka on 8–11 mrd €.' : z.full>=S.target ? 'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.' : `Puuttuu ${fmtB(S.target-z.full)} mrd €. Jokainen puuttuva miljardi jää velaksi, ja sen korot maksetaan ensi vaalikaudella.`;
   if(a.id==='eko') t = z.conf[3]>z.full*0.5 ? 'Yli puolet summasta on epävarmoja arvioita. Ne voivat toteutua, mutta budjettia en rakentaisi niiden ylärajan varaan.' : `VM:n työllisyysarviot valinnoillesi ovat yhteensä ${empTxt(z.emp)} henkilötyövuotta. Ne eivät ole mukana velkakäyrässä, joten todellinen ura voi poiketa kumpaankin suuntaan.`;
   if(a.id==='hoi'){ const cut=['sote','sostu'].reduce((s,id)=>s+TOPICS.find(t=>t.id===id).cards.filter(c=>S.picked.has(c.id)&&c.full>0).reduce((q,c)=>q+c.full,0),0); t = cut>0 ? `Sotesta ja sosiaaliturvasta lähtee ${fmtB(cut)} mrd €. Avaa niiden korteista Ihmiset-välilehti ennen kuin lyöt tämän lukkoon.` : 'Palveluihin ja etuuksiin ei kosketa. Katso verokorteista, mitä VM sanoo työllisyydestä, sillä se lasku tulee myöhemmin.'; }
   if(a.id==='opi') t = `Velka on ${pct(p[10].ratio)} BKT:sta vuonna 2037. Sen korot maksaa se, joka on silloin töissä.`+(S.picked.has('e3')?' Eläkeiän noston hyöty ei juuri näy tässä käyrässä, koska se tulee pääosin vasta 2040-luvulla.':'');
@@ -666,8 +680,8 @@ function renderSummary(){
   const p=project(z.y1,z.full,g,r,opt), pl=project(z.y1lo,z.lo,g,r,opt), ph=project(z.y1hi,z.hi,g,r,opt), b=project(0,0,g,r);
   const pn=H?project(z.y1,z.full,S.g/100,S.r/100):null;
   const gap=S.target-z.full;
-  $('sumHead').textContent = gap<=0 ? 'Vaalikauden tavoite täyttyy' : `Tavoitteesta puuttuu ${fmtB(gap)} mrd €`;
-  $('sumLede').textContent = `Päätöksesi vahvistavat julkista taloutta ${fmtB(z.full)} mrd eurolla vuoteen 2031 mennessä, kun tavoite on ${fmtB(S.target)} mrd €. Kun korttien haarukat lasketaan yhteen, tulos on ${fmtB(z.lo)}–${fmtB(z.hi)} mrd €.`;
+  $('sumHead').textContent = !S.target ? `Valintasi yhteensä ${fmtB(z.full)} mrd €` : gap<=0 ? 'Vaalikauden tavoite täyttyy' : `Tavoitteesta puuttuu ${fmtB(gap)} mrd €`;
+  $('sumLede').textContent = `Päätöksesi vahvistavat julkista taloutta ${fmtB(z.full)} mrd eurolla vuoteen 2031 mennessä${S.target?`, kun tavoite on ${fmtB(S.target)} mrd €`:''}. Kun korttien haarukat lasketaan yhteen, tulos on ${fmtB(z.lo)}–${fmtB(z.hi)} mrd €.`;
   $('sumSay').innerHTML=advisorSay(z,p); $('sumFund').innerHTML=fundBox();
   renderChart(p,b,ph,pl,pn);
   $('keyNorm').hidden=!H;
@@ -686,17 +700,23 @@ function renderSummary(){
   $('ageBar').innerHTML = at ? Object.keys(AGES).map(k=>`<i style="width:${z.age[k]/at*100}%;background:${AGES[k][1]}"></i>`).join('') : '';
   $('ageLegend').innerHTML = at ? Object.keys(AGES).map(k=>`<span class="k"><span class="sw" style="background:${AGES[k][1]}"></span><span>${AGES[k][0]}</span></span><span class="v">${fmtB(z.age[k])} mrd € · ${pct(z.age[k]/at)}</span>`).join('') : '<span class="muted">Ei vielä valintoja.</span>';
   $('critics').innerHTML = CRITICS.map(c=>`<li><b>${c[0]}.</b> ${c[1]}</li>`).join('');
-  $('empLine').textContent = z.empN ? `VM:n suuntaa-antavat työllisyysarviot valinnoillesi: yhteensä ${empTxt(z.emp)} henkilötyövuotta (${z.empN} korttia). Arviot eivät ole mukana velkakäyrässä, ja VM itse varoittaa niiden suuresta epävarmuudesta.` : 'Valitsemillesi toimille ei ole VM:n työllisyysarviota, tai sitä ei ole vielä kerätty.';
+  $('empLine').textContent = z.empN ? `VM:n suuntaa-antavat työllisyysarviot valinnoillesi: yhteensä ${empTxt(z.emp)} henkilötyövuotta (${z.empN} ${z.empN===1?'kortti':'korttia'}). Arviot eivät ole mukana velkakäyrässä, ja VM itse varoittaa niiden suuresta epävarmuudesta.` : 'Valitsemillesi toimille ei ole VM:n työllisyysarviota, tai sitä ei ole vielä kerätty.';
   const rows=[...S.picked].map(id=>CARD[id]).filter(c=>c&&!c.def);
   $('sumTable').innerHTML = `<thead><tr><th>Toimi, milj. €</th><th class="r">2028</th><th class="r">2031</th></tr></thead><tbody>${
     rows.length?rows.map(c=>`<tr><td>${c.t}<br><span class="muted small">${c.topic.name} · ${CONF[c.conf].toLowerCase()}${(c.ffull||c.fy1)?(S.kanav?' · rahastosäästö '+tM(c.ffull)+' kanavoitu mukaan':' · rahastosäästö '+tM(c.ffull)+' ei mukana'):''}${c.long?' · '+c.long:''}</span></td><td class="r">${tM(c.y1+(S.kanav?(c.fy1||0):0))}</td><td class="r">${tM(c.full+(S.kanav?(c.ffull||0):0))}</td></tr>`).join(''):'<tr><td colspan="3" class="muted">Et ole vielä valinnut yhtään toimea. Velka kehittyy silloin katkoviivan mukaan.</td></tr>'
   }</tbody><tfoot><tr><td>Yhteensä tavoitteeseen</td><td class="r">${tM(z.y1)}</td><td class="r">${tM(z.full)}</td></tr></tfoot>`;
-  $('sumNote').textContent = rows.length ? `Tulopuolen toimet ${tM(z.tax)} ja menopuolen toimet ${tM(z.spend)} milj. € vuoden 2031 tasossa. Vuoden 2028 tavoite on ${fmtB(S.target/4)} mrd €.` : '';
+  $('sumNote').textContent = rows.length ? `Tulopuolen toimet ${tM(z.tax)} ja menopuolen toimet ${tM(z.spend)} milj. € vuoden 2031 tasossa.${S.target?` Vuoden 2028 tavoite on ${fmtB(S.target/4)} mrd €.`:''}` : '';
 }
 function renderAdvs(){
-  $('advs').innerHTML = ADVISORS.map(a=>`<div class="adv ${S.adv===a.id?'on':''}"><div class="adv-top">${avatar(a)}<div><b>${a.name}</b><div class="role">${a.role}</div></div></div><span class="eyebrow">${a.line}</span><p class="pitch">${a.pitch}</p><button class="btn" type="button" data-adv="${a.id}">Kokeile tätä linjaa</button></div>`).join('');
+  $('advs').innerHTML = ADVISORS.map(a=>`<div class="adv ${S.adv===a.id?'on':''}"><div class="adv-top">${avatar(a)}<div><b>${a.name}</b><div class="role">${a.role}</div></div></div><span class="eyebrow">${a.line}</span><p class="pitch">${a.pitch}</p><p class="small muted">${a.cost}</p><button class="btn" type="button" data-adv="${a.id}">Kokeile tätä linjaa</button></div>`).join('');
 }
+function saveState(){ if(!S.ready) return; try{ localStorage.setItem('vmsim-state',JSON.stringify({v:1,picked:[...S.picked],target:S.target,kanav:S.kanav,g:S.g,r:S.r,adv:S.adv,scenes:S.scenes})); }catch(e){} }
+function loadState(){ try{ const o=JSON.parse(localStorage.getItem('vmsim-state')||'null'); if(!o||o.v!==1) return false; const ok=(o.picked||[]).filter(id=>CARD[id]); if(!ok.length) return false; S.picked=new Set(ok); if([0,8000,9500,11000].includes(o.target)) S.target=o.target; S.kanav=!!o.kanav; if(o.g>=0&&o.g<=3) S.g=o.g; if(o.r>=-1&&o.r<=3) S.r=o.r; S.adv=ADVISORS.some(a=>a.id===o.adv)?o.adv:null; if(o.scenes===false) S.scenes=false; return ok.some(id=>!CARD[id].def); }catch(e){ return false; } }
 function render(){
+  const ae=document.activeElement, fk=ae&&ae.dataset?['pick','open','view','slopt','kanav'].map(k=>ae.dataset[k]!==undefined?`[data-${k}="${ae.dataset[k]}"]`:null).find(Boolean):null;
+  try{ return render0(); } finally { saveState(); if(fk){ const el=document.querySelector(fk); if(el&&el!==document.activeElement) el.focus({preventScroll:true}); } }
+}
+function render0(){
   if(S.kanav && ![...S.picked].some(id=>CARD[id]&&(CARD[id].ffull||CARD[id].fy1))) S.kanav=false;
   document.querySelectorAll('[data-step]').forEach(s=>{ const k=s.dataset.step; s.hidden = !(k==='topic' ? (S.step>=1&&S.step<=N) : k==='sum' ? S.step===SUM : S.step===0); });
   document.querySelectorAll('#targetSeg button').forEach(b=>b.setAttribute('aria-pressed', +b.dataset.t===S.target));
@@ -758,7 +778,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.t){ S.target=+b.dataset.t; return render(); }
   if(b.dataset.pick) return pick(b.dataset.pick);
   if(b.dataset.horror){ const k=b.dataset.horror; if(S.horror===k){ S.horror=null; return render(); } S.horror=k; return scene(HORRORS[k].scene,render); }
-  if(b.dataset.slstep){ const [g,dlt]=b.dataset.slstep.split(':'); const el=document.querySelector(`[data-slide="${g}"]`); return setSlide(g, Math.max(0,Math.min(SLIDES[g].n-1,+el.value+ +dlt))); }
+  if(b.dataset.slopt){ const [g,i]=b.dataset.slopt.split(':'); return setSlide(g,+i); }
   if(b.dataset.more){ S.more[b.dataset.more]=true; return render(); }
   if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.some(id=>CARD[id].topic.radio)?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
   if(b.dataset.open){ const id=b.dataset.open; S.open[id]=S.open[id]?null:'talous'; return render(); }
@@ -771,7 +791,7 @@ document.addEventListener('click',e=>{
   if(b.id==='nextBtn') return go(S.step+1);
   if(b.id==='backBtn') return go(N);
   if(b.id==='hDebt') return go(SUM);
-  if(b.id==='resetBtn'){ S.picked=new Set(['p0']); S.open={}; S.more={}; S.g=1.5; S.r=0; S.kanav=false; S.adv=null; S.horror=null; S.seen={}; $('gSl').value=1.5; $('rSl').value=0; return go(0); }
+  if(b.id==='resetBtn'){ if(!b.dataset.sure){ b.dataset.sure='1'; b.textContent='Paina uudelleen: kaikki valinnat poistetaan'; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.sure; b.textContent='Aloita alusta'; } },4000); return; } delete b.dataset.sure; b.textContent='Aloita alusta'; S.target=9500; S.picked=new Set(['p0']); S.open={}; S.more={}; S.g=1.5; S.r=0; S.kanav=false; S.adv=null; S.horror=null; S.seen={}; $('gSl').value=1.5; $('rSl').value=0; return go(0); }
 });
 document.addEventListener('toggle',e=>{ if(e.target.matches&&e.target.matches('.info')) S.info=e.target.open; },true);
 document.addEventListener('change',e=>{
@@ -798,7 +818,7 @@ function reportData(){
 function reportTextFi(){
   const {z,p,b,rows,name,date}=reportData();
   const L=['MINUN VALINTANI VALTIOVARAINMINISTERINÄ'+(name?' – '+name:''), date, '',
-    `Sopeutus vuoteen 2031: ${fmtB(z.full)} mrd € (tavoite ${fmtB(S.target)} mrd €, haarukka ${fmtB(z.lo)}–${fmtB(z.hi)})`,
+    `Sopeutus vuoteen 2031: ${fmtB(z.full)} mrd € (${S.target?`tavoite ${fmtB(S.target)} mrd €`:'ei tavoitetta'}, haarukka ${fmtB(z.lo)}–${fmtB(z.hi)})`,
     `Tulopuoli ${tM(z.tax)} milj. €, menopuoli ${tM(z.spend)} milj. €`,
     `Valtionvelka 2037: ${pct(p[10].ratio)} BKT:sta (ilman toimia ${pct(b[10].ratio)})`,
     `Oletukset: kasvu ${S.g.toFixed(1).replace('.',',')} %, korkomuutos ${S.r.toFixed(2).replace('.',',')} %-yks.`, '', 'Päätökseni:'];
@@ -815,7 +835,7 @@ function reportHTMLFi(){
   const tr=rows.map(c=>`<tr><td><b>${esc(c.t)}</b><br><small>${esc(c.topic.name)} · ${esc(CONF[c.conf])}${c.ffull?(S.kanav?' · rahastosäästö kanavoitu mukaan':' · rahastosäästö '+esc(fmtM(c.ffull))+' ei summassa'):''}${c.emp?' · VM:n työllisyysarvio '+esc(empTxt(c.emp))+' htv':''}<br>${esc(c.talous)}<br><i>Lähde: ${esc(c.lahde)}</i></small></td><td class="r">${esc(tM(c.y1+(S.kanav?(c.fy1||0):0)))}</td><td class="r">${esc(tM(c.full+(S.kanav?(c.ffull||0):0)))}</td></tr>`).join('');
   return `<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minun valintani valtiovarainministerinä</title><style>body{font:16px/1.5 system-ui,sans-serif;color:#12233b;max-width:760px;margin:0 auto;padding:24px}h1{font-size:2rem;line-height:1.1;border-top:8px solid #1f4fa3;padding-top:16px}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #d5dbe3;padding:8px 4px;text-align:left;vertical-align:top}.r{text-align:right;white-space:nowrap;font-family:ui-monospace,monospace}small{color:#5b6b80}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.k div{border:1px solid #d5dbe3;border-radius:8px;padding:12px}.k b{display:block;font-size:1.5rem;font-family:ui-monospace,monospace}.n{background:#f6ecd2;border-left:4px solid #8a6100;padding:10px 12px;font-size:.9rem}</style></head><body>
 <p><small>Valtiovarainministerisimulaattori · ${esc(date)}</small></p><h1>Minun valintani valtiovarainministerinä</h1>${name?`<p><b>${esc(name)}</b></p>`:''}
-<div class="k"><div>Sopeutus vuoteen 2031<b>${esc(fmtB(z.full))} mrd €</b><small>tavoite ${esc(fmtB(S.target))} mrd € · haarukka ${esc(fmtB(z.lo))}–${esc(fmtB(z.hi))}</small></div><div>Valtionvelka 2037<b>${esc(pct(p[10].ratio))}</b><small>BKT:sta · ilman toimia ${esc(pct(b[10].ratio))}</small></div><div>Tulot / menot<b>${esc(tM(z.tax))} / ${esc(tM(z.spend))}</b><small>milj. € vuoden 2031 tasossa</small></div><div>Alijäämä 2031<b>${esc(fmtB(p[4].deficit))} mrd €</b><small>korkomenot ${esc(fmtB(p[4].interest))} mrd €</small></div></div>
+<div class="k"><div>Sopeutus vuoteen 2031<b>${esc(fmtB(z.full))} mrd €</b><small>${S.target?`tavoite ${esc(fmtB(S.target))} mrd €`:'ei tavoitetta'} · haarukka ${esc(fmtB(z.lo))}–${esc(fmtB(z.hi))}</small></div><div>Valtionvelka 2037<b>${esc(pct(p[10].ratio))}</b><small>BKT:sta · ilman toimia ${esc(pct(b[10].ratio))}</small></div><div>Tulot / menot<b>${esc(tM(z.tax))} / ${esc(tM(z.spend))}</b><small>milj. € vuoden 2031 tasossa</small></div><div>Alijäämä 2031<b>${esc(fmtB(p[4].deficit))} mrd €</b><small>korkomenot ${esc(fmtB(p[4].interest))} mrd €</small></div></div>
 <p><small>Oletukset: reaalikasvu ${esc(S.g.toFixed(1).replace('.',','))} % vuodessa, korkotason muutos ${esc(S.r.toFixed(2).replace('.',','))} %-yks.${z.ffull?(S.kanav?' Rahastosäästöt on kanavoitu valtiolle.':' Rahastoihin jää '+esc(fmtM(z.ffull))+', jota ei ole laskettu summaan.'):''}</small></p>
 <h2>Päätökseni</h2><table><thead><tr><th>Toimi, milj. €</th><th class="r">2028</th><th class="r">2031</th></tr></thead><tbody>${tr||'<tr><td colspan="3">Ei uusia toimia.</td></tr>'}</tbody><tfoot><tr><td><b>Yhteensä tavoitteeseen</b></td><td class="r"><b>${esc(tM(z.y1))}</b></td><td class="r"><b>${esc(tM(z.full))}</b></td></tr></tfoot></table>
 <h2>Kuinka varmoja luvut ovat</h2><p>Varmat luvut ${esc(fmtB(z.conf[1]))} mrd €, staattiset arviot ${esc(fmtB(z.conf[2]))} mrd €, epävarmat arviot ${esc(fmtB(z.conf[3]))} mrd €.${z.empN?' VM:n suuntaa-antavat työllisyysarviot yhteensä '+esc(empTxt(z.emp))+' henkilötyövuotta; ne eivät ole mukana euroluvuissa.':''}</p>
@@ -838,7 +858,7 @@ async function reportPNG(){
   x.fillStyle='#f3f5f7'; let fs=92; do{ fs-=4; x.font='700 '+fs+'px '+D; }while(x.measureText('VALTIOVARAINMINISTERINÄ').width>W-2*P&&fs>40); let y=wrapText(x,'MINUN VALINTANI VALTIOVARAINMINISTERINÄ',P,P+84,W-2*P,fs+6);
   if(name){ x.font='500 32px '+Bf; x.fillStyle='#7fa8ee'; x.fillText(name,P,y+4); y+=52; }
   y+=20; const tw=(W-2*P-40)/3;
-  [['SOPEUTUS 2031',fmtB(z.full)+' mrd €','tavoite '+fmtB(S.target)+' mrd €'],['VELKA 2037',pct(p[10].ratio),'ilman toimia '+pct(b[10].ratio)],['TULOT / MENOT',fmtB(z.tax)+' / '+fmtB(z.spend),'mrd € vuonna 2031']].forEach((t,i)=>{
+  [['SOPEUTUS 2031',fmtB(z.full)+' mrd €',S.target?'tavoite '+fmtB(S.target)+' mrd €':'ei tavoitetta'],['VELKA 2037',pct(p[10].ratio),'ilman toimia '+pct(b[10].ratio)],['TULOT / MENOT',fmtB(z.tax)+' / '+fmtB(z.spend),'mrd € vuonna 2031']].forEach((t,i)=>{
     const tx=P+i*(tw+20); x.strokeStyle='#2a3a50'; x.lineWidth=2; x.strokeRect(tx,y,tw,170);
     x.fillStyle='#9aa9bc'; x.font='500 20px '+M; x.fillText(t[0],tx+18,y+18);
     x.fillStyle='#f3f5f7'; let vs=54; do{ vs-=2; x.font='600 '+vs+'px '+M; }while(x.measureText(t[1]).width>tw-36&&vs>20); x.fillText(t[1],tx+18,y+56);
@@ -867,7 +887,7 @@ $('cpTxt').addEventListener('click',async()=>{ const t=reportText(); try{ await 
 if(!(window.claude&&window.claude.use)){ $('dlPng').hidden=false; $('dlHtml').hidden=false; }
 else{ window.claude.use('downloads').then(d=>{ DL=d; if(d){ $('dlPng').hidden=false; $('dlHtml').hidden=false; } else repMsg('Lataus ei ole käytettävissä tässä näkymässä. Voit kopioida raportin tekstinä.'); }).catch(()=>{}); }
 window.__report={reportPNG,reportHTML,reportText};
-(function(){ let l='fi'; try{ l=localStorage.getItem('vmsim-lang')||l; }catch(e){} setLang(INTRO[l]?l:'fi'); })();
+(function(){ let l='fi'; try{ l=localStorage.getItem('vmsim-lang')||l; }catch(e){} setLang(INTRO[l]?l:'fi'); const had=loadState(); S.ready=true; if(had){ $('gSl').value=S.g; $('rSl').value=S.r; if($('sceneChk')) $('sceneChk').checked=S.scenes; $('resumeNote').hidden=false; render(); } })();
 document.addEventListener('change',e=>{ const g=e.target.dataset&&e.target.dataset.slide; if(g) setSlide(g,+e.target.value); });
 
 </script>

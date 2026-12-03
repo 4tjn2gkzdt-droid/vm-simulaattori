@@ -1,6 +1,12 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Ei tavoitetta':['Inget mål','No target'],
+ 'tutki vapaasti':['utforska fritt','explore freely'],
+ 'ei tavoitetta':['inget mål','no target'],
+ 'Et asettanut tavoitetta, joten en voi sanoa, riittääkö tämä. Parlamentaarisen työryhmän haarukka on 8–11 mrd €.':['Du satte inget mål, så jag kan inte säga om det här räcker. Den parlamentariska arbetsgruppens intervall är 8–11 md €.','You set no target, so I cannot say whether this is enough. The cross-party working group\u2019s range is €8–11bn.'],
+ 'Paina uudelleen: kaikki valinnat poistetaan':['Tryck igen: alla val tas bort','Press again: all choices will be removed'],
+ 'Taustaa: mihin rahat menevät ja miksi menot kasvavat':['Bakgrund: vart pengarna går och varför utgifterna växer','Background: where the money goes and why spending grows'],
  'Lataus ei onnistunut. Kopioi raportti tekstinä.':['Nedladdningen misslyckades. Kopiera rapporten som text.','The download failed. Copy the report as text.'],
  'Lataus peruttiin.':['Nedladdningen avbröts.','Download cancelled.'],
  'Odota hetki ja yritä uudelleen.':['Vänta en stund och försök igen.','Wait a moment and try again.'],
@@ -13,7 +19,7 @@ const L_UI = {
  'Valitse tavoite ja pelitapa. Taustatiedot siitä, mihin rahat menevät ja miksi menot kasvavat, ovat alempana.':['Välj mål och spelsätt. Bakgrunden om vart pengarna går och varför utgifterna växer finns längre ner.','Choose your target and how to play. The background on where the money goes and why spending grows is further down.'],
  'Taustaa ennen kuin aloitat':['Bakgrund innan du börjar','Background before you start'],
  'Tuloveron linja':['Linjen för inkomstskatten','Income tax line'],
- 'Valitse yksi linja. Vasemmalla kevennykset, oikealla kiristykset. Jokaisella on eri painotus.':['Välj en linje. Lättnader till vänster, skärpningar till höger. Var och en har sin egen tyngdpunkt.','Choose one line. Cuts on the left, increases on the right. Each has a different emphasis.'],
+ 'Valitse yksi linja. Ylhäällä kevennykset, alhaalla kiristykset. Jokaisella on eri painotus.':['Välj en linje. Lättnader överst, skärpningar nederst. Var och en har sin egen tyngdpunkt.','Choose one line. Cuts at the top, increases at the bottom. Each has a different emphasis.'],
  'Kevennä':['Lätta','Cut'],
  'Kiristä':['Skärp','Raise'],
  '← Kevennä':['← Lätta','← Cut'],
@@ -100,7 +106,7 @@ const L_UI = {
  'Staattinen arvio: laskettu olettaen, ettei kukaan muuta käyttäytymistään.':['Statisk uppskattning: beräknad som om ingen ändrar sitt beteende.','Static estimate: calculated as if nobody changes their behaviour.'],
  'Epävarma arvio: tulos riippuu siitä, miten ihmiset, yritykset tai alueet reagoivat.':['Osäker uppskattning: resultatet beror på hur människor, företag eller regioner reagerar.','Uncertain estimate: the outcome depends on how people, companies or regions react.'],
  'Mitä pidemmälle tulevaisuuteen katsotaan ja mitä enemmän luku nojaa käyttäytymisen muutoksiin, sitä leveämpi on haarukka. Velkakäyrässä tämä näkyy levenevänä vyöhykkeenä.':['Ju längre fram man ser och ju mer siffran bygger på beteendeförändringar, desto bredare är intervallet. I skuldkurvan syns det som ett band som breddas.','The further ahead you look and the more a figure relies on behaviour changing, the wider the range. On the debt curve this shows as a widening band.'],
- 'Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti.':['Fyra påhittade rådgivare föreslår var sin möjlig helhet. De är utgångspunkter, inte rekommendationer, och du kan ändra dem fritt.','Four made-up advisers each propose one possible package. They are starting points, not recommendations, and you can change them freely.'],
+ 'Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti. Hahmot eivät edusta ammattikuntansa näkemystä.':['Fyra påhittade rådgivare föreslår var sin möjlig helhet. De är utgångspunkter, inte rekommendationer, och du kan ändra dem fritt. Figurerna företräder inte sin yrkeskårs åsikter.','Four made-up advisers each propose one possible package. They are starting points, not recommendations, and you can change them freely. The characters do not represent the views of their professions.'],
  'Pikapeli: kokeile valmista linjaa':['Snabbspel: pröva en färdig linje','Quick play: try a ready-made line'],
  'Kokeile tätä linjaa':['Pröva den här linjen','Try this line'],
  'Näytä välikohtaukset':['Visa mellanscener','Show cutscenes'],
@@ -208,6 +214,12 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^Valintasi yhteensä (.+) mrd €$/, 'Dina val totalt $1 md €', 'Your choices total €$1bn'],
+ [/^Päätöksesi vahvistavat julkista taloutta (.+) mrd eurolla vuoteen 2031 mennessä\. Kun korttien haarukat lasketaan yhteen, tulos on (.+) mrd €\.$/, 'Dina beslut stärker de offentliga finanserna med $1 md euro fram till 2031. När kortens intervall läggs ihop blir resultatet $2 md €.', 'Your decisions strengthen public finances by €$1bn by 2031. Adding up the ranges on the cards gives €$2bn.'],
+ [/^Tulopuolen toimet (.+) ja menopuolen toimet (.+) milj\. € vuoden 2031 tasossa\.$/, 'Åtgärder på inkomstsidan $1 och på utgiftssidan $2 mn € på 2031 års nivå.', 'Revenue measures $1 and spending measures $2 € million at the 2031 level.'],
+ [/^Sopeutus vuoteen 2031: (.+) mrd € \(ei tavoitetta, haarukka (.+)\)$/, 'Anpassning till 2031: $1 md € (inget mål, intervall $2)', 'Consolidation by 2031: €$1bn (no target, range $2)'],
+ [/^Suora henkilöstövähennys: (.+) henkilötyövuotta\. Ei mukana työllisyysarvioiden summassa\.$/, 'Direkt personalminskning: $1 årsverken. Ingår inte i summan av sysselsättningsbedömningarna.', 'Direct staff reduction: $1 person-years. Not included in the total of employment estimates.'],
+ [/^VM:n suuntaa-antavat työllisyysarviot valinnoillesi: yhteensä (.+) henkilötyövuotta \(1 kortti\)\.(.*)$/, 'FM:s riktgivande sysselsättningsbedömningar för dina val: totalt $1 årsverken (1 kort). Bedömningarna ingår inte i skuldkurvan, och FM varnar själv för att de är mycket osäkra.', 'Ministry\u2019s indicative employment estimates for your choices: $1 person-years in total (1 card). They are not included in the debt curve, and the Ministry itself warns they are highly uncertain.'],
  [/^Rahastojen säästö kanavoitu valtiolle: (.+) vuonna 2031$/, 'Fondernas besparing kanaliserad till staten: $1 år 2031', 'Fund saving channelled to the state: $1 in 2031'],
  [/^(\d+) \/ (\d+)$/, '$1 / $2', '$1 / $2'],
  [/^Tulokymmenykset 1 \(pienituloisin\) – 10\. (.+)$/, 'Inkomstdecilerna 1 (lägst inkomst) – 10. {1}', 'Income deciles 1 (lowest income) – 10. {1}'],
@@ -276,7 +288,7 @@ const L_RULES = [
 let LANG = 'fi';
 function trUnits(s){
   if(LANG==='sv') return s.replace(/milj\. €/g,'mn €').replace(/mrd €/g,'md €').replace(/%-yks\./g,'procentenh.').replace(/BKT:sta/g,'av BNP').replace(/€\/kk/g,'€/mån').replace(/\/ v\b/g,'/ år').replace(/henkilötyövuotta/g,'årsverken');
-  if(LANG==='en') return s.replace(/([+−\-±]?)(\d[\d  ]*(?:,\d+)?)\s?milj\. €/g,(m,a,b)=>a+'€'+b.trim()+'m').replace(/([+−\-±]?)(\d[\d  ]*(?:,\d+)?)(?:–(\d[\d  ]*(?:,\d+)?))?\s?mrd €/g,(m,a,b,c)=>a+'€'+b.trim()+(c?'–'+c.trim():'')+'bn').replace(/milj\. €/g,'€ million').replace(/mrd €/g,'€ billion').replace(/%-yks\./g,'pp').replace(/BKT:sta/g,'of GDP').replace(/€\/kk/g,'€/month').replace(/\/ v\b/g,'/ yr').replace(/henkilötyövuotta/g,'person-years').replace(/(\d),(\d)/g,'$1.$2').replace(/(\d) %/g,'$1%');
+  if(LANG==='en') return s.replace(/([+−\-±]?)(\d[\d\u00A0 ]*(?:,\d+)?) \/ (\d[\d\u00A0 ]*(?:,\d+)?) mrd €/g,(m,a,b,c)=>a+'€'+b+' / €'+c+'bn').replace(/([+−\-±]?)(\d[\d  ]*(?:,\d+)?)\s?milj\. €/g,(m,a,b)=>a+'€'+b.trim()+'m').replace(/([+−\-±]?)(\d[\d  ]*(?:,\d+)?)(?:–(\d[\d  ]*(?:,\d+)?))?\s?mrd €/g,(m,a,b,c)=>a+'€'+b.trim()+(c?'–'+c.trim():'')+'bn').replace(/milj\. €/g,'€ million').replace(/mrd €/g,'€ billion').replace(/%-yks\./g,'pp').replace(/BKT:sta/g,'of GDP').replace(/€\/kk/g,'€/month').replace(/\/ v\b/g,'/ yr').replace(/henkilötyövuotta/g,'person-years').replace(/(\d),(\d)/g,'$1.$2').replace(/(\d) %/g,'$1%');
   return s;
 }
 function tr(s){

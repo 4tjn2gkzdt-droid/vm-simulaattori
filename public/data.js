@@ -211,7 +211,7 @@ const TOPICS = [
       ihmiset:'Tavoite on karsia hoitoja, joista ei ole näyttöä. Rajanveto on vaikeaa, ja virheet osuvat potilaisiin.',
       laki:'Terveydenhuoltolain 7 a §; aiheesta on vireillä hallituksen esityksiä.',
       lahde:MRK+', luku 4.12.' },
-    { id:'s2', more:true, age:'old', t:'Kumoa ympärivuorokautisen hoivan henkilöstömitoitus', y1:20, full:40, conf:2, src:'vm', emp:[-734,-734],
+    { id:'s2', more:true, age:'old', t:'Kumoa ympärivuorokautisen hoivan henkilöstömitoitus', y1:20, full:40, conf:2, src:'vm', staff:-734,
       talous:'VM:n arvio: 20 milj. € vuonna 2028 ja 40 milj. € vuodesta 2029. Vähennys on noin 730 henkilötyövuotta. Kaikkien mitoitussääntöjen purku yhteensä olisi VM:n mukaan 61–75 milj. €.',
       ihmiset:'Vähemmän henkilöstöä asiakasta kohden. Laatu- ja turvallisuusriski etenkin pienissä yksiköissä.',
       laki:'VM:n mukaan perustuslaki ei edellytä mitoitusta, mutta laadun ja turvallisuuden vaatimukset on säilytettävä.',
@@ -254,7 +254,7 @@ const TOPICS = [
       laki:'Säästö hyödyttää valtiota ja kuntia vain, jos se kanavoidaan niille työttömyysvakuutusmaksujen kautta.',
       lahde:MRK+', luku 3.6.' },
     { id:'t5', more:true, t:'Poista lapsilisän yksinhuoltajakorotus', age:'young', y1:126, full:118, conf:2, src:'vm', emp:[590,590],
-      talous:'Staattinen säästö 149 milj. €, netto 126 milj. €.',
+      talous:'Staattinen säästö 149 milj. €, netto 126 milj. € vuonna 2028 ja 118 milj. € vuonna 2031.',
       ihmiset:'Pienituloisuus kasvaa 0,19 prosenttiyksikköä (Gini +0,07). Osuu yhden vanhemman perheisiin.',
       lahde:MRK+', luku 3.1.' },
     { id:'t6', more:true, t:'Ota puolison tulot huomioon työttömän yleistuessa', age:'work', y1:0, full:107, conf:3, src:'vm',
@@ -294,7 +294,7 @@ const TOPICS = [
       aika:'Käyttäytymisvaikutuksista on VM:n mukaan vähän tutkimusta.',
       lahde:MRK+', luku 2.17.' },
     { id:'o6', more:true, t:'Lopeta vapaan sivistystyön valtionrahoitus', y1:50, full:204, conf:2, src:'vm',
-      talous:'VM:n arvio: noin 200 milj. €. Säästö pienenee, jos kunnat jatkavat toimintaa omalla rahallaan.',
+      talous:'VM:n arvio: 50 milj. € vuonna 2028 ja noin 200 milj. € vuonna 2031. Säästö pienenee, jos kunnat jatkavat toimintaa omalla rahallaan.',
       ihmiset:'Koskee kansalais- ja työväenopistoja, kansanopistoja ja kesäyliopistoja.',
       lahde:MRK+', luku 2.10.' },
     { id:'o7', more:true, t:'Lakkauta perusopetuksen tasa-arvoraha', age:'young', y1:75, full:75, conf:2, src:'vm',
@@ -358,7 +358,7 @@ const TOPICS = [
       talous:'VM:n esimerkkisarja: vähennys 15 % vuonna 2028, 30 % vuonna 2029 ja 50 % vuodesta 2030, jolloin säästö on 160 milj. €. Määräraha on pääosin pohjoista tukea. Koko tuen lakkauttaminen olisi 350 milj. €.',
       ihmiset:'Osuu Keski- ja Pohjois-Suomen tiloihin; nopeuttaa rakennemuutosta.',
       lahde:MRK+', luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).' },
-    { id:'u6', more:true, t:'Vähennä 400 poliisin henkilötyövuotta', y1:9, full:35, conf:2, src:'vm', emp:[-400,-400],
+    { id:'u6', more:true, t:'Vähennä 400 poliisin henkilötyövuotta', y1:9, full:35, conf:2, src:'vm', staff:-400,
       talous:'VM:n arvio: 35 milj. € vuodesta 2031, kun vähennys on 100 henkilötyövuotta vuodessa.',
       laki:'Lakisääteiset vaatimukset ja poliisitoiminnan vähimmäistaso rajaavat.',
       lahde:MRK+', luku 5.7.' }
@@ -368,19 +368,19 @@ const TOPICS = [
    scale:{v:3400,of:92500,txt:'Valtion T&K-rahoitus 3,4 mrd € = 4 % valtion menoista (2027)'},
    cards:[
     { id:'h1', age:'work', t:'Jätä eläkkeelle jäävien tilalle palkkaamatta koko julkisella sektorilla', y1:1230, full:2458, conf:3, src:'vm',
-      talous:'VM:n esimerkkilaskelma: julkiselta sektorilta jää eläkkeelle noin 33 000 ihmistä, eikä ketään korvata. Vuositasolla valtio 399, kunnat 936 ja hyvinvointialueet 1 123 milj. €. Jos joka kolmas korvataan, valtion osuus putoaa 133 milj. euroon.',
+      talous:'VM:n esimerkkilaskelma: julkiselta sektorilta jää eläkkeelle noin 33 000 ihmistä, eikä ketään korvata. Vuositasolla valtio 399, kunnat 936 ja hyvinvointialueet 1 123 milj. €. Jos joka kolmas korvataan, valtion osuus putoaa 133 milj. euroon. Vuonna 2028 vaikutus on puolet, 1 230 milj. €.',
       ihmiset:'Pääosa eläköityvistä työskentelee kouluissa, hoivassa ja terveydenhuollossa. Samaan aikaan ikääntyminen lisää juuri näiden palvelujen tarvetta.',
       aika:'Säästö syntyy vain, jos työt oikeasti jäävät tekemättä tai tehdään toisin. Muuten kustannus palaa ostopalveluina ja jonoina.',
       laki:'Valtio ei voi määrätä kuntien ja hyvinvointialueiden rekrytoinneista; käytännössä toimi tarkoittaisi rahoituksen leikkausta.',
       lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
     { id:'h2', age:'work', t:'Puolita julkisen sektorin lomarahat', y1:0, full:813, conf:3, src:'vm',
-      talous:'VM:n arvio vuositasolla: valtio 137, kunnat 328 ja hyvinvointialueet 349 milj. €.',
+      talous:'VM:n arvio vuositasolla: valtio 137, kunnat 328 ja hyvinvointialueet 349 milj. €. Vuonna 2028 säästöä ei vielä synny.',
       ihmiset:'Osuu kaikkiin julkisen sektorin työntekijöihin, joista suuri osa on hoitajia ja opettajia.',
       laki:'Lomarahoista on sovittu virka- ja työehtosopimuksissa. VM:n mukaan muutos vaatii neuvottelut ja järjestöjen suostumuksen.',
       esim:'Kilpailukykysopimus leikkasi julkisen sektorin lomarahoja 30 % vuosina 2017–2019.',
       lahde:MRK+', Excel-liite (tarkistettu 3.12.2026).' },
     { id:'h3', group:'tk', t:'Kumoa T&K-rahoituslaki ja pysäytä rahoituksen kasvu', y1:300, full:790, conf:2, src:'vm',
-      talous:'Jo myönnetty rahoitus säilyy, mutta laissa luvattu kasvu jää pois. VM huomauttaa, että T&K on tuottavuuskasvun keskeinen lähde, mutta julkinen raha ei yksin takaa tuloksia.',
+      talous:'VM:n arvio: 300 milj. € vuonna 2028 ja 790 milj. € vuonna 2031. Jo myönnetty rahoitus säilyy, mutta laissa luvattu kasvu jää pois. VM huomauttaa, että T&K on tuottavuuskasvun keskeinen lähde, mutta julkinen raha ei yksin takaa tuloksia.',
       aika:'Vaikutus talouskasvuun näkyisi vasta vuosien päästä ja on vaikea mitata. Siksi luku on merkitty staattiseksi.',
       laki:'T&K-rahoituslaki (1092/2022) on voimassa vuoteen 2030. Sen taustalla on parlamentaarinen sopu neljän prosentin BKT-tavoitteesta.',
       inv:'Ennakoitava T&K-rahoitus on yksi niistä tekijöistä, joiden uskotaan houkuttelevan yritysten tutkimusinvestointeja Suomeen.',
@@ -403,16 +403,16 @@ const TOPICS = [
 ];
 // Keksityt apurit. Eivät esitä ketään todellista henkilöä.
 const ADVISORS = [
- { id:'kam', name:'Kamreeri', role:'Laskee, täyttyykö tavoite', line:'Indeksilinja', color:'#6d5a9c',
+ { id:'kam', cost:'Linjan hinta: suurin erä on hyvinvointialueiden rahoituksen jäädytys, 3,3 mrd €, jota VM pitää oikeudellisesti epävarmana.', name:'Kamreeri', role:'Laskee, täyttyykö tavoite', line:'Indeksilinja', color:'#6d5a9c',
    pitch:'Yksi päätös, monta erää: jäädytetään indeksikorotukset koko vaalikaudeksi ja kanavoidaan eläkesäästö valtiolle. Pelin luvuilla tästä kertyy noin 8 mrd €. Hyvinvointialueiden osuutta VM ei ottanut omaan indeksivaihtoehtoonsa.',
    picks:['e2','s1','t2','o1','p3','u3'], kanav:true },
- { id:'eko', name:'Ekonomisti', role:'Kysyy, mitä kasvulle tapahtuu', line:'Rakenne- ja kulutusverolinja', color:'#3f8f8a',
+ { id:'eko', cost:'Linjan hinta: ruoan arvonlisäveron korotus osuu suhteessa eniten pienituloisiin.', name:'Ekonomisti', role:'Kysyy, mitä kasvulle tapahtuu', line:'Rakenne- ja kulutusverolinja', color:'#3f8f8a',
    pitch:'Valitaan veroista ne, joita VM pitää kasvulle vähiten haitallisina, ja rakenteista ne, joilla on työllisyysvaikutus. Summa jää vajaaksi, ja se kannattaa nähdä.',
    picks:['k1','y3','e1','e3','s3','s7','t4','o2','u1','u2','p0'], kanav:false },
- { id:'hoi', name:'Lähihoitaja', role:'Kertoo, missä leikkaus näkyy', line:'Verolinja', color:'#b3401c',
+ { id:'hoi', cost:'Linjan hinta: VM:n mukaan työn ja yritysten verotuksen kiristäminen heikentää työllisyyttä ja kasvua.', name:'Lähihoitaja', role:'Kertoo, missä leikkaus näkyy', line:'Verolinja', color:'#b3401c',
    pitch:'Palvelut pidetään ja lasku kerätään veroina. Katsotaan, kuinka pitkälle se riittää ja mitä VM sanoo työllisyydestä.',
    picks:['a6','a4','k2','y1','y3','y2','y6','s4','p0'], kanav:false },
- { id:'opi', name:'Opiskelija', role:'Muistuttaa, kuka maksaa velan', line:'Sukupolvilinja', color:'#1f4fa3',
+ { id:'opi', cost:'Linjan hinta: maksussa olevat työeläkkeet jäävät noin 8 % reaalisesti pienemmiksi.', name:'Opiskelija', role:'Muistuttaa, kuka maksaa velan', line:'Sukupolvilinja', color:'#1f4fa3',
    pitch:'Säästö haetaan sieltä, missä menot kasvavat nopeimmin, ja koulutus jätetään rauhaan. Eläkeikä nousee, vaikka hyöty tulee vasta minun eläkevuosinani.',
    picks:['e2','e3','e4','k1','y1','u2','p4','o8'], kanav:true }
 ];
@@ -461,7 +461,7 @@ const HORRORS = {
 };
 const CRITICS = [
  ['Valtiontalouden tarkastusvirasto (tarkastus 14/2026, koski vuoden 2023 kartoituksia)','Epävarma ja hidas työllisyysvaikutus rinnastettiin liian suoraan välittömään budjettisäästöön. Säästöjen vaikutus kulutukseen ja investointeihin jätettiin pois. Osalle säästöarvioista ei esitetty perusteluja, ja tulonjakovaikutuksia olisi pitänyt näyttää laajemmin.'],
- ['Kalevi Sorsa -säätiö (raportti Paras arvaus?, 21.11.2024)','Raportti arvostelee VM:n työllisyysvaikutusarvioita ja esittää niille merkittävästi pienemmän vaihtoehtoisen arvion. VM vastasi kritiikkiin omalla kirjoituksellaan. Luvut ovat pelin aineistossa vielä keräämättä.'],
+ ['Kalevi Sorsa -säätiö, sosialidemokraattinen ajatuspaja (raportti Paras arvaus?, 21.11.2024)','Raportti arvostelee VM:n työllisyysvaikutusarvioita ja esittää niille merkittävästi pienemmän vaihtoehtoisen arvion. VM vastasi kritiikkiin omalla kirjoituksellaan. Luvut ovat pelin aineistossa vielä keräämättä.'],
  ['Talouspolitiikan arviointineuvosto (6.8.2026)','Riippumaton valvoja arvioi, että tehdyt sopeutustoimet riittävät EU:n menosääntöön vuonna 2026 mutta eivät todennäköisesti enää 2027–2028. Neuvosto on vahvistanut VM:n syksyn 2026 talousennusteen.'],
  ['VM itse (kartoitukset 26.10.2026)','Työllisyysarviot ovat suuntaa-antavia ja niihin liittyy suurta epävarmuutta, kokonaiskysynnän vaikutuksia ei ole laskettu, eikä toimien lukuja pidä laskea yhteen. VM on asettanut työryhmän kehittämään vaikutusarviointiaan.']
 ];
@@ -477,5 +477,5 @@ const AGEING = {
 const AGES = { old:['Eläkeläiset ja ikääntyneet','#b3401c'], work:['Työikäiset ja yritykset','#1f4fa3'], young:['Lapset, nuoret ja opiskelijat','#3f8f8a'], all:['Kaikki ikäryhmät','#8b98a8'] };
 const SCALE27 = [[0,0,.1264],[22700,2869.28,.19],[33600,4940.28,.3025],[41400,7299.78,.3325],[53800,11422.78,.375]];
 const PAYS = [2500,3500,5000,8000];
-const SLIDES = { itax:{ title:'Tuloveron linja', lead:'Valitse yksi linja. Vasemmalla kevennykset, oikealla kiristykset. Jokaisella on eri painotus.', lo:'Kevennä', hi:'Kiristä', zero:'Ei muutosta', zeroTxt:'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.', n:7 } };
+const SLIDES = { itax:{ title:'Tuloveron linja', lead:'Valitse yksi linja. Ylhäällä kevennykset, alhaalla kiristykset. Jokaisella on eri painotus.', lo:'Kevennä', hi:'Kiristä', zero:'Ei muutosta', zeroTxt:'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.', n:7 } };
 if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES, SCALE27, PAYS, SLIDES };
