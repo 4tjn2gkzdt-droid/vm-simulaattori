@@ -1212,124 +1212,612 @@ Object.assign(L_CONTENT, {
 "Antalet låginkomsttagare ökar med cirka 11 500 (Gini +0,11). Beroendet av utkomststöd ökar.",
 "The number of people on low incomes rises by about 11,500 (Gini +0.11). Dependence on social assistance grows."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
+"Taustaa: paljonko Suomeen investoidaan ulkomailta?": [
+"Bakgrund: hur mycket investeras i Finland från utlandet?",
+"Background: how much is invested in Finland from abroad?"
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.12.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
+"Ulkomaista pääomaa ei voi säätää budjetissa, mutta moni päätös perustellaan sillä. Siksi on hyvä tietää, mistä puhutaan.": [
+"Utländskt kapital kan inte regleras i budgeten, men många beslut motiveras med det. Därför är det bra att veta vad man talar om.",
+"Foreign capital cannot be set in the budget, but many decisions are justified by it. So it helps to know what is being talked about."
+],
+"Ulkomaisten suorien sijoitusten kanta Suomessa oli 92,5 mrd € vuoden 2025 lopussa. Se kasvoi vuodessa 9,8 mrd €. (Tilastokeskus 18.9.2026)": [
+"Stocken av utländska direktinvesteringar i Finland var 92,5 md € i slutet av 2025. Den växte med 9,8 md € på ett år. (Statistikcentralen 18.9.2026)",
+"The stock of foreign direct investment in Finland was €92.5bn at the end of 2025. It grew by €9.8bn in a year. (Statistics Finland, 18 September 2026)"
+],
+"Suhteessa talouteen kanta on noin 30 % BKT:sta, Ruotsissa noin 74 %. (Invest in Finland 2025)": [
+"I förhållande till ekonomin är stocken cirka 30 % av BNP, i Sverige cirka 74 %. (Invest in Finland 2025)",
+"Relative to the economy the stock is about 30% of GDP; in Sweden it is about 74%. (Invest in Finland 2025)"
+],
+"Mitä ulkomainen investointi käytännössä on": [
+"Vad en utländsk investering är i praktiken",
+"What foreign investment means in practice"
+],
+"Uusi laitos": [
+"Ny anläggning",
+"New facility"
+],
+"Ulkomainen yritys rakentaa Suomeen tehtaan tai datakeskuksen, esimerkiksi Microsoftin datakeskus Espoon Hepokorvessa. Informaatio- ja viestintäalalle virtasi 2,6 mrd € vuonna 2025.": [
+"Ett utländskt företag bygger en fabrik eller ett datacenter i Finland, till exempel Microsofts datacenter i Hepokorpi i Esbo. Till informations- och kommunikationsbranschen flöt 2,6 md € år 2025.",
+"A foreign company builds a factory or data centre in Finland, for example Microsoft's data centre at Hepokorpi in Espoo. The information and communication sector received €2.6bn in 2025."
+],
+"Laajennus tai yritysosto": [
+"Utvidgning eller företagsköp",
+"Expansion or acquisition"
+],
+"Invest in Finland kirjasi 527 ulkomaisen yrityksen investointiprojektia vuonna 2025: uusia tulijoita ja Suomessa jo toimivien laajennuksia. Business Finlandin omien asiakashankkeiden arvo oli 2,63 mrd €, mikä vastaa noin 1 000 työpaikkaa.": [
+"Invest in Finland registrerade 527 utländska företags investeringsprojekt år 2025: nya aktörer och utvidgningar av sådana som redan verkar i Finland. Värdet på Business Finlands egna kundprojekt var 2,63 md €, vilket motsvarar cirka 1 000 arbetsplatser.",
+"Invest in Finland recorded 527 investment projects by foreign companies in 2025: new arrivals and expansions by firms already operating in Finland. Business Finland's own client projects were worth €2.63bn, corresponding to about 1,000 jobs."
+],
+"Konsernin sisäinen rahoitus": [
+"Koncernintern finansiering",
+"Intra-group financing"
+],
+"Tilastokeskuksen mukaan vuoden 2025 kasvua selittivät ennen kaikkea rahoitustaloustoimet. Tilaston kasvu ei siis aina tarkoita uutta rakennusta tai työpaikkaa.": [
+"Enligt Statistikcentralen förklarades tillväxten 2025 framför allt av finansiella transaktioner. Att statistiken växer betyder alltså inte alltid en ny byggnad eller arbetsplats.",
+"According to Statistics Finland, growth in 2025 was explained above all by financial transactions. A rise in the statistic does not always mean a new building or a new job."
+],
+"Valtionlainat": [
+"Statslån",
+"Government bonds"
+],
+"Vain muutama prosentti Suomen valtionvelasta on kotimaisten sijoittajien käsissä (Valtiokonttori 2025). Alijäämä rahoitetaan käytännössä ulkomaisella pääomalla, ja sen hinta on korko.": [
+"Bara några procent av Finlands statsskuld ägs av inhemska placerare (Statskontoret 2025). Underskottet finansieras i praktiken med utländskt kapital, och dess pris är räntan.",
+"Only a few per cent of Finland's central government debt is held by domestic investors (State Treasury 2025). The deficit is in practice financed with foreign capital, and its price is the interest rate."
+],
+"Mihin näiden uskotaan reagoivan": [
+"Vad dessa tros reagera på",
+"What these are believed to respond to"
+],
+"Yhteisöverokanta: alennusta 18 %:iin perusteltiin investoinneilla. VM pitää kilpailukykyistä tasoa perusteltuna, mutta arvioi käyttäytymisvaikutusten koon ja ajoituksen merkittävän epävarmaksi.": [
+"Samfundsskattesatsen: sänkningen till 18 % motiverades med investeringar. FM anser att en konkurrenskraftig nivå är motiverad men bedömer att beteendeeffekternas storlek och tidpunkt är mycket osäkra.",
+"The corporate tax rate: the cut to 18% was justified by investment. The Ministry considers a competitive level justified but regards the size and timing of behavioural effects as highly uncertain."
+],
+"Investointien verohyvitys: vuonna 2025 hyvitystä haettiin 2,9 mrd € 53 hankkeeseen. Myönnetyt hyvitykset maksavat valtiolle keskimäärin noin 77 milj. € vuodessa 20 vuoden ajan.": [
+"Skattegottgörelse för investeringar: år 2025 söktes gottgörelse för 2,9 md € till 53 projekt. De beviljade gottgörelserna kostar staten i genomsnitt cirka 77 mn € per år i 20 år.",
+"The investment tax credit: in 2025 credits worth €2.9bn were applied for, covering 53 projects. Credits granted cost the state about €77m a year on average for 20 years."
+],
+"Valtion luottokelpoisuus: mitä jyrkemmin velka kasvaa, sitä korkeampaa korkoa lainanantajat vaativat. Tämän näet velkanäkymän korkosäätimestä ja kauhuskenaarioista.": [
+"Statens kreditvärdighet: ju brantare skulden växer, desto högre ränta kräver långivarna. Det ser du i skuldvyns ränteregulator och i skräckscenarierna.",
+"The state's creditworthiness: the faster debt grows, the higher the interest lenders demand. You can see this in the interest rate slider in the debt view and in the horror scenarios."
+],
+"Osaava työvoima, tutkimus, luvituksen nopeus ja energian hinta mainitaan usein. Pelin aineistossa ei ole vielä lähdettä, joka mittaisi niiden vaikutuksen.": [
+"Kunnig arbetskraft, forskning, snabb tillståndsprocess och energipriset nämns ofta. I spelets material finns ännu ingen källa som mäter deras effekt.",
+"A skilled workforce, research, fast permitting and energy prices are often mentioned. The game's material does not yet include a source that measures their effect."
+],
+"Lähteet: Tilastokeskus (ulkomaiset suorat sijoitukset 2025), Business Finland / Invest in Finland 2025–2026, Valtiokonttori (velanhallinnan vuosikatsaus 2025), VM: Verokartoitus 2026, luku 6.": [
+"Källor: Statistikcentralen (utländska direktinvesteringar 2025), Business Finland / Invest in Finland 2025–2026, Statskontoret (årsöversikt över skuldhanteringen 2025), FM: Skattekartläggning 2026, kapitel 6.",
+"Sources: Statistics Finland (foreign direct investment 2025), Business Finland / Invest in Finland 2025–2026, State Treasury (debt management annual review 2025), Ministry of Finance: Tax review 2026, chapter 6."
+],
+"Jäädytä korkeakoulujen indeksikorotukset vaalikaudeksi": [
+"Frys högskolornas indexhöjningar för valperioden",
+"Freeze index increases for universities for the term"
+],
+"VM:n arvio: 90 milj. € vuonna 2028 ja 350 milj. € vuonna 2031.": [
+"FM:s uppskattning: 90 mn € år 2028 och 350 mn € år 2031.",
+"The Ministry's estimate: €90m in 2028 and €350m in 2031."
+],
+"Korkeakoulut tarvitsevat muita tulonlähteitä, esimerkiksi lukuvuosimaksuja, tai karsivat opetusta ja tutkimusta.": [
+"Högskolorna behöver andra inkomstkällor, till exempel terminsavgifter, eller skär i undervisning och forskning.",
+"Universities need other income, for example tuition fees, or they cut teaching and research."
+],
+"Vaikutus osaamistasoon ja T&K-toimintaan näkyy viiveellä eikä ole mukana luvussa.": [
+"Effekten på kunskapsnivån och FoU-verksamheten syns med fördröjning och ingår inte i siffran.",
+"The effect on skill levels and R&D shows with a lag and is not in the figure."
+],
+"VM ei näe erityistä estettä.": [
+"FM ser inget särskilt hinder.",
+"The Ministry sees no particular obstacle."
+],
+"Osaava työvoima ja tutkimus mainitaan usein syynä sijoittua Suomeen. Pelin aineistossa ei ole vielä lähdettä, joka mittaisi korkeakoulurahoituksen vaikutuksen ulkomaisiin investointeihin.": [
+"Kunnig arbetskraft och forskning nämns ofta som skäl att etablera sig i Finland. I spelets material finns ännu ingen källa som mäter högskolefinansieringens effekt på utländska investeringar.",
+"A skilled workforce and research are often cited as reasons to locate in Finland. The game's material does not yet include a source measuring the effect of university funding on foreign investment."
+],
+"Vähennä aikuisten toisen tutkinnon ammatillista koulutusta 300 milj. eurolla": [
+"Minska vuxnas yrkesutbildning för en andra examen med 300 mn euro",
+"Cut adult vocational education for a second qualification by €300 million"
+],
+"Menosäästö on 300 milj. €, mutta VM:n mukaan nettosäästö on pitkällä aikavälillä noin 159 milj. € vuodessa, koska työllisyys ja verotulot heikkenevät.": [
+"Utgiftsbesparingen är 300 mn €, men enligt FM är nettobesparingen på lång sikt cirka 159 mn € per år, eftersom sysselsättningen och skatteinkomsterna försvagas.",
+"The spending cut is €300m, but according to the Ministry the long-run net saving is about €159m a year, because employment and tax revenue weaken."
+],
+"Osuu alanvaihtajiin ja työttömiin, jotka kouluttautuvat uuteen ammattiin.": [
+"Träffar dem som byter bransch och arbetslösa som utbildar sig till ett nytt yrke.",
+"Affects career changers and unemployed people retraining for a new occupation."
+],
+"Selvä esimerkki dynaamisesta vaikutuksesta: lähes puolet säästöstä häviää ajan myötä.": [
+"Ett tydligt exempel på en dynamisk effekt: nästan hälften av besparingen försvinner med tiden.",
+"A clear example of a dynamic effect: almost half of the saving disappears over time."
+],
+"nettosäästö kutistuu noin 159 milj. euroon vuodessa, kun verotulot pienenevät": [
+"nettobesparingen krymper till cirka 159 mn euro per år när skatteinkomsterna minskar",
+"the net saving shrinks to about €159 million a year as tax revenue falls"
+],
+"Palauta varhaiskasvatusmaksut vuotta 2017 edeltäneelle tasolle": [
+"Återställ avgifterna för småbarnspedagogik till nivån före 2017",
+"Return early childhood education fees to their pre-2017 level"
+],
+"VM:n Excel-liitteen mukaan 82 milj. € vuonna 2028 ja 196 milj. € vuodesta 2029. Kartoituksen muistiossa nettoarvio on 176 milj. €. VM arvioi työllisyyden heikkenevän noin 6 600 henkilötyövuotta, kun työnteko kannattaa pienten lasten vanhemmille huonommin.": [
+"Enligt FM:s Excel-bilaga 82 mn € år 2028 och 196 mn € från 2029. I kartläggningens promemoria är nettouppskattningen 176 mn €. FM uppskattar att sysselsättningen försvagas med cirka 6 600 årsverken, när det lönar sig sämre för småbarnsföräldrar att arbeta.",
+"According to the Ministry's Excel annex, €82m in 2028 and €196m from 2029. The review memo gives a net estimate of €176m. The Ministry estimates employment falls by about 6,600 person-years, as work pays less for parents of small children."
+],
+"Osuu pienten lasten perheisiin, eniten keskituloisiin.": [
+"Träffar småbarnsfamiljer, mest dem med medelhöga inkomster.",
+"Falls on families with small children, most on middle earners."
+],
+"Tuotto heti, työllisyyshaitta kasvaa vuosien mittaan. VM pitää työllisyysarviota epävarmana.": [
+"Intäkt genast, skadan för sysselsättningen växer med åren. FM anser sysselsättningsbedömningen vara osäker.",
+"Revenue at once; the harm to employment grows over the years. The Ministry regards the employment estimate as uncertain."
+],
+"Puolita opintoraha": [
+"Halvera studiepenningen",
+"Halve the study grant"
+],
+"VM:n arvio: 97 milj. € vuonna 2028 ja 194 milj. € vuodesta 2029, kun opintorahaa alennetaan ja opintolainan valtiontakausta nostetaan. Verotulot pienenevät noin 10 % säästöstä, ja toimeentulotuki voi kasvaa.": [
+"FM:s uppskattning: 97 mn € år 2028 och 194 mn € från 2029, när studiepenningen sänks och statsborgen för studielån höjs. Skatteinkomsterna minskar med cirka 10 % av besparingen, och utkomststödet kan öka.",
+"The Ministry's estimate: €97m in 2028 and €194m from 2029, with the grant lowered and the state guarantee for student loans raised. Tax revenue falls by about 10% of the saving, and social assistance may rise."
+],
+"Opiskelijat ottavat enemmän lainaa tai tekevät enemmän töitä, mikä voi hidastaa valmistumista.": [
+"Studerande tar mer lån eller arbetar mer, vilket kan fördröja examen.",
+"Students borrow more or work more, which may delay graduation."
+],
+"Käyttäytymisvaikutuksista on VM:n mukaan vähän tutkimusta.": [
+"Enligt FM finns det lite forskning om beteendeeffekterna.",
+"According to the Ministry there is little research on the behavioural effects."
+],
+"Lopeta vapaan sivistystyön valtionrahoitus": [
+"Sluta med statsfinansieringen av det fria bildningsarbetet",
+"End central government funding for liberal adult education"
+],
+"VM:n arvio: noin 200 milj. €. Säästö pienenee, jos kunnat jatkavat toimintaa omalla rahallaan.": [
+"FM:s uppskattning: cirka 200 mn €. Besparingen minskar om kommunerna fortsätter verksamheten med egna pengar.",
+"The Ministry's estimate: about €200m. The saving shrinks if municipalities carry on the activity with their own money."
+],
+"Koskee kansalais- ja työväenopistoja, kansanopistoja ja kesäyliopistoja.": [
+"Gäller medborgar- och arbetarinstitut, folkhögskolor och sommaruniversitet.",
+"Affects adult education centres, folk high schools and summer universities."
+],
+"Lakkauta perusopetuksen tasa-arvoraha": [
+"Slopa jämlikhetspengen i den grundläggande utbildningen",
+"Abolish the equality grant in basic education"
+],
+"Valtion säästö 75 milj. €. VM:n mukaan rahan vaikuttavuudesta ei ole suoraa näyttöä.": [
+"Statens besparing 75 mn €. Enligt FM finns inget direkt belägg för pengarnas effekt.",
+"The state saves €75m. According to the Ministry there is no direct evidence of the grant's effectiveness."
+],
+"Raha on kohdennettu kouluille, joiden alueella on paljon heikommassa asemassa olevia perheitä.": [
+"Pengarna är riktade till skolor i områden med många familjer i svagare ställning.",
+"The money is targeted at schools in areas with many disadvantaged families."
+],
+"Lisää 200 milj. € perusopetukseen": [
+"Lägg 200 mn € till på den grundläggande utbildningen",
+"Add €200 million to basic education"
+],
+"Lisärahoitus kasvattaa alijäämää täydellä summalla. Oppimistulosten pitkän ajan vaikutuksesta kasvuun ei ole pelin aineistossa vielä arviota.": [
+"Tilläggsfinansieringen ökar underskottet med hela beloppet. I spelets material finns ännu ingen bedömning av inlärningsresultatens effekt på tillväxten på lång sikt.",
+"The extra funding raises the deficit by the full amount. The game's material does not yet include an estimate of the long-run effect of learning outcomes on growth."
+],
+"Hyödyttää oppilaita ja opettajia; vaikutus riippuu kohdennuksesta.": [
+"Gynnar elever och lärare; effekten beror på inriktningen.",
+"Benefits pupils and teachers; the effect depends on targeting."
+],
+"Pidä nykyinen suunnitelma": [
+"Behåll den nuvarande planen",
+"Keep the current plan"
+],
+"Naton määritelmän mukaiset puolustusmenot nousevat noin 3,2 %:iin BKT:sta vuonna 2030 ja 3,5 %:iin vuoteen 2035 mennessä. Kasvu sisältyy jo perusuraan.": [
+"Försvarsutgifterna enligt Natos definition stiger till cirka 3,2 % av BNP år 2030 och till 3,5 % fram till 2035. Ökningen ingår redan i basbanan.",
+"Defence spending on the NATO definition rises to about 3.2% of GDP in 2030 and to 3.5% by 2035. The increase is already in the baseline."
+],
+"Nato-maat sitoutuivat Haagissa 2025 nostamaan puolustusmenot 3,5 %:iin BKT:sta vuoteen 2035 mennessä. Sitoumus on poliittinen.": [
+"Natoländerna förband sig i Haag 2025 att höja försvarsutgifterna till 3,5 % av BNP fram till 2035. Åtagandet är politiskt.",
+"In The Hague in 2025 NATO countries committed to raising defence spending to 3.5% of GDP by 2035. The commitment is political."
+],
+"Kehyspäätös 2027–2030; PuVL 8/2026.": [
+"Rambeslutet 2027–2030; FsUU 8/2026.",
+"Spending limits decision 2027–2030; Defence Committee statement PuVL 8/2026."
+],
+"Tingi Nato-tavoitteen aikataulusta 0,1 prosenttiyksikköä": [
+"Pruta 0,1 procentenheter på tidtabellen för Natomålet",
+"Slip the NATO target timetable by 0.1 percentage points"
+],
+"VM:n arvio: 309 milj. € vuonna 2028 ja 322 milj. € vuonna 2031. VM korostaa, että kyse on tavoitteen joustosta, ei pysyvästä säästöstä.": [
+"FM:s uppskattning: 309 mn € år 2028 och 322 mn € år 2031. FM betonar att det är fråga om flexibilitet i målet, inte en bestående besparing.",
+"The Ministry's estimate: €309m in 2028 and €322m in 2031. The Ministry stresses that this is flexibility in the target, not a permanent saving."
+],
+"Ei suoraa tulonjakovaikutusta. Puolustusministeriön raportin mukaan tarpeet ylittävät jo 3,5 %:n tason.": [
+"Ingen direkt effekt på inkomstfördelningen. Enligt försvarsministeriets rapport överstiger behoven redan nivån 3,5 %.",
+"No direct distributional effect. According to a Ministry of Defence report, needs already exceed the 3.5% level."
+],
+"Taso on kirittävä kiinni ennen vuotta 2035, joten säästö on lainaa tulevilta vuosilta.": [
+"Nivån måste tas igen före 2035, så besparingen är ett lån från kommande år.",
+"The level has to be caught up before 2035, so the saving is borrowed from future years."
+],
+"Poikkeaa Naton jäsensitoumuksen aikataulusta.": [
+"Avviker från tidtabellen i Natos medlemsåtagande.",
+"Departs from the timetable of the NATO membership commitment."
+],
+"säästö poistuu vuoteen 2035 mennessä, kun 3,5 %:n taso on saavutettava": [
+"besparingen försvinner fram till 2035, när nivån 3,5 % måste nås",
+"the saving disappears by 2035, when the 3.5% level must be reached"
+],
+"Tingi Nato-tavoitteen aikataulusta 0,2 prosenttiyksikköä": [
+"Pruta 0,2 procentenheter på tidtabellen för Natomålet",
+"Slip the NATO target timetable by 0.2 percentage points"
+],
+"VM:n vaihtoehto \"vieläkin maltillisemmasta\" toimeenpanosta: 644 milj. € vuonna 2031, ei vaikutusta vielä vuonna 2028.": [
+"FM:s alternativ med ett \"ännu mer måttfullt\" genomförande: 644 mn € år 2031, ingen effekt ännu år 2028.",
+"The Ministry's option of an \"even more moderate\" implementation: €644m in 2031, no effect yet in 2028."
+],
+"Mitä suurempi lykkäys, sitä jyrkempi nousu 2030-luvun alussa.": [
+"Ju större uppskov, desto brantare ökning i början av 2030-talet.",
+"The bigger the delay, the steeper the rise in the early 2030s."
+],
+"säästö poistuu vuoteen 2035 mennessä": [
+"besparingen försvinner fram till 2035",
+"the saving disappears by 2035"
+],
+"Jäädytä puolustusmenojen indeksikorotukset vaalikaudeksi": [
+"Frys försvarsutgifternas indexhöjningar för valperioden",
+"Freeze index increases in defence spending for the term"
+],
+"VM:n Excel-liitteen mukaan toimintamenojen indeksitarkistuksista luopuminen 35 → 175 milj. € ja materiaalihankintojen 46 → 485 milj. € vuosina 2028–2031.": [
+"Enligt FM:s Excel-bilaga ger slopade indexjusteringar av omkostnaderna 35 → 175 mn € och av materielanskaffningarna 46 → 485 mn € åren 2028–2031.",
+"According to the Ministry's Excel annex, dropping index adjustments saves 35 → 175 € million on operating costs and 46 → 485 € million on equipment procurement in 2028–2031."
+],
+"VM:n mukaan voi vaatia harkinnanvaraisen lisäyksen viimeistään 2035, jotta Nato-taso täyttyy.": [
+"Enligt FM kan det krävas ett tillägg enligt prövning senast 2035 för att Natonivån ska uppfyllas.",
+"According to the Ministry a discretionary top-up may be needed by 2035 at the latest to meet the NATO level."
+],
+"Indeksointi on sopimusperusteinen eikä vaadi lainmuutosta.": [
+"Indexeringen bygger på avtal och kräver ingen lagändring.",
+"The indexation is contract-based and needs no change in the law."
+],
+"Nopeuta: 3,5 % BKT:sta jo vuonna 2031": [
+"Skynda på: 3,5 % av BNP redan 2031",
+"Speed up: 3.5% of GDP already in 2031"
+],
+"Nato-taso saavutetaan neljä vuotta etuajassa. Lisämeno on noin 0,8 mrd € vuonna 2031.": [
+"Natonivån nås fyra år i förtid. Tilläggsutgiften är cirka 0,8 md € år 2031.",
+"The NATO level is reached four years early. The extra cost is about €0.8bn in 2031."
+],
+"Puolustusteollisuuden kapasiteetti rajoittaa, kuinka nopeasti rahaa voi käyttää.": [
+"Försvarsindustrins kapacitet begränsar hur snabbt pengarna kan användas.",
+"Defence industry capacity limits how fast the money can be spent."
+],
+"Laskettu VM:n yksikköhinnasta (0,1 %-yks. ≈ 0,32 mrd €).": [
+"Beräknat utifrån FM:s enhetspris (0,1 procentenhet ≈ 0,32 md €).",
+"Calculated from the Ministry's unit price (0.1 pp ≈ €0.32bn)."
+],
+"Jäädytä kuntien valtionosuuksien indeksikorotukset vaalikaudeksi": [
+"Frys indexhöjningarna i kommunernas statsandelar för valperioden",
+"Freeze index increases in central government transfers to municipalities for the term"
+],
+"VM:n arvio: peruspalvelujen valtionosuudet 110 → 390 milj. € ja muut valtionosuudet 80 → 300 milj. €. Jälkikäteinen kustannustenjaon tarkistus voi kumota osan säästöstä.": [
+"FM:s uppskattning: statsandelarna för basservice 110 → 390 mn € och övriga statsandelar 80 → 300 mn €. Den justering av kostnadsfördelningen som görs i efterhand kan upphäva en del av besparingen.",
+"The Ministry's estimate: transfers for basic services 110 → 390 € million and other transfers 80 → 300 € million. The retrospective cost-sharing adjustment may cancel part of the saving."
+],
+"Kunnat joko tehostavat, karsivat kouluja ja varhaiskasvatusta tai nostavat kunnallisveroa.": [
+"Kommunerna effektiviserar, skär i skolor och småbarnspedagogik eller höjer kommunalskatten.",
+"Municipalities either become more efficient, cut schools and early childhood education, or raise municipal tax."
+],
+"Kuntien itsehallinto ja rahoitusperiaate (perustuslaki 121 §).": [
+"Kommunernas självstyrelse och finansieringsprincipen (grundlagen 121 §).",
+"Municipal self-government and the funding principle (Constitution, section 121)."
+],
+"Aja varsinainen kehitysyhteistyö asteittain alas": [
+"Kör stegvis ner det egentliga utvecklingssamarbetet",
+"Phase out development cooperation proper"
+],
+"VM:n Excel-liitteen mukaan lakkauttaminen tai tason merkittävä alentaminen säästää 40 milj. € vuonna 2028, 220 milj. € vuonna 2031 ja 480 milj. € vuonna 2035. Monivuotiset sitoumukset hidastavat säästöä.": [
+"Enligt FM:s Excel-bilaga sparar ett slopande eller en betydande sänkning av nivån 40 mn € år 2028, 220 mn € år 2031 och 480 mn € år 2035. Fleråriga åtaganden bromsar besparingen.",
+"According to the Ministry's Excel annex, ending it or lowering the level substantially saves €40m in 2028, €220m in 2031 and €480m in 2035. Multi-year commitments slow the saving."
+],
+"Vaikutus kohdistuu avun saajiin maailman köyhimmissä maissa. VM mainitsee mainehaitan riskin Suomelle.": [
+"Effekten träffar biståndsmottagare i världens fattigaste länder. FM nämner risken för skada på Finlands anseende.",
+"The effect falls on aid recipients in the world's poorest countries. The Ministry mentions a risk of reputational harm to Finland."
+],
+"YK:n 0,7 %:n tavoite on poliittinen sitoumus.": [
+"FN:s mål på 0,7 % är ett politiskt åtagande.",
+"The UN's 0.7% target is a political commitment."
+],
+"480 milj. € vuonna 2035": [
+"480 mn € år 2035",
+"€480m in 2035"
+],
+"Vähennä maatalouden kokonaan kansallisesti rahoitettua CAP-tukea": [
+"Minska det helt nationellt finansierade CAP-stödet till jordbruket",
+"Reduce the wholly nationally funded CAP support for agriculture"
+],
+"VM:n arvio: 32 milj. € vuonna 2028 ja 200 milj. € vuonna 2031. Koko kansallisen lisärahoituksen lakkauttaminen olisi 320 milj. €.": [
+"FM:s uppskattning: 32 mn € år 2028 och 200 mn € år 2031. Att slopa hela den nationella tilläggsfinansieringen skulle ge 320 mn €.",
+"The Ministry's estimate: €32m in 2028 and €200m in 2031. Ending all national top-up funding would save €320m."
+],
+"Osuu maatilojen tuloihin ja jatkuvuuteen, eniten pohjoisessa ja itäisessä Suomessa.": [
+"Träffar gårdarnas inkomster och kontinuitet, mest i norra och östra Finland.",
+"Affects farm incomes and continuity, most in northern and eastern Finland."
+],
+"EU:n yhteisen maatalouspolitiikan säännöt määräävät vähimmäisosuudet.": [
+"Reglerna i EU:s gemensamma jordbrukspolitik bestämmer minimiandelarna.",
+"The rules of the EU's common agricultural policy set minimum shares."
+],
+"Laske maa- ja puutarhatalouden kansallista tukea asteittain": [
+"Sänk det nationella stödet till jordbruk och trädgårdsodling stegvis",
+"Gradually lower national aid for agriculture and horticulture"
+],
+"VM:n esimerkkisarja: vähennys 15 % vuonna 2028, 30 % vuonna 2029 ja 50 % vuodesta 2030, jolloin säästö on 160 milj. €. Määräraha on pääosin pohjoista tukea. Koko tuen lakkauttaminen olisi 350 milj. €.": [
+"FM:s exempelserie: minskning 15 % år 2028, 30 % år 2029 och 50 % från 2030, då besparingen är 160 mn €. Anslaget är till största delen nordligt stöd. Att slopa hela stödet skulle ge 350 mn €.",
+"The Ministry's illustrative path: a 15% cut in 2028, 30% in 2029 and 50% from 2030, when the saving is €160m. The appropriation is mostly northern aid. Ending the aid altogether would save €350m."
+],
+"Osuu Keski- ja Pohjois-Suomen tiloihin; nopeuttaa rakennemuutosta.": [
+"Träffar gårdar i mellersta och norra Finland; påskyndar strukturomvandlingen.",
+"Affects farms in central and northern Finland; speeds up structural change."
+],
+"Vähennä 400 poliisin henkilötyövuotta": [
+"Minska polisen med 400 årsverken",
+"Cut 400 police person-years"
+],
+"VM:n arvio: 35 milj. € vuodesta 2031, kun vähennys on 100 henkilötyövuotta vuodessa.": [
+"FM:s uppskattning: 35 mn € från 2031, när minskningen är 100 årsverken per år.",
+"The Ministry's estimate: €35m from 2031, with a reduction of 100 person-years a year."
+],
+"Lakisääteiset vaatimukset ja poliisitoiminnan vähimmäistaso rajaavat.": [
+"Lagstadgade krav och polisverksamhetens miniminivå sätter gränser.",
+"Statutory requirements and the minimum level of policing set limits."
+],
+"Jätä eläkkeelle jäävien tilalle palkkaamatta koko julkisella sektorilla": [
+"Låt bli att ersätta dem som går i pension i hela den offentliga sektorn",
+"Do not replace retirees anywhere in the public sector"
+],
+"VM:n esimerkkilaskelma: julkiselta sektorilta jää eläkkeelle noin 33 000 ihmistä, eikä ketään korvata. Vuositasolla valtio 399, kunnat 936 ja hyvinvointialueet 1 123 milj. €. Jos joka kolmas korvataan, valtion osuus putoaa 133 milj. euroon.": [
+"FM:s exempelberäkning: cirka 33 000 personer går i pension från den offentliga sektorn, och ingen ersätts. På årsnivå staten 399, kommunerna 936 och välfärdsområdena 1 123 mn €. Om var tredje ersätts sjunker statens andel till 133 mn euro.",
+"The Ministry's illustrative calculation: about 33,000 people retire from the public sector and none is replaced. Per year: state 399, municipalities 936 and wellbeing services counties 1 123 € million. If every third is replaced, the state's share falls to €133 million."
+],
+"Pääosa eläköityvistä työskentelee kouluissa, hoivassa ja terveydenhuollossa. Samaan aikaan ikääntyminen lisää juuri näiden palvelujen tarvetta.": [
+"Största delen av dem som går i pension arbetar i skolor, omsorg och hälsovård. Samtidigt ökar åldrandet behovet av just dessa tjänster.",
+"Most of those retiring work in schools, care and health services. At the same time ageing increases the need for exactly these services."
+],
+"Säästö syntyy vain, jos työt oikeasti jäävät tekemättä tai tehdään toisin. Muuten kustannus palaa ostopalveluina ja jonoina.": [
+"Besparingen uppstår bara om arbetet verkligen blir ogjort eller görs på annat sätt. Annars kommer kostnaden tillbaka som köpta tjänster och köer.",
+"The saving arises only if the work really goes undone or is done differently. Otherwise the cost returns as purchased services and queues."
+],
+"Valtio ei voi määrätä kuntien ja hyvinvointialueiden rekrytoinneista; käytännössä toimi tarkoittaisi rahoituksen leikkausta.": [
+"Staten kan inte bestämma över kommunernas och välfärdsområdenas rekryteringar; i praktiken skulle åtgärden innebära en nedskärning av finansieringen.",
+"The state cannot dictate hiring by municipalities and counties; in practice the measure would mean a funding cut."
+],
+"Puolita julkisen sektorin lomarahat": [
+"Halvera semesterpenningen i den offentliga sektorn",
+"Halve holiday bonuses in the public sector"
+],
+"VM:n arvio vuositasolla: valtio 137, kunnat 328 ja hyvinvointialueet 349 milj. €.": [
+"FM:s uppskattning på årsnivå: staten 137, kommunerna 328 och välfärdsområdena 349 mn €.",
+"The Ministry's annual estimate: state 137, municipalities 328 and wellbeing services counties 349 € million."
+],
+"Osuu kaikkiin julkisen sektorin työntekijöihin, joista suuri osa on hoitajia ja opettajia.": [
+"Träffar alla anställda i den offentliga sektorn, av vilka en stor del är vårdare och lärare.",
+"Affects all public sector employees, a large share of whom are nurses and teachers."
+],
+"Lomarahoista on sovittu virka- ja työehtosopimuksissa. VM:n mukaan muutos vaatii neuvottelut ja järjestöjen suostumuksen.": [
+"Om semesterpenningen har avtalats i tjänste- och arbetskollektivavtalen. Enligt FM kräver en ändring förhandlingar och organisationernas samtycke.",
+"Holiday bonuses are agreed in collective agreements. According to the Ministry a change requires negotiations and the unions' consent."
+],
+"Kilpailukykysopimus leikkasi julkisen sektorin lomarahoja 30 % vuosina 2017–2019.": [
+"Konkurrenskraftsavtalet skar ner den offentliga sektorns semesterpenning med 30 % åren 2017–2019.",
+"The Competitiveness Pact cut public sector holiday bonuses by 30% in 2017–2019."
+],
+"Kumoa T&K-rahoituslaki ja pysäytä rahoituksen kasvu": [
+"Upphäv lagen om FoU-finansiering och stoppa finansieringens tillväxt",
+"Repeal the R&D Funding Act and halt the growth in funding"
+],
+"Jo myönnetty rahoitus säilyy, mutta laissa luvattu kasvu jää pois. VM huomauttaa, että T&K on tuottavuuskasvun keskeinen lähde, mutta julkinen raha ei yksin takaa tuloksia.": [
+"Redan beviljad finansiering består, men den tillväxt lagen utlovar uteblir. FM påpekar att FoU är en central källa till produktivitetstillväxt, men att offentliga pengar inte ensamma garanterar resultat.",
+"Funding already granted remains, but the growth promised in the Act is dropped. The Ministry notes that R&D is a key source of productivity growth, but public money alone does not guarantee results."
+],
+"Vaikutus talouskasvuun näkyisi vasta vuosien päästä ja on vaikea mitata. Siksi luku on merkitty staattiseksi.": [
+"Effekten på den ekonomiska tillväxten skulle synas först efter flera år och är svår att mäta. Därför är siffran märkt som statisk.",
+"The effect on economic growth would show only after years and is hard to measure. That is why the figure is marked as static."
+],
+"T&K-rahoituslaki (1092/2022) on voimassa vuoteen 2030. Sen taustalla on parlamentaarinen sopu neljän prosentin BKT-tavoitteesta.": [
+"Lagen om FoU-finansiering (1092/2022) gäller till 2030. Bakom den finns en parlamentarisk överenskommelse om målet fyra procent av BNP.",
+"The R&D Funding Act (1092/2022) is in force until 2030. Behind it is a cross-party agreement on a target of four per cent of GDP."
+],
+"Ennakoitava T&K-rahoitus on yksi niistä tekijöistä, joiden uskotaan houkuttelevan yritysten tutkimusinvestointeja Suomeen.": [
+"Förutsägbar FoU-finansiering är en av de faktorer som tros locka företagens forskningsinvesteringar till Finland.",
+"Predictable R&D funding is one of the factors believed to attract corporate research investment to Finland."
+],
+"Kumoa T&K-rahoituslaki ja palauta rahoitus vuoden 2023 tasolle": [
+"Upphäv lagen om FoU-finansiering och återställ finansieringen till 2023 års nivå",
+"Repeal the R&D Funding Act and return funding to its 2023 level"
+],
+"T&K-rahoitus palaisi noin 2,35 mrd euroon. VM:n mukaan tämä voi vähentää Suomessa tehtävää tutkimus- ja kehitystyötä.": [
+"FoU-finansieringen skulle återgå till cirka 2,35 md euro. Enligt FM kan detta minska det forsknings- och utvecklingsarbete som görs i Finland.",
+"R&D funding would return to about €2.35 billion. According to the Ministry this may reduce the research and development done in Finland."
+],
+"Pitkän aikavälin kasvuvaikutus on negatiivinen mutta sen suuruutta ei tunneta.": [
+"Tillväxteffekten på lång sikt är negativ men dess storlek är okänd.",
+"The long-run effect on growth is negative but its size is unknown."
+],
+"Sama kuin edellä; lisäksi jo tehtyjä monivuotisia rahoituspäätöksiä ei voi perua.": [
+"Samma som ovan; dessutom kan redan fattade fleråriga finansieringsbeslut inte återtas.",
+"As above; in addition, multi-year funding decisions already made cannot be reversed."
+],
+"Kokoa valtionavustukset 63 viranomaiselta yhdelle–kolmelle": [
+"Samla statsunderstöden från 63 myndigheter till en–tre",
+"Consolidate state grants from 63 authorities into one to three"
+],
+"Valtionavustuksia myönnettiin 4,3 mrd € vuonna 2025, 150 budjettimomentilta ja lähes 67 000 päätöksellä. VM:n 800 milj. € on esimerkinomainen ja toteutuisi aikaisintaan 2031.": [
+"Statsunderstöd beviljades för 4,3 md € år 2025, från 150 budgetmoment och med nästan 67 000 beslut. FM:s 800 mn € är ett exempel och skulle förverkligas tidigast 2031.",
+"State grants worth €4.3bn were awarded in 2025, from 150 budget items and in almost 67,000 decisions. The Ministry's €800m is illustrative and would materialise in 2031 at the earliest."
+],
+"Säästö ei synny hallinnosta vaan siitä, että avustuksia jaetaan vähemmän: järjestöille, kulttuurille, liikunnalle ja yrityksille.": [
+"Besparingen uppstår inte i förvaltningen utan av att mindre understöd delas ut: till organisationer, kultur, idrott och företag.",
+"The saving comes not from administration but from handing out less in grants: to organisations, culture, sport and companies."
+],
+"Iso uudistus; vaalikauden aikana ehtii voimaan vasta viimeisenä vuonna.": [
+"En stor reform; under valperioden hinner den träda i kraft först det sista året.",
+"A big reform; within the term it can take effect only in the final year."
+],
+"Rajoita valtion hankintoja prosenttiyksiköllä vuodessa": [
+"Begränsa statens upphandlingar med en procentenhet per år",
+"Limit central government procurement by one percentage point a year"
+],
+"Valtio hankki 10,6 mrd eurolla vuonna 2025, josta 4,4 mrd € toimintamenoista. VM viittaa tutkimuksiin, joiden mukaan yhteishankinnat säästävät keskimäärin 16 %.": [
+"Staten upphandlade för 10,6 md euro år 2025, varav 4,4 md € från omkostnaderna. FM hänvisar till undersökningar enligt vilka gemensam upphandling sparar i genomsnitt 16 %.",
+"The state procured €10.6 billion worth in 2025, of which €4.4bn from operating costs. The Ministry cites studies finding that joint procurement saves 16% on average."
+],
+"VM:n mukaan sovitettava yhteen muiden toimintamenosäästöjen kanssa, muuten sama säästö lasketaan kahdesti.": [
+"Måste enligt FM samordnas med andra besparingar i omkostnaderna, annars räknas samma besparing två gånger.",
+"According to the Ministry this must be coordinated with other operating cost savings, otherwise the same saving is counted twice."
+],
+"Valtiontalouden tarkastusvirasto (tarkastus 14/2026, koski vuoden 2023 kartoituksia)": [
+"Statens revisionsverk (granskning 14/2026, gällde 2023 års kartläggningar)",
+"National Audit Office of Finland (audit 14/2026, concerning the 2023 reviews)"
+],
+"Epävarma ja hidas työllisyysvaikutus rinnastettiin liian suoraan välittömään budjettisäästöön. Säästöjen vaikutus kulutukseen ja investointeihin jätettiin pois. Osalle säästöarvioista ei esitetty perusteluja, ja tulonjakovaikutuksia olisi pitänyt näyttää laajemmin.": [
+"En osäker och långsam sysselsättningseffekt jämställdes alltför direkt med en omedelbar budgetbesparing. Besparingarnas effekt på konsumtion och investeringar lämnades bort. För en del av besparingsuppskattningarna gavs inga motiveringar, och effekterna på inkomstfördelningen borde ha visats mer utförligt.",
+"An uncertain and slow employment effect was equated too directly with an immediate budget saving. The effect of the savings on consumption and investment was left out. No reasoning was given for some of the savings estimates, and distributional effects should have been shown more fully."
+],
+"Kalevi Sorsa -säätiö (raportti Paras arvaus?, 21.11.2024)": [
+"Kalevi Sorsa-stiftelsen (rapporten Paras arvaus?, 21.11.2024)",
+"Kalevi Sorsa Foundation (report Paras arvaus?, 21 November 2024)"
+],
+"Raportti arvostelee VM:n työllisyysvaikutusarvioita ja esittää niille merkittävästi pienemmän vaihtoehtoisen arvion. VM vastasi kritiikkiin omalla kirjoituksellaan. Luvut ovat pelin aineistossa vielä keräämättä.": [
+"Rapporten kritiserar FM:s bedömningar av sysselsättningseffekter och lägger fram en betydligt mindre alternativ uppskattning. FM svarade på kritiken i en egen text. Siffrorna har ännu inte samlats in i spelets material.",
+"The report criticises the Ministry's employment impact estimates and offers a considerably smaller alternative. The Ministry replied to the criticism in a text of its own. The figures have not yet been collected into the game's material."
+],
+"Talouspolitiikan arviointineuvosto (6.8.2026)": [
+"Rådet för utvärdering av den ekonomiska politiken (6.8.2026)",
+"Economic Policy Council (6 August 2026)"
+],
+"Riippumaton valvoja arvioi, että tehdyt sopeutustoimet riittävät EU:n menosääntöön vuonna 2026 mutta eivät todennäköisesti enää 2027–2028. Neuvosto on vahvistanut VM:n syksyn 2026 talousennusteen.": [
+"Den oberoende övervakaren bedömer att de anpassningsåtgärder som gjorts räcker för EU:s utgiftsregel år 2026 men sannolikt inte längre 2027–2028. Rådet har bekräftat FM:s ekonomiska prognos från hösten 2026.",
+"The independent watchdog judges that the consolidation measures taken are enough for the EU expenditure rule in 2026 but probably no longer in 2027–2028. The Council has endorsed the Ministry's autumn 2026 economic forecast."
+],
+"VM itse (kartoitukset 26.10.2026)": [
+"FM självt (kartläggningarna 26.10.2026)",
+"The Ministry itself (reviews of 26 October 2026)"
+],
+"Työllisyysarviot ovat suuntaa-antavia ja niihin liittyy suurta epävarmuutta, kokonaiskysynnän vaikutuksia ei ole laskettu, eikä toimien lukuja pidä laskea yhteen. VM on asettanut työryhmän kehittämään vaikutusarviointiaan.": [
+"Sysselsättningsbedömningarna är riktgivande och förenade med stor osäkerhet, effekterna via den totala efterfrågan har inte räknats, och åtgärdernas siffror ska inte läggas ihop. FM har tillsatt en arbetsgrupp för att utveckla sin konsekvensbedömning.",
+"The employment estimates are indicative and highly uncertain, effects through overall demand have not been calculated, and the figures for measures should not be added up. The Ministry has set up a working group to develop its impact assessment."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.10.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
-],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
-],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
 ],
 "VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
 "FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
 "Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
-],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
 ],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
+],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.17.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.17.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.17."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.10.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
 ]
 });

@@ -1,6 +1,9 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.':['Målet uppfylls på papperet. Titta ändå på säkerhetsstapeln: om största delen är osäker räknar jag om det här om ett år.','The target is met on paper. Still, look at the certainty bar: if most of it is uncertain, I will be redoing this sum in a year.'],
+ 'Yli puolet summasta on epävarmoja arvioita. Ne voivat toteutua, mutta budjettia en rakentaisi niiden ylärajan varaan.':['Över hälften av summan är osäkra uppskattningar. De kan förverkligas, men jag skulle inte bygga en budget på deras övre gräns.','More than half of the total is uncertain estimates. They may come true, but I would not build a budget on their upper bound.'],
+ 'Palveluihin ja etuuksiin ei kosketa. Katso verokorteista, mitä VM sanoo työllisyydestä, sillä se lasku tulee myöhemmin.':['Tjänster och förmåner rörs inte. Se i skattekorten vad FM säger om sysselsättningen, för den notan kommer senare.','Services and benefits are left alone. Check the tax cards for what the Ministry says about employment, because that bill comes later.'],
  'Vaihtoehto: vain toinen voidaan valita':['Alternativ: bara det ena kan väljas','Alternative: only one of the two can be chosen'],
  'Hyvinvointialueet':['Välfärdsområdena','Wellbeing services counties'],
  'Koulutus ja kulttuuri':['Utbildning och kultur','Education and culture'],
@@ -177,6 +180,12 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^Tulokymmenykset 1 \(pienituloisin\) – 10\. (.+)$/, 'Inkomstdecilerna 1 (lägst inkomst) – 10. {1}', 'Income deciles 1 (lowest income) – 10. {1}'],
+ [/^Puuttuu (.+) mrd €\. Jokainen puuttuva miljardi on ensi vaalikauden korkomenoissa\.$/, 'Det saknas $1 md €. Varje miljard som saknas finns i nästa valperiods ränteutgifter.', '€$1bn short. Every missing billion ends up in the next term\u2019s interest costs.'],
+ [/^VM:n työllisyysarviot valinnoillesi ovat yhteensä (.+) henkilötyövuotta\. Ne eivät ole mukana velkakäyrässä, joten todellinen ura voi poiketa kumpaankin suuntaan\.$/, 'FM:s sysselsättningsbedömningar för dina val är totalt $1 årsverken. De ingår inte i skuldkurvan, så den verkliga banan kan avvika åt båda hållen.', 'The Ministry\u2019s employment estimates for your choices total $1 person-years. They are not in the debt curve, so the real path may differ in either direction.'],
+ [/^Sotesta ja sosiaaliturvasta lähtee (.+) mrd €\. Avaa niiden korteista Ihmiset-välilehti ennen kuin lyöt tämän lukkoon\.$/, 'Från social- och hälsovården och den sociala tryggheten försvinner $1 md €. Öppna fliken Människor i de korten innan du slår fast det här.', '€$1bn comes out of health, social services and social security. Open the People tab on those cards before you lock this in.'],
+ [/^Velka on (.+) BKT:sta vuonna 2037\. Sen korot maksaa se, joka on silloin töissä\. Eläkeiän nosto ei näy tässä käyrässä lainkaan, koska sen hyöty tulee vasta 2040-luvulla\.$/, 'Skulden är $1 av BNP år 2037. Räntorna betalas av den som då är i arbete. Höjningen av pensionsåldern syns inte alls i den här kurvan, eftersom nyttan kommer först på 2040-talet.', 'Debt is $1 of GDP in 2037. The interest is paid by whoever is working then. Raising the retirement age does not show on this curve at all, because its benefit only arrives in the 2040s.'],
+ [/^Velka on (.+) BKT:sta vuonna 2037\. Sen korot maksaa se, joka on silloin töissä\.$/, 'Skulden är $1 av BNP år 2037. Räntorna betalas av den som då är i arbete.', 'Debt is $1 of GDP in 2037. The interest is paid by whoever is working then.'],
  [/^(Ulkoinen sokki|Omat päätökset): (.+)$/, '{1}: {2}', '{1}: {2}'],
  [/^Prototyyppi (\d+)$/, 'Prototyp $1', 'Prototype $1'],
  [/^(\d+) aihetta$/, '$1 ämnen', '$1 topics'],
@@ -245,6 +254,7 @@ function tr(s){
   const i = LANG==='sv'?0:1;
   const hit = L_UI[s] || L_CONTENT[s];
   if(hit && hit[i]) return hit[i];
+  if(/[.:]$/.test(s)){ const b=s.slice(0,-1), h2=L_UI[b]||L_CONTENT[b]; if(h2&&h2[i]) return h2[i]+s.slice(-1); }
   if(s.includes(' · ')){ const p=s.split(' · '); if(p.length>1) return p.map(tr).join(' · '); }
   for(const [re,sv,en] of L_RULES){ const m=s.match(re); if(m){ let t=(i?en:sv); t=t.replace(/\{(\d)\}/g,(x,n)=>tr(m[+n])).replace(/\$(\d)/g,(x,n)=>trUnits(m[+n])); return t; } }
   return trUnits(s);
