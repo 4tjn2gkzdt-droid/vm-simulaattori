@@ -13,25 +13,31 @@ const TOPICS = [
    lede:'Palkoista, eläkkeistä ja pääomatuloista kerättävä valtion tulovero on tulopuolen suurin erä. VM:n mukaan työn verotuksen kiristäminen haittaa kasvua ja työllisyyttä enemmän kuin kulutusverojen korotus.',
    scale:{v:27200,of:80200,txt:'Ansio- ja pääomatuloverot 27,2 mrd € = 34 % valtion tuloista'},
    cards:[
-    { id:'a1', pay:{k:'idx',v:2.5}, age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
+    { id:'a8', slide:'itax', pos:0, sl:'Iso kevennys kaikille', pay:{k:'pp',v:-1}, age:'work', t:'Laske tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:-1500, full:-1500, conf:3, src:'calc',
+      talous:'VM:n mukaan yhden prosenttiyksikön korotus tuottaa staattisesti noin 1,5 mrd €; peli olettaa alennuksen maksavan saman verran. VM:n mukaan työn verotuksen keventäminen tukee työllisyyttä, mutta ei anna tälle toimelle lukua. Alijäämä kasvaa täydellä summalla, ellei työllisyys parane.',
+      ihmiset:'Hyödyttää kaikkia ansiotuloveroa maksavia. Euromääräisesti eniten saavat suurituloiset; pienimmistä tuloista ei makseta valtion tuloveroa lainkaan.',
+      aika:'Kustannus syntyy heti. Mahdollinen työllisyyshyöty tulee vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.',
+      laki:'EU:n alijäämämenettely edellyttää, että kevennys katetaan muualta.',
+      lahde:'Pelin laskelma VM:n yksikkötuotosta (Verokartoitus 2026, liite 1). Alennus ei ole VM:n ehdotus.' },
+    { id:'a1', slide:'itax', pos:5, sl:'Hiljainen kiristys kaikille', pay:{k:'idx',v:2.5}, age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
       talous:'VM:n staattinen arvio on 815 milj. €. Kun tulorajoja ei koroteta ansiotason nousun mukana, verotus kiristyy ilman, että yhtäkään prosenttia muutetaan. VM:n mukaan työn verotuksen kiristäminen heikentää työllisyyttä, mutta laajalle joukolle jaettuna maltillisen kiristyksen työllisyyshaitta jää todennäköisesti suhteellisen pieneksi.',
       ihmiset:'Osuu kaikkiin ansiotuloa saaviin; palkkatuloon enemmän kuin eläkkeisiin ja päivärahoihin. Tuloerot kapenevat VM:n mukaan hieman (Gini −0,03).',
       aika:'Tuotto syntyy heti ja jää pysyväksi. Jos tarkistus jätetään väliin useana vuonna, vaikutus kertautuu.',
       laki:'Tuloveroasteikosta säädetään joka vuosi lailla. Kansainvälisiä esteitä ei ole.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.' },
-    { id:'a6', pay:{k:'pp',v:1}, age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
+    { id:'a6', slide:'itax', pos:6, sl:'Iso kiristys kaikille', pay:{k:'pp',v:1}, age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
       talous:'VM:n staattinen arvio on noin 1,5 mrd € (sisältää valtion, kuntien, Kelan ja seurakuntien verot). Luku ei huomioi sitä, että työnteko voi vähentyä; VM toteaa toimen heikentävän työllisyyttä mutta ei anna sille lukua.',
       ihmiset:'Osuu kaikkiin ansiotuloveroa maksaviin. Euromääräisesti eniten maksavat suurituloiset.',
       aika:'Staattinen tuotto heti. Työllisyysvaikutus syntyy vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.',
       laki:'Säädetään vuotuisella tuloveroasteikkolailla.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.' },
-    { id:'a2', age:'work', t:'Peru ylimmän marginaaliveron alennus', y1:550, full:550, conf:3, src:'calc',
+    { id:'a2', slide:'itax', pos:3, sl:'Kiristys suurituloisille', age:'work', t:'Peru ylimmän marginaaliveron alennus', y1:550, full:550, conf:3, src:'calc',
       talous:'Ylin marginaalivero laskettiin noin 52 %:iin vuonna 2026; budjetin mukaan alennus pienensi verotuottoa 552 milj. €. Hallitus perusteli alennusta työnteon kannustimilla. Jos korkeampi vero vähentää työntekoa tai lisää tulonmuuntoa, tuotto jää pienemmäksi.',
       ihmiset:'Kohdistuu suurituloisimpiin palkansaajiin. Vuoden 2026 ansiotuloveromuutokset kasvattivat VM:n mukaan ylimmän tulokymmenyksen tuloja 1,63 % ja alimman 0,06 %.',
       aika:'Staattinen tuotto heti. Pitkän ajan tuotosta on erimielisyyttä.',
       laki:'Säädetään vuotuisella tuloveroasteikkolailla.',
       lahde:'Talousarvioesitys 2026: alennuksen vaikutus −552 milj. € vuositasolla. Peruminen laskettu samansuuruiseksi.' },
-    { id:'a3', age:'work', t:'Peru vuoden 2026 työtulovähennyksen korotus', y1:600, full:600, conf:2, src:'calc',
+    { id:'a3', slide:'itax', pos:4, sl:'Kiristys pieni- ja keskituloisille', age:'work', t:'Peru vuoden 2026 työtulovähennyksen korotus', y1:600, full:600, conf:2, src:'calc',
       talous:'Vuonna 2026 pieni- ja keskituloisten työn verotusta kevennettiin noin 600 milj. eurolla. Peruminen kiristää työn verotusta juuri näillä tulotasoilla.',
       ihmiset:'Osuu pieni- ja keskituloisiin palkansaajiin ja yrittäjiin. Ei koske eläkkeitä eikä etuuksia.',
       aika:'Tuotto heti. Työn vastaanottamisen kannustin heikkenee.',
@@ -46,7 +52,7 @@ const TOPICS = [
       talous:'VM:n esimerkkiluku on 100 milj. €; tuotto riippuu toteutusmallista. Eläketulon lisäveron prosenttiyksikkö tuottaa noin 15 milj. €. VM:n mukaan kiristys suhteessa työtuloon parantaa eläkeikäisten työnteon kannustimia.',
       ihmiset:'Osuu eläkeläisiin, mallista riippuen keski- ja suurituloisiin.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.' },
-    { id:'a5', pay:{k:'flat',v:0.325}, dec:{ v:[17,51,89,126,157,186,218,257,311,454], pct:[0.1,0.25,0.3,0.35,0.4,0.4,0.4,0.45,0.45,0.35],
+    { id:'a5', slide:'itax', pos:1, sl:'Pieni kevennys kaikille', pay:{k:'flat',v:0.325}, dec:{ v:[17,51,89,126,157,186,218,257,311,454], pct:[0.1,0.25,0.3,0.35,0.4,0.4,0.4,0.45,0.45,0.35],
       txt:'Eduskunnan tietopalvelu laski vuonna 2023 miljardin euron tasaisen kevennyksen (0,65 % ansiotulosta). Tämä kortti on puolet siitä, joten luvut on puolitettu. Tasainen prosentti antaa euroissa eniten suurituloisille; tietopalvelun mukaan miljardin kevennys nostaa Gini-kerrointa 0,1 prosenttiyksikköä.',
       src:'Eduskunnan tietopalvelu, muistio TAH20230112b, 22.2.2023 (SISU, vuoden 2023 lainsäädäntö). Puolitus on pelin oma laskutoimitus.' }, more:true, age:'work', t:'Kevennä työn verotusta 500 milj. eurolla', y1:-500, full:-500, conf:1, src:'own',
       talous:'Kevennys lisää ostovoimaa ja voi tukea työllisyyttä. Alijäämä kasvaa täydellä summalla, ellei työllisyys parane.',
@@ -405,7 +411,7 @@ const ADVISORS = [
    picks:['k1','y3','e1','e3','s3','s7','t4','o2','u1','u2','p0'], kanav:false },
  { id:'hoi', name:'Lähihoitaja', role:'Kertoo, missä leikkaus näkyy', line:'Verolinja', color:'#b3401c',
    pitch:'Palvelut pidetään ja lasku kerätään veroina. Katsotaan, kuinka pitkälle se riittää ja mitä VM sanoo työllisyydestä.',
-   picks:['a6','a2','a4','k2','y1','y3','y2','y6','s4','p0'], kanav:false },
+   picks:['a6','a4','k2','y1','y3','y2','y6','s4','p0'], kanav:false },
  { id:'opi', name:'Opiskelija', role:'Muistuttaa, kuka maksaa velan', line:'Sukupolvilinja', color:'#1f4fa3',
    pitch:'Säästö haetaan sieltä, missä menot kasvavat nopeimmin, ja koulutus jätetään rauhaan. Eläkeikä nousee, vaikka hyöty tulee vasta minun eläkevuosinani.',
    picks:['e2','e3','e4','k1','y1','u2','p4','o8'], kanav:true }
@@ -471,4 +477,5 @@ const AGEING = {
 const AGES = { old:['Eläkeläiset ja ikääntyneet','#b3401c'], work:['Työikäiset ja yritykset','#1f4fa3'], young:['Lapset, nuoret ja opiskelijat','#3f8f8a'], all:['Kaikki ikäryhmät','#8b98a8'] };
 const SCALE27 = [[0,0,.1264],[22700,2869.28,.19],[33600,4940.28,.3025],[41400,7299.78,.3325],[53800,11422.78,.375]];
 const PAYS = [2500,3500,5000,8000];
-if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES, SCALE27, PAYS };
+const SLIDES = { itax:{ title:'Tuloveron linja', lead:'Valitse yksi linja. Vasemmalla kevennykset, oikealla kiristykset. Jokaisella on eri painotus.', lo:'Kevennä', hi:'Kiristä', zero:'Ei muutosta', zeroTxt:'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.', n:7 } };
+if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES, SCALE27, PAYS, SLIDES };

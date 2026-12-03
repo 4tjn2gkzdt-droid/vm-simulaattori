@@ -1,6 +1,21 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Tuloveron linja':['Linjen för inkomstskatten','Income tax line'],
+ 'Valitse yksi linja. Vasemmalla kevennykset, oikealla kiristykset. Jokaisella on eri painotus.':['Välj en linje. Lättnader till vänster, skärpningar till höger. Var och en har sin egen tyngdpunkt.','Choose one line. Cuts on the left, increases on the right. Each has a different emphasis.'],
+ 'Kevennä':['Lätta','Cut'],
+ 'Kiristä':['Skärp','Raise'],
+ '← Kevennä':['← Lätta','← Cut'],
+ 'Kiristä →':['Skärp →','Raise →'],
+ 'Ei muutosta':['Ingen ändring','No change'],
+ 'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.':['Inkomstskatteskalan förblir oförändrad och den sedvanliga indexjusteringen görs.','The income tax schedule stays as it is and the usual inflation adjustment is made.'],
+ 'Iso kevennys kaikille':['Stor lättnad för alla','Big cut for everyone'],
+ 'Pieni kevennys kaikille':['Liten lättnad för alla','Small cut for everyone'],
+ 'Kiristys suurituloisille':['Skärpning för höginkomsttagare','Increase for high earners'],
+ 'Kiristys pieni- ja keskituloisille':['Skärpning för låg- och medelinkomsttagare','Increase for low and middle earners'],
+ 'Hiljainen kiristys kaikille':['Tyst skärpning för alla','Quiet increase for everyone'],
+ 'Iso kiristys kaikille':['Stor skärpning för alla','Big increase for everyone'],
+ 'Jokainen asteikon prosentti laskee yhdellä. Laskettu vuoden 2027 tuloveroasteikolla; vuosiansio 12,5 kuukauden palkka, josta vähennetty noin 9 % vakuutusmaksuja ja 750 € tulonhankkimisvähennys.':['Varje procentsats i skalan sänks med en enhet. Beräknat med 2027 års inkomstskatteskala; årsinkomsten är 12,5 månadslöner minus cirka 9 % försäkringsavgifter och 750 € avdrag för inkomstens förvärvande.','Every rate in the schedule falls by one point. Calculated on the 2027 income tax schedule; annual pay is 12.5 monthly salaries less about 9% social insurance contributions and a €750 standard deduction.'],
  'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.':['Målet uppfylls på papperet. Titta ändå på säkerhetsstapeln: om största delen är osäker räknar jag om det här om ett år.','The target is met on paper. Still, look at the certainty bar: if most of it is uncertain, I will be redoing this sum in a year.'],
  'Yli puolet summasta on epävarmoja arvioita. Ne voivat toteutua, mutta budjettia en rakentaisi niiden ylärajan varaan.':['Över hälften av summan är osäkra uppskattningar. De kan förverkligas, men jag skulle inte bygga en budget på deras övre gräns.','More than half of the total is uncertain estimates. They may come true, but I would not build a budget on their upper bound.'],
  'Palveluihin ja etuuksiin ei kosketa. Katso verokorteista, mitä VM sanoo työllisyydestä, sillä se lasku tulee myöhemmin.':['Tjänster och förmåner rörs inte. Se i skattekorten vad FM säger om sysselsättningen, för den notan kommer senare.','Services and benefits are left alone. Check the tax cards for what the Ministry says about employment, because that bill comes later.'],
@@ -180,6 +195,7 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^(\d+) \/ (\d+)$/, '$1 / $2', '$1 / $2'],
  [/^Tulokymmenykset 1 \(pienituloisin\) – 10\. (.+)$/, 'Inkomstdecilerna 1 (lägst inkomst) – 10. {1}', 'Income deciles 1 (lowest income) – 10. {1}'],
  [/^Puuttuu (.+) mrd €\. Jokainen puuttuva miljardi on ensi vaalikauden korkomenoissa\.$/, 'Det saknas $1 md €. Varje miljard som saknas finns i nästa valperiods ränteutgifter.', '€$1bn short. Every missing billion ends up in the next term\u2019s interest costs.'],
  [/^VM:n työllisyysarviot valinnoillesi ovat yhteensä (.+) henkilötyövuotta\. Ne eivät ole mukana velkakäyrässä, joten todellinen ura voi poiketa kumpaankin suuntaan\.$/, 'FM:s sysselsättningsbedömningar för dina val är totalt $1 årsverken. De ingår inte i skuldkurvan, så den verkliga banan kan avvika åt båda hållen.', 'The Ministry\u2019s employment estimates for your choices total $1 person-years. They are not in the debt curve, so the real path may differ in either direction.'],

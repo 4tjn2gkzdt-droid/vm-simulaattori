@@ -124,7 +124,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 .vbody{font-size:.94rem;max-width:62ch}
 .note{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 12px;border-radius:4px;font-size:.88rem}
 .navrow{display:flex;justify-content:space-between;gap:10px}
-.navrow .btn{min-width:0;flex:0 1 auto;white-space:normal;overflow-wrap:anywhere}
+.navrow .btn{min-width:0;flex:1 1 0;white-space:normal;overflow-wrap:break-word}
 
 /* Debt panel */
 .chart{width:100%;height:auto;display:block}
@@ -242,6 +242,14 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 .db{width:100%;height:90px;display:flex;align-items:flex-end;border-bottom:1px solid var(--rule)}
 .db i{display:block;width:100%;background:#1f4fa3;border-radius:2px 2px 0 0}.db i.neg{background:#b3401c}
 .dc .dl{font-size:.7rem;color:var(--muted)}
+.slidebox{border-left-color:var(--accent);gap:8px}
+.slrow{display:flex;gap:8px;align-items:center}
+.slrow .btn{flex:0 0 46px;min-height:46px;font-size:1.3rem;padding:0;font-family:var(--mono)}
+.slrow .btn:disabled{opacity:.35}
+.slrow input{flex:1;height:44px}
+.slends{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.slread{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.slread b{font-size:1.08rem}
 </style>
 </head>
 <body class="is-intro is-title">
@@ -276,7 +284,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
     <div><button class="btn primary" type="button" id="introBtn" data-i="go"></button></div>
   </section>
   <header style="padding-top:22px;display:flex;flex-direction:column;gap:6px">
-    <span class="eyebrow">Prototyyppi 6 · 10 aihetta · 61 korttia · tiedot 3.12.2026</span>
+    <span class="eyebrow">Prototyyppi 6 · 10 aihetta · 62 korttia · tiedot 3.12.2026</span>
     <h1 style="overflow-wrap:anywhere;font-size:clamp(1.45rem,6.6vw,2.4rem)">Valtiovarain&shy;ministeri&shy;simulaattori</h1>
   </header>
 
@@ -555,8 +563,8 @@ function scaleTax(x,f){ let t=0; for(const [lo,base,r] of SCALE27){ if(x>=lo*f) 
 function payHTML(p){
   const eur=n=>(n>0?'+':'')+Math.round(n).toString().replace('-','−')+' €';
   const row=m=>{ const x=taxable(m); const dy = p.k==='flat' ? -m*12.5*p.v/100 : p.k==='pp' ? x*p.v/100 : scaleTax(x,1)-scaleTax(x,1+p.v/100); return `<tr><td>${m.toString().replace(/\B(?=(\d{3})+$)/g,' ')} €/kk</td><td class="r">${eur(dy/12)}</td><td class="r">${eur(dy)}</td></tr>`; };
-  const note = p.k==='flat' ? 'Oletus: kevennys tehdään tasaisena prosenttina ansiotulosta, kuten eduskunnan tietopalvelun laskelmassa (0,65 % miljardia kohden).' : p.k==='pp' ? 'Jokainen asteikon prosentti nousee yhdellä.' : `Oletus: tulorajoja olisi muuten nostettu ${String(p.v).replace('.',',')} %. Mukana on vain asteikon vaikutus; työtulo- ja perusvähennyksen tarkistuksen jääminen pois kiristää verotusta tämän lisäksi.`;
-  return `<div class="rel paybox"><span class="cap" style="color:var(--ink)"><b>Esimerkki: palkansaajan vero ${p.k==='flat'?'pienenee':'kasvaa'}</b></span><table class="pay"><thead><tr><th>Bruttopalkka</th><th class="r">/ kk</th><th class="r">/ vuosi</th></tr></thead><tbody>${PAYS.map(row).join('')}</tbody></table><span class="cap"><span class="tag calc">Pelin laskelma</span> ${note} ${p.k==='flat'?'Vuosiansio 12,5 kuukauden palkka.':'Laskettu vuoden 2027 tuloveroasteikolla; vuosiansio 12,5 kuukauden palkka, josta vähennetty noin 9 % vakuutusmaksuja ja 750 € tulonhankkimisvähennys.'}</span></div>`;
+  const note = p.k==='flat' ? 'Oletus: kevennys tehdään tasaisena prosenttina ansiotulosta, kuten eduskunnan tietopalvelun laskelmassa (0,65 % miljardia kohden).' : p.k==='pp' ? (p.v<0?'Jokainen asteikon prosentti laskee yhdellä.':'Jokainen asteikon prosentti nousee yhdellä.') : `Oletus: tulorajoja olisi muuten nostettu ${String(p.v).replace('.',',')} %. Mukana on vain asteikon vaikutus; työtulo- ja perusvähennyksen tarkistuksen jääminen pois kiristää verotusta tämän lisäksi.`;
+  return `<div class="rel paybox"><span class="cap" style="color:var(--ink)"><b>Esimerkki: palkansaajan vero ${p.k==='flat'||p.v<0?'pienenee':'kasvaa'}</b></span><table class="pay"><thead><tr><th>Bruttopalkka</th><th class="r">/ kk</th><th class="r">/ vuosi</th></tr></thead><tbody>${PAYS.map(row).join('')}</tbody></table><span class="cap"><span class="tag calc">Pelin laskelma</span> ${note} ${p.k==='flat'?'Vuosiansio 12,5 kuukauden palkka.':'Laskettu vuoden 2027 tuloveroasteikolla; vuosiansio 12,5 kuukauden palkka, josta vähennetty noin 9 % vakuutusmaksuja ja 750 € tulonhankkimisvähennys.'}</span></div>`;
 }
 function cardHTML(c,topic){
   const on=S.picked.has(c.id); const cls=c.full>0||c.y1>0?'gain':c.full<0?'cost':'zero'; const hasF=!!(c.ffull||c.fy1);
@@ -588,12 +596,22 @@ function fundBox(){
     <label class="switch"><input type="checkbox" data-kanav ${S.kanav?'checked':''}>Kanavoi säästö valtiolle</label>
     <p class="small muted">${S.kanav?'Säästö lasketaan nyt tavoitteeseen ja velkakäyrään.':'Säästö näkyy nyt vain tällä rivillä.'}</p></div>`;
 }
+function slideHTML(t){
+  const groups=[...new Set(t.cards.filter(c=>c.slide).map(c=>c.slide))];
+  return groups.map(g=>{ const G=SLIDES[g], cs=t.cards.filter(c=>c.slide===g), cur=cs.find(c=>S.picked.has(c.id)), zero=[...Array(G.n).keys()].find(i=>!cs.some(c=>c.pos===i)), i=cur?cur.pos:zero;
+    return `<div class="card slidebox ${cur?'on':''}"><h3>${G.title}</h3><p class="small muted">${G.lead}</p>
+      <div class="slrow"><button class="btn" type="button" data-slstep="${g}:-1" aria-label="${G.lo}" ${i<=0?'disabled':''}>−</button><input type="range" data-slide="${g}" min="0" max="${G.n-1}" step="1" value="${i}" aria-label="${G.title}"><button class="btn" type="button" data-slstep="${g}:1" aria-label="${G.hi}" ${i>=G.n-1?'disabled':''}>+</button></div>
+      <div class="slends"><span>← ${G.lo}</span><span>${i+1} / ${G.n}</span><span>${G.hi} →</span></div>
+      <div class="slread"><b>${cur?cur.sl:G.zero}</b><span class="amt ${cur?(cur.full>0?'gain':'cost'):'zero'}">${cur?fmtM(cur.full)+' / v':'±0 €'}</span></div>
+      ${cur?'':`<p class="small">${G.zeroTxt}</p>`}</div>${cur?cardHTML(cur,t):''}`; }).join('');
+}
+function setSlide(g,i){ const t=TOPICS.find(t=>t.cards.some(c=>c.slide===g)); t.cards.filter(c=>c.slide===g).forEach(c=>S.picked.delete(c.id)); const c=t.cards.find(c=>c.slide===g&&c.pos===i); if(c) S.picked.add(c.id); render(); }
 function renderTopic(){
   const t=TOPICS[S.step-1];
   $('tEyebrow').textContent=`Aihe ${S.step}/${N} · ${t.kind}`; $('tTitle').textContent=t.name; $('tLede').textContent=t.lede;
   $('tScale').textContent=t.scale.txt; $('tScaleF').style.width=(t.scale.v/t.scale.of*100)+'%';
-  const extra=t.cards.filter(c=>c.more), showMore=S.more[t.id]||extra.some(c=>S.picked.has(c.id));
-  $('cards').innerHTML=t.cards.filter(c=>!c.more||showMore).map(c=>cardHTML(c,t)).join('')+(extra.length&&!showMore?`<button class="more" type="button" data-more="${t.id}">Näytä ${extra.length} vaihtoehtoa lisää</button>`:'');
+  const extra=t.cards.filter(c=>c.more&&!c.slide), showMore=S.more[t.id]||extra.some(c=>S.picked.has(c.id));
+  $('cards').innerHTML=slideHTML(t)+t.cards.filter(c=>!c.slide&&(!c.more||showMore)).map(c=>cardHTML(c,t)).join('')+(extra.length&&!showMore?`<button class="more" type="button" data-more="${t.id}">Näytä ${extra.length} vaihtoehtoa lisää</button>`:'');
   if(t.dec){ const D=t.dec, mx=Math.max(...D.v.map(Math.abs));
     $('tInfo').innerHTML = `<details class="box info" ${S.info?'open':''}><summary><b>${D.title}</b></summary><p class="small">${D.lead}</p><div class="dec" role="img" aria-label="Tulomuutos tulokymmenyksittäin">${D.v.map((v,i)=>`<div class="dc"><span class="num">${v>0?'+':v<0?'−':''}${Math.abs(v)}</span><div class="db"><i class="${v<0?'neg':''}" style="height:${Math.max(2,Math.abs(v)/mx*100)}%"></i></div><span class="dl">${i+1}</span></div>`).join('')}</div><p class="small muted">Keskimääräinen muutos, euroa vuodessa, tulokymmenykset 1–10.</p><ul class="plain">${D.facts.map(f=>`<li>${f}</li>`).join('')}</ul><p class="small"><b>${D.note}</b></p><p class="small muted">Lähde: ${D.src}</p>${D.y26?(()=>{ const Y=D.y26, m2=Math.max(...Y.v.map(Math.abs)); return `<h3>${Y.title}</h3><div class="dec" role="img" aria-label="Tulomuutos prosentteina tulokymmenyksittäin 2026">${Y.v.map((v,i)=>`<div class="dc"><span class="num">${v>0?'+':v<0?'−':''}${String(Math.abs(v)).replace('.',',')}</span><div class="db"><i class="${v<0?'neg':''}" style="height:${Math.max(2,Math.abs(v)/m2*100)}%"></i></div><span class="dl">${i+1}</span></div>`).join('')}</div><p class="small muted">Käytettävissä olevien tulojen muutos, %, tulokymmenykset 1–10.</p><table class="pay"><thead><tr><th>Brutto, €/kk</th><th class="r">Netto / kk</th></tr></thead><tbody>${Y.pay.map(r=>`<tr><td>${r[0]}</td><td class="r">+${r[1]} €</td></tr>`).join('')}</tbody></table><ul class="plain">${Y.facts.map(f=>`<li>${f}</li>`).join('')}</ul><p class="small muted">Lähde: ${Y.src}</p>`; })():''}</details>`;
   } else
@@ -718,7 +736,7 @@ function pick(id){
   const c=CARD[id], t=c.topic;
   if(t.radio){ t.cards.forEach(x=>S.picked.delete(x.id)); S.picked.add(id); }
   else if(S.picked.has(id)) S.picked.delete(id);
-  else { if(c.group) t.cards.filter(x=>x.group===c.group).forEach(x=>S.picked.delete(x.id)); S.picked.add(id); }
+  else { if(c.group) t.cards.filter(x=>x.group===c.group).forEach(x=>S.picked.delete(x.id)); if(c.slide) t.cards.filter(x=>x.slide===c.slide).forEach(x=>S.picked.delete(x.id)); S.picked.add(id); }
   render();
 }
 document.addEventListener('click',e=>{
@@ -727,6 +745,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.t){ S.target=+b.dataset.t; return render(); }
   if(b.dataset.pick) return pick(b.dataset.pick);
   if(b.dataset.horror){ const k=b.dataset.horror; if(S.horror===k){ S.horror=null; return render(); } S.horror=k; return scene(HORRORS[k].scene,render); }
+  if(b.dataset.slstep){ const [g,dlt]=b.dataset.slstep.split(':'); const el=document.querySelector(`[data-slide="${g}"]`); return setSlide(g, Math.max(0,Math.min(SLIDES[g].n-1,+el.value+ +dlt))); }
   if(b.dataset.more){ S.more[b.dataset.more]=true; return render(); }
   if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.includes('p1')||a.picks.includes('p3')||a.picks.includes('p0')?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
   if(b.dataset.open){ const id=b.dataset.open; S.open[id]=S.open[id]?null:'talous'; return render(); }
@@ -836,6 +855,7 @@ if(!(window.claude&&window.claude.use)){ $('dlPng').hidden=false; $('dlHtml').hi
 else{ window.claude.use('downloads').then(d=>{ DL=d; if(d){ $('dlPng').hidden=false; $('dlHtml').hidden=false; } else repMsg('Lataus ei ole käytettävissä tässä näkymässä. Voit kopioida raportin tekstinä.'); }).catch(()=>{}); }
 window.__report={reportPNG,reportHTML,reportText};
 (function(){ let l='fi'; try{ l=localStorage.getItem('vmsim-lang')||l; }catch(e){} setLang(INTRO[l]?l:'fi'); })();
+document.addEventListener('change',e=>{ const g=e.target.dataset&&e.target.dataset.slide; if(g) setSlide(g,+e.target.value); });
 
 </script>
 </body>
