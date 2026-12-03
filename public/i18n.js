@@ -1,6 +1,15 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Lataus ei onnistunut. Kopioi raportti tekstinä.':['Nedladdningen misslyckades. Kopiera rapporten som text.','The download failed. Copy the report as text.'],
+ 'Lataus peruttiin.':['Nedladdningen avbröts.','Download cancelled.'],
+ 'Odota hetki ja yritä uudelleen.':['Vänta en stund och försök igen.','Wait a moment and try again.'],
+ 'Tämä sovellus ei voi tallentaa tiedostoja. Avaa peli selaimessa tai kopioi raportti tekstinä.':['Den här appen kan inte spara filer. Öppna spelet i webbläsaren eller kopiera rapporten som text.','This app cannot save files. Open the game in a browser or copy the report as text.'],
+ 'Lataus ei onnistunut tässä näkymässä. Kopioi raportti tekstinä.':['Nedladdningen lyckades inte i den här vyn. Kopiera rapporten som text.','The download did not work in this view. Copy the report as text.'],
+ 'Piirretään kuvaa…':['Ritar bilden…','Drawing the image…'],
+ 'Raportti kopioitu leikepöydälle.':['Rapporten har kopierats till urklipp.','Report copied to the clipboard.'],
+ 'Kopiointi estettiin. Teksti on alla, valitse ja kopioi se.':['Kopieringen blockerades. Texten finns nedan, markera och kopiera den.','Copying was blocked. The text is below; select and copy it.'],
+ 'Lataus ei ole käytettävissä tässä näkymässä. Voit kopioida raportin tekstinä.':['Nedladdning är inte tillgänglig i den här vyn. Du kan kopiera rapporten som text.','Downloading is not available in this view. You can copy the report as text.'],
  'Valitse tavoite ja pelitapa. Taustatiedot siitä, mihin rahat menevät ja miksi menot kasvavat, ovat alempana.':['Välj mål och spelsätt. Bakgrunden om vart pengarna går och varför utgifterna växer finns längre ner.','Choose your target and how to play. The background on where the money goes and why spending grows is further down.'],
  'Taustaa ennen kuin aloitat':['Bakgrund innan du börjar','Background before you start'],
  'Tuloveron linja':['Linjen för inkomstskatten','Income tax line'],
@@ -47,6 +56,8 @@ const L_UI = {
  'Suurimmat päätökseni':['Mina största beslut','My biggest decisions'],
  'En tehnyt uusia päätöksiä':['Jag fattade inga nya beslut','I made no new decisions'],
  '2040-luvulla':['på 2040-talet','in the 2040s'],
+ 'myöhemmin':['senare','later'],
+ 'ja':['och','and'],
  'rahastosäästö kanavoitu mukaan':['fondbesparingen kanaliserad med','fund saving channelled in'],
  'Luvut: VM:n meno- ja rakennekartoitus sekä verokartoitus 26.10.2026 ja pelin oma velkalaskuri. Staattisia arvioita, joita ei voi suoraan laskea yhteen. Peli ei ole valtiovarainministeriön tuottama.':['Siffror: FM:s utgifts- och strukturkartläggning samt skattekartläggning 26.10.2026 och spelets egen skuldräknare. Statiska uppskattningar som inte direkt kan läggas ihop. Spelet är inte producerat av finansministeriet.','Figures: the Ministry of Finance spending and structural review and tax review of 26 October 2026, and the game\u2019s own debt calculator. Static estimates that cannot simply be added up. The game is not produced by the Ministry of Finance.'],
  'Luvut: VM:n meno- ja rakennekartoitus sekä verokartoitus 26.10.2026 ja pelin oma velkalaskuri. Staattisia arvioita. Ei valtiovarainministeriön tuottama.':['Siffror: FM:s utgifts- och strukturkartläggning samt skattekartläggning 26.10.2026 och spelets egen skuldräknare. Statiska uppskattningar. Inte producerat av finansministeriet.','Figures: Ministry of Finance spending and tax reviews of 26 October 2026 and the game\u2019s own debt calculator. Static estimates. Not produced by the Ministry of Finance.'],
@@ -197,12 +208,13 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^Rahastojen säästö kanavoitu valtiolle: (.+) vuonna 2031$/, 'Fondernas besparing kanaliserad till staten: $1 år 2031', 'Fund saving channelled to the state: $1 in 2031'],
  [/^(\d+) \/ (\d+)$/, '$1 / $2', '$1 / $2'],
  [/^Tulokymmenykset 1 \(pienituloisin\) – 10\. (.+)$/, 'Inkomstdecilerna 1 (lägst inkomst) – 10. {1}', 'Income deciles 1 (lowest income) – 10. {1}'],
- [/^Puuttuu (.+) mrd €\. Jokainen puuttuva miljardi on ensi vaalikauden korkomenoissa\.$/, 'Det saknas $1 md €. Varje miljard som saknas finns i nästa valperiods ränteutgifter.', '€$1bn short. Every missing billion ends up in the next term\u2019s interest costs.'],
+ [/^Puuttuu (.+) mrd €\. Jokainen puuttuva miljardi jää velaksi, ja sen korot maksetaan ensi vaalikaudella\.$/, 'Det saknas $1 md €. Varje miljard som saknas blir skuld, och räntan på den betalas under nästa valperiod.', '€$1bn short. Every missing billion stays as debt, and the interest on it is paid in the next term.'],
  [/^VM:n työllisyysarviot valinnoillesi ovat yhteensä (.+) henkilötyövuotta\. Ne eivät ole mukana velkakäyrässä, joten todellinen ura voi poiketa kumpaankin suuntaan\.$/, 'FM:s sysselsättningsbedömningar för dina val är totalt $1 årsverken. De ingår inte i skuldkurvan, så den verkliga banan kan avvika åt båda hållen.', 'The Ministry\u2019s employment estimates for your choices total $1 person-years. They are not in the debt curve, so the real path may differ in either direction.'],
  [/^Sotesta ja sosiaaliturvasta lähtee (.+) mrd €\. Avaa niiden korteista Ihmiset-välilehti ennen kuin lyöt tämän lukkoon\.$/, 'Från social- och hälsovården och den sociala tryggheten försvinner $1 md €. Öppna fliken Människor i de korten innan du slår fast det här.', '€$1bn comes out of health, social services and social security. Open the People tab on those cards before you lock this in.'],
- [/^Velka on (.+) BKT:sta vuonna 2037\. Sen korot maksaa se, joka on silloin töissä\. Eläkeiän nosto ei näy tässä käyrässä lainkaan, koska sen hyöty tulee vasta 2040-luvulla\.$/, 'Skulden är $1 av BNP år 2037. Räntorna betalas av den som då är i arbete. Höjningen av pensionsåldern syns inte alls i den här kurvan, eftersom nyttan kommer först på 2040-talet.', 'Debt is $1 of GDP in 2037. The interest is paid by whoever is working then. Raising the retirement age does not show on this curve at all, because its benefit only arrives in the 2040s.'],
+ [/^Velka on (.+) BKT:sta vuonna 2037\. Sen korot maksaa se, joka on silloin töissä\. Eläkeiän noston hyöty ei juuri näy tässä käyrässä, koska se tulee pääosin vasta 2040-luvulla\.$/, 'Skulden är $1 av BNP år 2037. Räntorna betalas av den som då är i arbete. Nyttan av höjd pensionsålder syns knappt i den här kurvan, eftersom den till största delen kommer först på 2040-talet.', 'Debt is $1 of GDP in 2037. The interest is paid by whoever is working then. The benefit of a higher retirement age barely shows on this curve, because most of it only arrives in the 2040s.'],
  [/^Velka on (.+) BKT:sta vuonna 2037\. Sen korot maksaa se, joka on silloin töissä\.$/, 'Skulden är $1 av BNP år 2037. Räntorna betalas av den som då är i arbete.', 'Debt is $1 of GDP in 2037. The interest is paid by whoever is working then.'],
  [/^(Ulkoinen sokki|Omat päätökset): (.+)$/, '{1}: {2}', '{1}: {2}'],
  [/^Prototyyppi (\d+)$/, 'Prototyp $1', 'Prototype $1'],
@@ -219,7 +231,7 @@ const L_RULES = [
  [/^Oletukset: reaalikasvu (.+) % vuodessa, korkotason muutos (.+) %-yks\.$/, 'Antaganden: real tillväxt $1 % per år, ändring i räntenivån $2 procentenheter.', 'Assumptions: real growth $1% a year, change in interest rates $2 pp.'],
  [/^Varmat luvut (.+) mrd €, staattiset arviot (.+) mrd €, epävarmat arviot (.+) mrd €\. VM:n suuntaa-antavat työllisyysarviot yhteensä (.+) henkilötyövuotta; ne eivät ole mukana euroluvuissa\.$/, 'Säkra siffror $1 md €, statiska uppskattningar $2 md €, osäkra uppskattningar $3 md €. FM:s riktgivande sysselsättningsbedömningar totalt $4 årsverken; de ingår inte i eurosiffrorna.', 'Firm figures €$1bn, static estimates €$2bn, uncertain estimates €$3bn. The Ministry\u2019s indicative employment estimates total $4 person-years; they are not included in the euro figures.'],
  [/^Varmat luvut (.+) mrd €, staattiset arviot (.+) mrd €, epävarmat arviot (.+) mrd €\.$/, 'Säkra siffror $1 md €, statiska uppskattningar $2 md €, osäkra uppskattningar $3 md €.', 'Firm figures €$1bn, static estimates €$2bn, uncertain estimates €$3bn.'],
- [/^• (.+?): ([^()]+) \((.+)\)$/, '• {1}: $2 ({3})', '• {1}: $2 ({3})'],
+ [/^• (.+): ([^():]+) \((.+)\)$/, '• {1}: $2 ({3})', '• {1}: $2 ({3})'],
  [/^(.+), rahastosäästö kanavoitu$/, '{1}, fondbesparingen kanaliserad', '{1}, fund saving channelled'],
  [/^(.+), rahastosäästö (.+) ei mukana$/, '{1}, fondbesparing $2 ingår inte', '{1}, fund saving $2 not included'],
  [/^rahastosäästö (.+) ei summassa$/, 'fondbesparing $1 ingår inte i summan', 'fund saving $1 not in the total'],

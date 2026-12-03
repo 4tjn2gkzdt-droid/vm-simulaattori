@@ -530,7 +530,7 @@ function sums(){
     if(c.emp){z.emp[0]+=c.emp[0];z.emp[1]+=c.emp[1];z.empN++;}
   }
   z.over=activeOverlaps(); z.cut=0;
-  for(const o of z.over) if(o.cut){ z.cut+=o.cut; z.y1-=o.cut; z.full-=o.cut; z.lo-=o.cut; z.hi-=o.cut; z.y1lo-=o.cut; z.y1hi-=o.cut; if(CARD[o.b].topic.kind==='Tulot') z.tax-=o.cut; else z.spend-=o.cut; }
+  for(const o of z.over) if(o.cut){ const c1=Math.min(o.cut,Math.max(0,Math.min(CARD[o.a].y1,CARD[o.b].y1))); z.cut+=o.cut; z.y1-=c1; z.full-=o.cut; z.lo-=o.cut; z.hi-=o.cut; z.y1lo-=c1; z.y1hi-=c1; if(CARD[o.b].topic.kind==='Tulot') z.tax-=o.cut; else z.spend-=o.cut; }
   return z;
 }
 function activeOverlaps(){ return OVERLAPS.filter(o=>S.picked.has(o.a)&&S.picked.has(o.b)); }
@@ -549,7 +549,7 @@ function renderSteps(){
   $('steps').innerHTML = names.map((n,i)=>{
     let cnt=''; if(i>=1&&i<=N){ const k=TOPICS[i-1].cards.filter(c=>S.picked.has(c.id)&&!c.def).length; if(k) cnt=`<span class="cnt">${k}</span>`; }
     return `<button type="button" data-go="${i}" ${i===S.step?'aria-current="step"':''}>${n}${cnt}</button>`; }).join('');
-  const cur=$('steps').querySelector('[aria-current]'); if(cur&&cur.scrollIntoView) cur.scrollIntoView({block:'nearest',inline:'center'});
+  const cur=$('steps').querySelector('[aria-current]'); if(cur){ const st=$('steps'); st.scrollLeft=cur.offsetLeft-(st.clientWidth-cur.offsetWidth)/2; }
 }
 function renderHud(){
   const z=sums(); const t1=S.target/4;
@@ -603,7 +603,7 @@ function cardHTML(c,topic){
 }
 function fundBox(){
   const z=sums(); if(!z.ffull&&!z.fy1) return '';
-  return `<div class="box fundbox"><b>Rahastoihin jäävä säästö: ${fmtM(z.ffull)} vuonna 2031</b>
+  return `<div class="box fundbox"><b>${S.kanav?'Rahastojen säästö kanavoitu valtiolle':'Rahastoihin jäävä säästö'}: ${fmtM(z.ffull)} vuonna 2031</b>
     <p class="small">Työeläkkeet ja ansiosidonnainen työttömyysturva maksetaan rahastoista, joita rahoitetaan vakuutusmaksuilla. VM:n laskelmissa leikkaus vahvistaa rahastoja mutta heikentää valtiota ja kuntia, koska verotulot pienenevät ja muut etuudet kasvavat. Rahastojen säästö ei pienennä valtion velkaa eikä kerrytä pelin tavoitetta, ellei sitä kanavoida: vakuutusmaksua alennetaan ja verotusta kiristetään saman verran, jolloin palkansaajan ja työnantajan kokonaisrasitus ei muutu mutta raha siirtyy valtiolle. VM:n mukaan tämä vaatii erillisen päätöksen.</p>
     <label class="switch"><input type="checkbox" data-kanav ${S.kanav?'checked':''}>Kanavoi säästö valtiolle</label>
     <p class="small muted">${S.kanav?'Säästö lasketaan nyt tavoitteeseen ja velkakäyrään.':'Säästö näkyy nyt vain tällä rivillä.'}</p></div>`;
@@ -654,16 +654,16 @@ function renderChart(p,b,pl,ph,pn){
 function advisorSay(z,p){
   const a=ADVISORS.find(a=>a.id===S.adv); if(!a) return '';
   let t;
-  if(a.id==='kam') t = z.full>=S.target ? 'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.' : `Puuttuu ${fmtB(S.target-z.full)} mrd €. Jokainen puuttuva miljardi on ensi vaalikauden korkomenoissa.`;
+  if(a.id==='kam') t = z.full>=S.target ? 'Tavoite täyttyy paperilla. Katso silti varmuuspalkkia: jos suurin osa on epävarmaa, lasken tämän uudestaan vuoden päästä.' : `Puuttuu ${fmtB(S.target-z.full)} mrd €. Jokainen puuttuva miljardi jää velaksi, ja sen korot maksetaan ensi vaalikaudella.`;
   if(a.id==='eko') t = z.conf[3]>z.full*0.5 ? 'Yli puolet summasta on epävarmoja arvioita. Ne voivat toteutua, mutta budjettia en rakentaisi niiden ylärajan varaan.' : `VM:n työllisyysarviot valinnoillesi ovat yhteensä ${empTxt(z.emp)} henkilötyövuotta. Ne eivät ole mukana velkakäyrässä, joten todellinen ura voi poiketa kumpaankin suuntaan.`;
   if(a.id==='hoi'){ const cut=['sote','sostu'].reduce((s,id)=>s+TOPICS.find(t=>t.id===id).cards.filter(c=>S.picked.has(c.id)&&c.full>0).reduce((q,c)=>q+c.full,0),0); t = cut>0 ? `Sotesta ja sosiaaliturvasta lähtee ${fmtB(cut)} mrd €. Avaa niiden korteista Ihmiset-välilehti ennen kuin lyöt tämän lukkoon.` : 'Palveluihin ja etuuksiin ei kosketa. Katso verokorteista, mitä VM sanoo työllisyydestä, sillä se lasku tulee myöhemmin.'; }
-  if(a.id==='opi') t = `Velka on ${pct(p[10].ratio)} BKT:sta vuonna 2037. Sen korot maksaa se, joka on silloin töissä.`+(S.picked.has('e3')?' Eläkeiän nosto ei näy tässä käyrässä lainkaan, koska sen hyöty tulee vasta 2040-luvulla.':'');
+  if(a.id==='opi') t = `Velka on ${pct(p[10].ratio)} BKT:sta vuonna 2037. Sen korot maksaa se, joka on silloin töissä.`+(S.picked.has('e3')?' Eläkeiän noston hyöty ei juuri näy tässä käyrässä, koska se tulee pääosin vasta 2040-luvulla.':'');
   return `<div class="say">${avatar(a)}<p><b>${a.name}:</b> ${t}</p></div>`;
 }
 function renderSummary(){
   const z=sums(); const H=S.horror?HORRORS[S.horror]:null, opt=H?H.opt:{};
   const g=S.g/100+(opt.gAdd||0), r=S.r/100+(opt.rAdd||0);
-  const p=project(z.y1,z.full,g,r,opt), pl=project(z.y1lo,z.lo,g,r,opt), ph=project(z.y1hi,z.hi,g,r,opt), b=project(0,0,BASE.realBase,0);
+  const p=project(z.y1,z.full,g,r,opt), pl=project(z.y1lo,z.lo,g,r,opt), ph=project(z.y1hi,z.hi,g,r,opt), b=project(0,0,g,r);
   const pn=H?project(z.y1,z.full,S.g/100,S.r/100):null;
   const gap=S.target-z.full;
   $('sumHead').textContent = gap<=0 ? 'Vaalikauden tavoite täyttyy' : `Tavoitteesta puuttuu ${fmtB(gap)} mrd €`;
@@ -671,7 +671,7 @@ function renderSummary(){
   $('sumSay').innerHTML=advisorSay(z,p); $('sumFund').innerHTML=fundBox();
   renderChart(p,b,ph,pl,pn);
   $('keyNorm').hidden=!H;
-  $('sumOverlap').innerHTML = z.over.length ? `<div class="note"><b>Päällekkäisiä valintoja: ${z.over.length}.</b>${z.cut?` Peli vähensi summasta ${Math.round(z.cut)} milj. €.`:''} VM:n mukaan toimien vaikutuksia ei voi suoraan laskea yhteen.<ul class="plain" style="margin-top:6px">${z.over.map(o=>`<li><b>${CARD[o.a].t}</b> ja <b>${CARD[o.b].t}</b>: ${o.txt}</li>`).join('')}</ul></div>` : '';
+  $('sumOverlap').innerHTML = z.over.length ? `<div class="note"><b>Päällekkäisiä valintoja: ${z.over.length}.</b>${z.cut?` Peli vähensi summasta ${Math.round(z.cut)} milj. €.`:''} VM:n mukaan toimien vaikutuksia ei voi suoraan laskea yhteen.<ul class="plain" style="margin-top:6px">${z.over.map(o=>`<li><b>${CARD[o.a].t}</b> <span>ja</span> <b>${CARD[o.b].t}</b>: <span>${o.txt}</span></li>`).join('')}</ul></div>` : '';
   $('horror').innerHTML = `<div class="card-act">${Object.entries(HORRORS).map(([k,h])=>`<button class="btn ${S.horror===k?'primary':''}" type="button" data-horror="${k}" aria-pressed="${S.horror===k}">${h.name}<br><span class="small" style="font-weight:400">${h.kind}</span></button>`).join('')}</div>`+(H?`<div class="box fundbox"><b>${H.kind}: ${H.name}</b><p class="small">${H.text}</p><ul class="plain">${H.ex.map(e=>`<li>${e}</li>`).join('')}</ul><p class="small"><b>${H.lesson}</b></p><p class="small muted">Skenaario on pelin oma havainnollistus, ei ennuste. Se näkyy vain tässä velkanäkymässä eikä tallennu raporttiin.</p><button class="btn ghost" type="button" data-horror="${S.horror}">Palaa tavalliseen maailmaan</button></div>`:'');
   $('sD31').textContent=pct(p[4].ratio); $('sD31e').textContent=`haarukka ${pct(ph[4].ratio)}–${pct(pl[4].ratio)} · ilman toimia ${pct(b[4].ratio)}`;
   $('sD37').textContent=pct(p[10].ratio); $('sD37e').textContent=`haarukka ${pct(ph[10].ratio)}–${pct(pl[10].ratio)} · ilman toimia ${pct(b[10].ratio)}`;
@@ -697,6 +697,7 @@ function renderAdvs(){
   $('advs').innerHTML = ADVISORS.map(a=>`<div class="adv ${S.adv===a.id?'on':''}"><div class="adv-top">${avatar(a)}<div><b>${a.name}</b><div class="role">${a.role}</div></div></div><span class="eyebrow">${a.line}</span><p class="pitch">${a.pitch}</p><button class="btn" type="button" data-adv="${a.id}">Kokeile tätä linjaa</button></div>`).join('');
 }
 function render(){
+  if(S.kanav && ![...S.picked].some(id=>CARD[id]&&(CARD[id].ffull||CARD[id].fy1))) S.kanav=false;
   document.querySelectorAll('[data-step]').forEach(s=>{ const k=s.dataset.step; s.hidden = !(k==='topic' ? (S.step>=1&&S.step<=N) : k==='sum' ? S.step===SUM : S.step===0); });
   document.querySelectorAll('#targetSeg button').forEach(b=>b.setAttribute('aria-pressed', +b.dataset.t===S.target));
   renderSteps(); renderHud();
@@ -759,7 +760,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.horror){ const k=b.dataset.horror; if(S.horror===k){ S.horror=null; return render(); } S.horror=k; return scene(HORRORS[k].scene,render); }
   if(b.dataset.slstep){ const [g,dlt]=b.dataset.slstep.split(':'); const el=document.querySelector(`[data-slide="${g}"]`); return setSlide(g, Math.max(0,Math.min(SLIDES[g].n-1,+el.value+ +dlt))); }
   if(b.dataset.more){ S.more[b.dataset.more]=true; return render(); }
-  if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.includes('p1')||a.picks.includes('p3')||a.picks.includes('p0')?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
+  if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.some(id=>CARD[id].topic.radio)?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
   if(b.dataset.open){ const id=b.dataset.open; S.open[id]=S.open[id]?null:'talous'; return render(); }
   if(b.dataset.view){ const [id,v]=b.dataset.view.split(':'); S.open[id]=v; return render(); }
   if(b.dataset.lang) return setLang(b.dataset.lang);
@@ -789,7 +790,7 @@ let DL=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const repMsg=t=>{ $('repMsg').textContent=t; };
 function reportData(){
-  const z=sums(), g=S.g/100, r=S.r/100, p=project(z.y1,z.full,g,r), b=project(0,0,BASE.realBase,0);
+  const z=sums(), g=S.g/100, r=S.r/100, p=project(z.y1,z.full,g,r), b=project(0,0,g,r);
   const E=c=>c.full+(S.kanav?(c.ffull||0):0); const rows=[...S.picked].map(id=>CARD[id]).filter(c=>c&&!c.def).sort((a,b)=>Math.abs(E(b))-Math.abs(E(a)));
   const name=$('nameIn').value.trim(), date=new Date().toLocaleDateString('fi-FI');
   return {z,p,b,rows,name,date};
@@ -844,7 +845,7 @@ async function reportPNG(){
     x.fillStyle='#9aa9bc'; x.font='400 21px '+Bf; x.fillText(t[2],tx+18,y+126); });
   y+=210; x.fillStyle='#f3f5f7'; x.font='600 36px '+D; x.fillText(rows.length?'Suurimmat päätökseni':'En tehnyt uusia päätöksiä',P,y); y+=58;
   const by=H-P-150; let max=Math.min(rows.length,Math.floor((by-20-y)/58)); if(rows.length>max) max=Math.max(0,max-1);
-  for(let i=0;i<max;i++){ const cd=rows[i]; const ef=cd.full+(S.kanav?(cd.ffull||0):0); const amt=ef||cd.y1?fmtM(ef):'2040-luvulla';
+  for(let i=0;i<max;i++){ const cd=rows[i]; const ef=cd.full+(S.kanav?(cd.ffull||0):0); const amt=ef||cd.y1?fmtM(ef):'myöhemmin';
     x.font='600 26px '+M; x.fillStyle=ef<0?'#f08a66':'#5fc9a8'; const aw=x.measureText(amt).width; x.fillText(amt,W-P-aw,y+2);
     x.fillStyle='#e7edf5'; x.font='400 27px '+Bf; wrapText(x,cd.t,P,y,W-2*P-aw-30,34,1);
     x.fillStyle='#2a3a50'; x.fillRect(P,y+44,W-2*P,1); y+=58; }

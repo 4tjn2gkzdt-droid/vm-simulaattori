@@ -20,9 +20,9 @@ Object.assign(L_CONTENT, {
 "FM:s bedömning av hur skatteändringarna i 2027 års budget ändrar hushållens disponibla inkomst per år. Decil 1 är den tiondel av befolkningen som har lägst inkomster.",
 "The Ministry's estimate of how the tax changes in the 2027 budget alter household disposable income per year. Decile 1 is the lowest-income tenth of the population."
 ],
-"Suurin erä on tuloveroasteikon indeksitarkistus, 768 milj. €. Sen peruminen on tämän aiheen ensimmäinen kortti: vaikutus kääntyisi silloin toisin päin samassa muodossa.": [
-"Den största posten är indexjusteringen av inkomstskatteskalan, 768 mn €. Att slopa den är det första kortet i det här ämnet: effekten skulle då gå åt andra hållet med samma form.",
-"The biggest item is the inflation adjustment of the income tax schedule, €768m. Scrapping it is the first card in this topic: the effect would then run the other way with the same shape."
+"Suurin erä on tuloveroasteikon indeksitarkistus, 768 milj. €. Sen tekemättä jättäminen on yksi tuloveron liukusäätimen asennoista (hiljainen kiristys kaikille): vaikutus kääntyisi silloin toisin päin samassa muodossa.": [
+"Den största posten är indexjusteringen av inkomstskatteskalan, 768 mn €. Att låta bli den är ett av lägena på inkomstskattens reglage (tyst skärpning för alla): effekten skulle då gå åt andra hållet med samma form.",
+"The biggest item is the inflation adjustment of the income tax schedule, €768m. Skipping it is one of the positions on the income tax slider (quiet increase for everyone): the effect would then run the other way with the same shape."
 ],
 "Tuloveron kevennykset kasvattavat tuloja keskimäärin 0,56 %, pienituloisimmalla kymmenyksellä 0,05 % ja suurituloisimmalla 0,58 %. Pienituloisimmissa on vähän palkansaajia, eikä pienimmistä työtuloista makseta veroa.": [
 "Inkomstskattelättnaderna ökar inkomsterna med i genomsnitt 0,56 %, i den lägsta decilen 0,05 % och i den högsta 0,58 %. I de lägsta decilerna finns få löntagare, och på de minsta arbetsinkomsterna betalas ingen skatt.",
@@ -108,9 +108,9 @@ Object.assign(L_CONTENT, {
 "Social- och hälsovård",
 "Health and social services"
 ],
-"Hyvinvointialueiden rahoitus on valtion suurin yksittäinen meno. Se on kasvanut noin 23,2 miljardista (2023) 27,5 miljardiin euroon (2027), eli lähes 20 % neljässä vuodessa.": [
-"Finansieringen av välfärdsområdena är statens största enskilda utgift. Den har vuxit från cirka 23,2 miljarder (2023) till 27,5 miljarder euro (2027), alltså nästan 20 % på fyra år.",
-"Funding for the wellbeing services counties is the state's biggest single expense. It has grown from about €23.2 billion (2023) to €27.5 billion (2027), almost 20% in four years."
+"Hyvinvointialueiden rahoitus on valtion suurin yksittäinen meno. Se on kasvanut noin 23,2 miljardista (2023) 27,5 miljardiin euroon (2027), eli noin 18,5 % neljässä vuodessa.": [
+"Finansieringen av välfärdsområdena är statens största enskilda utgift. Den har vuxit från cirka 23,2 miljarder (2023) till 27,5 miljarder euro (2027), alltså cirka 18,5 % på fyra år.",
+"Funding for the wellbeing services counties is the state's biggest single expense. It has grown from about €23.2 billion (2023) to €27.5 billion (2027), about 18.5% in four years."
 ],
 "Hyvinvointialueet 27,5 mrd € = 30 % valtion menoista": [
 "Välfärdsområdena 27,5 md € = 30 % av statens utgifter",
@@ -188,9 +188,9 @@ Object.assign(L_CONTENT, {
 "Indexlinjen",
 "The index line"
 ],
-"Yksi päätös, monta erää: jäädytetään indeksikorotukset koko vaalikaudeksi ja kanavoidaan eläkesäästö valtiolle. VM laskee tästä 8,1 mrd €.": [
-"Ett beslut, många poster: indexhöjningarna fryses för hela valperioden och pensionsbesparingen kanaliseras till staten. FM räknar med 8,1 md € för detta.",
-"One decision, many items: freeze index increases for the whole term and channel the pension saving to the state. The Ministry puts this at €8.1bn."
+"Yksi päätös, monta erää: jäädytetään indeksikorotukset koko vaalikaudeksi ja kanavoidaan eläkesäästö valtiolle. Pelin luvuilla tästä kertyy noin 8 mrd €. Hyvinvointialueiden osuutta VM ei ottanut omaan indeksivaihtoehtoonsa.": [
+"Ett beslut, många poster: indexhöjningarna fryses för hela valperioden och pensionsbesparingen kanaliseras till staten. Med spelets siffror ger detta cirka 8 md €. Välfärdsområdenas andel tog FM inte med i sitt eget indexalternativ.",
+"One decision, many items: freeze index increases for the whole term and channel the pension saving to the state. On the game's figures this comes to about €8bn. The Ministry left the counties' share out of its own index option."
 ],
 "Ekonomisti": [
 "Ekonomen",
@@ -900,9 +900,9 @@ Object.assign(L_CONTENT, {
 "Pensionshöjningarna blir cirka 0,2 procentenheter mindre varje år.",
 "Pension increases are about 0.2 percentage points smaller every year."
 ],
-"Pieni vaikutus heti, kasvaa hitaasti vuosikymmenten ajan.": [
-"Liten effekt genast, växer långsamt under årtionden.",
-"A small effect at once, growing slowly over decades."
+"Vaikutus alkaa pienenä vuoden 2028 jälkeen ja kasvaa hitaasti vuosikymmenten ajan.": [
+"Effekten börjar liten efter 2028 och växer långsamt under årtionden.",
+"The effect starts small after 2028 and grows slowly over decades."
 ],
 "VM:n mukaan aiemmat indeksimuutokset viittaavat siihen, ettei omaisuudensuoja kata indeksikorotuksia.": [
 "Enligt FM tyder tidigare indexändringar på att egendomsskyddet inte omfattar indexhöjningar.",
@@ -1104,9 +1104,9 @@ Object.assign(L_CONTENT, {
 "Inkomstskillnaderna ökar tydligt (Gini +0,37) och antalet barn i låginkomsthushåll växer. Barnbidrag får varje barnfamilj oberoende av inkomst.",
 "Income differences widen clearly (Gini +0.37) and the number of children in low-income households grows. Every family with children gets child benefit regardless of income."
 ],
-"Säästö heti. Lapsiköyhyyden pitkän ajan kustannukset eivät ole mukana luvussa.": [
-"Besparing genast. Barnfattigdomens kostnader på lång sikt ingår inte i siffran.",
-"Saving at once. The long-run costs of child poverty are not in the figure."
+"Säästö alkaa vuonna 2029. Lapsiköyhyyden pitkän ajan kustannukset eivät ole mukana luvussa.": [
+"Besparingen börjar 2029. Barnfattigdomens kostnader på lång sikt ingår inte i siffran.",
+"The saving starts in 2029. The long-run costs of child poverty are not in the figure."
 ],
 "VM ei mainitse estettä. YK:n lapsen oikeuksien sopimus ja perustuslain 19 § on arvioitava lainvalmistelussa.": [
 "FM nämner inget hinder. FN:s konvention om barnets rättigheter och grundlagens 19 § måste bedömas i lagberedningen.",
@@ -1116,9 +1116,9 @@ Object.assign(L_CONTENT, {
 "Frys förmåner bundna till folkpensionsindex för valperioden",
 "Freeze benefits linked to the national pension index for the term"
 ],
-"VM:n arvio: noin 990 milj. € vuonna 2031. Summasta noin 460 milj. € tulee siitä, että eläkeläisten verotus kiristyy, kun kansaneläkkeeseen sidottu eläketulovähennys jäätyy. Työllisyysarvio 9 500–19 000 riippuu joustooletuksesta.": [
-"FM:s uppskattning: cirka 990 mn € år 2031. Av summan kommer cirka 460 mn € av att pensionärernas beskattning skärps när pensionsinkomstavdraget, som är bundet till folkpensionen, fryser. Sysselsättningsbedömningen 9 500–19 000 beror på antagandet om elasticitet.",
-"The Ministry's estimate: about €990m in 2031. Roughly €460m of this comes from higher tax on pensioners, as the pension income allowance tied to the national pension freezes. The employment estimate of 9,500–19,000 depends on the elasticity assumed."
+"VM:n arvio: noin 970 milj. € vuonna 2031. Summasta noin 460 milj. € tulee siitä, että eläkeläisten verotus kiristyy, kun kansaneläkkeeseen sidottu eläketulovähennys jäätyy. Työllisyysarvio 9 500–19 000 riippuu joustooletuksesta.": [
+"FM:s uppskattning: cirka 970 mn € år 2031. Av summan kommer cirka 460 mn € av att pensionärernas beskattning skärps när pensionsinkomstavdraget, som är bundet till folkpensionen, fryser. Sysselsättningsbedömningen 9 500–19 000 beror på antagandet om elasticitet.",
+"The Ministry's estimate: about €970m in 2031. Roughly €460m of this comes from higher tax on pensioners, as the pension income allowance tied to the national pension freezes. The employment estimate of 9,500–19,000 depends on the elasticity assumed."
 ],
 "Etuuksien ostovoima laskee noin 7 %. Vaikutus kohdistuu pienituloisiin, ja toimeentulotuen menot kasvavat.": [
 "Förmånernas köpkraft sjunker med cirka 7 %. Effekten träffar låginkomsttagare, och utgifterna för utkomststöd ökar.",
@@ -1188,9 +1188,9 @@ Object.assign(L_CONTENT, {
 "Beakta makens inkomster i den arbetslösas allmänna stöd",
 "Count a partner's income in the unemployed person's general support"
 ],
-"Bruttosäästö 157 milj. €; verojen jälkeen julkinen talous vahvistuu noin 110 milj. €.": [
-"Bruttobesparing 157 mn €; efter skatter stärks de offentliga finanserna med cirka 110 mn €.",
-"Gross saving €157m; after taxes public finances strengthen by about €110m."
+"Bruttosäästö 157 milj. €; verojen jälkeen julkinen talous vahvistuu noin 107 milj. €.": [
+"Bruttobesparing 157 mn €; efter skatter stärks de offentliga finanserna med cirka 107 mn €.",
+"Gross saving €157m; after taxes public finances strengthen by about €107m."
 ],
 "Noin 27 000 ihmistä putoaa tuelta. Voi vaikuttaa siihen, muuttavatko parit yhteen.": [
 "Cirka 27 000 personer faller ur stödet. Kan påverka om par flyttar ihop.",
@@ -1204,9 +1204,9 @@ Object.assign(L_CONTENT, {
 "Slopa garantipensionen",
 "Abolish the guarantee pension"
 ],
-"Nettosäästö 160 milj. €, koska toimeentulotuki kasvaa 130 milj. €.": [
-"Nettobesparing 160 mn €, eftersom utkomststödet ökar med 130 mn €.",
-"Net saving €160m, because social assistance rises by €130m."
+"Nettosäästö 157 milj. €, koska toimeentulotuki kasvaa 130 milj. €.": [
+"Nettobesparing 157 mn €, eftersom utkomststödet ökar med 130 mn €.",
+"Net saving €157m, because social assistance rises by €130m."
 ],
 "Pienituloisten määrä kasvaa noin 11 500:lla (Gini +0,11). Toimeentulotukiriippuvuus kasvaa.": [
 "Antalet låginkomsttagare ökar med cirka 11 500 (Gini +0,11). Beroendet av utkomststöd ökar.",
@@ -1292,9 +1292,9 @@ Object.assign(L_CONTENT, {
 "Frys högskolornas indexhöjningar för valperioden",
 "Freeze index increases for universities for the term"
 ],
-"VM:n arvio: 90 milj. € vuonna 2028 ja 350 milj. € vuonna 2031.": [
-"FM:s uppskattning: 90 mn € år 2028 och 350 mn € år 2031.",
-"The Ministry's estimate: €90m in 2028 and €350m in 2031."
+"VM:n arvio: 86 milj. € vuonna 2028 ja 348 milj. € vuonna 2031.": [
+"FM:s uppskattning: 86 mn € år 2028 och 348 mn € år 2031.",
+"The Ministry's estimate: €86m in 2028 and €348m in 2031."
 ],
 "Korkeakoulut tarvitsevat muita tulonlähteitä, esimerkiksi lukuvuosimaksuja, tai karsivat opetusta ja tutkimusta.": [
 "Högskolorna behöver andra inkomstkällor, till exempel terminsavgifter, eller skär i undervisning och forskning.",
@@ -1720,41 +1720,45 @@ Object.assign(L_CONTENT, {
 "Spelets beräkning utifrån FM:s enhetsintäkt (Skattekartläggning 2026, bilaga 1). Sänkningen är inte FM:s förslag.",
 "The game's calculation from the Ministry's per-point yield (Tax review 2026, annex 1). The cut is not a Ministry proposal."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
+"Finanssikriisi 2009: Suomen BKT supistui 8 %, ja julkinen velka kasvoi yhdessä vuodessa lähes kymmenen prosenttiyksikköä, 34 %:sta 44 %:iin BKT:sta. (Tilastokeskus)": [
+"Finanskrisen 2009: Finlands BNP krympte med 8 %, och den offentliga skulden växte på ett år med nästan tio procentenheter, från 34 % till 44 % av BNP. (Statistikcentralen)",
+"Financial crisis 2009: Finland's GDP shrank by 8%, and public debt grew by almost ten percentage points in a single year, from 34% to 44% of GDP. (Statistics Finland)"
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
+"VM:n oma herkkyyslaskelma vuodelta 2025: prosenttiyksikön hitaampi kasvu nostaa neljän vuoden sopeutustarpeen 9,9 miljardista 18,4 miljardiin euroon.": [
+"FM:s egen känslighetskalkyl från 2025: en procentenhet långsammare tillväxt höjer anpassningsbehovet under fyra år från 9,9 miljarder till 18,4 miljarder euro.",
+"The Ministry's own sensitivity calculation from 2025: growth one percentage point slower raises the four-year consolidation need from €9.9 billion to €18.4 billion."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
+"Iso-Britannia 2022: rahoittamaton veronkevennyspaketti julkistettiin 23.9. Kymmenen vuoden valtionlainan korko nousi neljässä päivässä 3,2 %:sta yli 4,5 %:iin, keskuspankki aloitti hätäostot 28.9. ja pääministeri erosi 45 päivän jälkeen. Keskuspankin tutkijoiden mukaan noin puolet koronnoususta johtui eläkerahastojen pakkomyynneistä.": [
+"Storbritannien 2022: ett ofinansierat skattesänkningspaket presenterades 23.9. Räntan på den tioåriga statsobligationen steg på fyra dagar från 3,2 % till över 4,5 %, centralbanken inledde nödköp 28.9 och premiärministern avgick efter 45 dagar. Enligt centralbankens forskare berodde ungefär hälften av ränteuppgången på pensionsfondernas tvångsförsäljningar.",
+"United Kingdom 2022: an unfunded tax-cut package was announced on 23 September. The ten-year gilt yield rose in four days from 3.2% to over 4.5%, the central bank began emergency purchases on 28 September and the prime minister resigned after 45 days. According to Bank of England researchers, about half of the rise in yields was due to forced selling by pension funds."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
+"Suomi 2025: luottoluokittaja Fitch laski Suomen luokitusta heinäkuussa.": [
+"Finland 2025: kreditvärderingsinstitutet Fitch sänkte Finlands kreditbetyg i juli.",
+"Finland 2025: the rating agency Fitch downgraded Finland in July."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
+"EU: Suomi on liiallisen alijäämän menettelyssä, ja neuvoston asettama menopolku rajaa menojen kasvua vuoteen 2028.": [
+"EU: Finland är föremål för förfarandet vid alltför stora underskott, och den utgiftsbana rådet fastställt begränsar utgiftsökningen till 2028.",
+"EU: Finland is in the excessive deficit procedure, and the expenditure path set by the Council limits spending growth until 2028."
 ],
 "VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
 "FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
 "Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11 och Excel-bilagan (kontrollerad 3.12.2026).",
@@ -1764,18 +1768,6 @@ Object.assign(L_CONTENT, {
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
-],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
-],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.17.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.17.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.17."
@@ -1784,60 +1776,88 @@ Object.assign(L_CONTENT, {
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
 ],
 "VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
 "FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
 "Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
 ],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
+],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
 ]
 });

@@ -4,7 +4,7 @@ const MRK = 'VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026';
 const TOPICS = [
  { id:'ansio', dec:{ title:'Kehen verot osuvat: vuoden 2027 muutokset tulokymmenyksittäin', v:[-43,-1,125,205,303,403,478,548,597,818],
    lead:'VM:n arvio siitä, miten vuoden 2027 budjetin veromuutokset muuttavat kotitalouden käytettävissä olevia tuloja vuodessa. Kymmenys 1 on pienituloisin kymmenesosa väestöstä.',
-   facts:['Suurin erä on tuloveroasteikon indeksitarkistus, 768 milj. €. Sen peruminen on tämän aiheen ensimmäinen kortti: vaikutus kääntyisi silloin toisin päin samassa muodossa.','Tuloveron kevennykset kasvattavat tuloja keskimäärin 0,56 %, pienituloisimmalla kymmenyksellä 0,05 % ja suurituloisimmalla 0,58 %. Pienituloisimmissa on vähän palkansaajia, eikä pienimmistä työtuloista makseta veroa.','Tupakka- ja polttoaineveron muutokset pienentävät pienituloisimman kymmenyksen tuloja 0,34 %. Kulutusverot osuvat suhteessa eniten pienituloisiin.','Tuloerot kasvavat hieman: Gini-kerroin nousee noin 0,05 prosenttiyksikköä (taso 28,4 vuonna 2024).'],
+   facts:['Suurin erä on tuloveroasteikon indeksitarkistus, 768 milj. €. Sen tekemättä jättäminen on yksi tuloveron liukusäätimen asennoista (hiljainen kiristys kaikille): vaikutus kääntyisi silloin toisin päin samassa muodossa.','Tuloveron kevennykset kasvattavat tuloja keskimäärin 0,56 %, pienituloisimmalla kymmenyksellä 0,05 % ja suurituloisimmalla 0,58 %. Pienituloisimmissa on vähän palkansaajia, eikä pienimmistä työtuloista makseta veroa.','Tupakka- ja polttoaineveron muutokset pienentävät pienituloisimman kymmenyksen tuloja 0,34 %. Kulutusverot osuvat suhteessa eniten pienituloisiin.','Tuloerot kasvavat hieman: Gini-kerroin nousee noin 0,05 prosenttiyksikköä (taso 28,4 vuonna 2024).'],
    y26:{ title:'Vertailu: vuoden 2026 muutokset (verot ja sosiaaliturva yhdessä)', v:[-0.4,0.3,0.7,0.9,1.1,1.1,1.1,1.1,1.2,1.8],
      pay:[['2 000',20],['3 564 (mediaani)',53],['4 000',51],['6 000',55],['8 000',60],['10 000',196]],
      facts:['Eduskunnan tietopalvelun laskelmassa vuoden 2026 budjetti kasvatti tuloja eniten suurituloisimmassa kymmenyksessä (+1,8 %) ja pienensi niitä pienituloisimmassa (−0,4 %). Gini-kerroin nousi 0,3 prosenttiyksikköä.','Ikäryhmittäin: 45–54-vuotiaiden kotitaloudet saivat keskimäärin +1 039 € vuodessa, 65–74-vuotiaiden +278 € ja yli 75-vuotiaiden +143 €.','Kun työllisyysvaikutus arvioidaan mukaan, tietopalvelu saa vuoden 2026 muutoksille noin 15 300 työllistä lisää. Arvio on karkea ja kattaa vain osan toimista.'],
@@ -165,7 +165,7 @@ const TOPICS = [
     { id:'e1', group:'tyel', age:'old', t:'Sido työeläkeindeksi pelkkiin kuluttajahintoihin', y1:0, full:-48, fy1:0, ffull:202, conf:3, src:'vm', emp:[3000,5000], long:'vuonna 2035 rahastot +484 ja valtio −119 milj. €; 600–700 milj. € noin 30 vuoden päästä',
       talous:'VM:n laskelmassa eläkerahastot vahvistuvat 202 milj. € vuonna 2031 ja valtio heikkenee 48 milj. €, koska verotulot pienenevät. Vaikutus kasvaa hitaasti.',
       ihmiset:'Eläkkeiden korotukset jäävät noin 0,2 prosenttiyksikköä pienemmiksi joka vuosi.',
-      aika:'Pieni vaikutus heti, kasvaa hitaasti vuosikymmenten ajan.',
+      aika:'Vaikutus alkaa pienenä vuoden 2028 jälkeen ja kasvaa hitaasti vuosikymmenten ajan.',
       laki:'VM:n mukaan aiemmat indeksimuutokset viittaavat siihen, ettei omaisuudensuoja kata indeksikorotuksia.',
       lahde:MRK+', luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).' },
     { id:'e3', t:'Nosta alin eläkeikä asteittain 70 vuoteen', age:'work', y1:0, full:-29, fy1:0, ffull:100, conf:3, src:'vm', long:'vuonna 2035 rahastot +876 ja valtio −232 milj. €; VM:n arvio pitkällä aikavälillä 2–3 mrd € ja 50 000–120 000 työllistä',
@@ -186,7 +186,7 @@ const TOPICS = [
       lahde:MRK+', luku 3.21.' }
    ]},
  { id:'sote', name:'Sosiaali- ja terveyspalvelut', kind:'Menot',
-   lede:'Hyvinvointialueiden rahoitus on valtion suurin yksittäinen meno. Se on kasvanut noin 23,2 miljardista (2023) 27,5 miljardiin euroon (2027), eli lähes 20 % neljässä vuodessa.',
+   lede:'Hyvinvointialueiden rahoitus on valtion suurin yksittäinen meno. Se on kasvanut noin 23,2 miljardista (2023) 27,5 miljardiin euroon (2027), eli noin 18,5 % neljässä vuodessa.',
    scale:{v:27500,of:92500,txt:'Hyvinvointialueet 27,5 mrd € = 30 % valtion menoista'},
    cards:[
     { id:'s1', t:'Jäädytä hyvinvointialueiden indeksikorotukset vaalikaudeksi', y1:820, full:3310, conf:3, src:'vm',
@@ -233,11 +233,11 @@ const TOPICS = [
     { id:'t1', t:'Lakkauta lapsilisä', age:'young', y1:0, full:1165, conf:2, src:'vm', emp:[5800,5800],
       talous:'VM:n Excel-liitteen mukaan säästö alkaa vuonna 2029 ja on 1,17 mrd € vuonna 2031, kun toimeentulotuen kasvu on vähennetty. VM arvioi työllisyyden kasvavan noin 5 800 henkilötyövuotta.',
       ihmiset:'Tuloerot kasvavat selvästi (Gini +0,37) ja pienituloisten lasten määrä kasvaa. Lapsilisää saa jokainen lapsiperhe tuloista riippumatta.',
-      aika:'Säästö heti. Lapsiköyhyyden pitkän ajan kustannukset eivät ole mukana luvussa.',
+      aika:'Säästö alkaa vuonna 2029. Lapsiköyhyyden pitkän ajan kustannukset eivät ole mukana luvussa.',
       laki:'VM ei mainitse estettä. YK:n lapsen oikeuksien sopimus ja perustuslain 19 § on arvioitava lainvalmistelussa.',
       lahde:MRK+', luku 3.1.' },
     { id:'t2', t:'Jäädytä kansaneläkeindeksiin sidotut etuudet vaalikaudeksi', y1:174, full:974, conf:3, src:'vm', emp:[9500,19000],
-      talous:'VM:n arvio: noin 990 milj. € vuonna 2031. Summasta noin 460 milj. € tulee siitä, että eläkeläisten verotus kiristyy, kun kansaneläkkeeseen sidottu eläketulovähennys jäätyy. Työllisyysarvio 9 500–19 000 riippuu joustooletuksesta.',
+      talous:'VM:n arvio: noin 970 milj. € vuonna 2031. Summasta noin 460 milj. € tulee siitä, että eläkeläisten verotus kiristyy, kun kansaneläkkeeseen sidottu eläketulovähennys jäätyy. Työllisyysarvio 9 500–19 000 riippuu joustooletuksesta.',
       ihmiset:'Etuuksien ostovoima laskee noin 7 %. Vaikutus kohdistuu pienituloisiin, ja toimeentulotuen menot kasvavat.',
       aika:'Säästö kasvaa vuosi vuodelta. Jos inflaatio kiihtyy, sekä säästö että leikkauksen kovuus kasvavat.',
       laki:'Vaatii perustuslakivaliokunnan käsittelyn; VM arvioi lausuntokäytännön perusteella toimen todennäköisesti mahdolliseksi. Toimeentulotuen jäädyttäminen on vaikeinta (19 §).',
@@ -258,12 +258,12 @@ const TOPICS = [
       ihmiset:'Pienituloisuus kasvaa 0,19 prosenttiyksikköä (Gini +0,07). Osuu yhden vanhemman perheisiin.',
       lahde:MRK+', luku 3.1.' },
     { id:'t6', more:true, t:'Ota puolison tulot huomioon työttömän yleistuessa', age:'work', y1:0, full:107, conf:3, src:'vm',
-      talous:'Bruttosäästö 157 milj. €; verojen jälkeen julkinen talous vahvistuu noin 110 milj. €.',
+      talous:'Bruttosäästö 157 milj. €; verojen jälkeen julkinen talous vahvistuu noin 107 milj. €.',
       ihmiset:'Noin 27 000 ihmistä putoaa tuelta. Voi vaikuttaa siihen, muuttavatko parit yhteen.',
       laki:'Perustuslakivaliokunta on ottanut kantaa puolison tulojen tarveharkintaan (PeVL 46/2002).',
       lahde:MRK+', luku 3.5.' },
     { id:'t7', more:true, t:'Lakkauta takuueläke', age:'old', y1:0, full:157, conf:3, src:'vm',
-      talous:'Nettosäästö 160 milj. €, koska toimeentulotuki kasvaa 130 milj. €.',
+      talous:'Nettosäästö 157 milj. €, koska toimeentulotuki kasvaa 130 milj. €.',
       ihmiset:'Pienituloisten määrä kasvaa noin 11 500:lla (Gini +0,11). Toimeentulotukiriippuvuus kasvaa.',
       lahde:MRK+', luku 3.14.' }
    ]},
@@ -272,7 +272,7 @@ const TOPICS = [
    scale:{v:9200,of:92500,txt:'Koulutus ja kulttuuri 9,2 mrd € = 10 % valtion menoista'},
    cards:[
     { id:'o1', t:'Jäädytä korkeakoulujen indeksikorotukset vaalikaudeksi', age:'young', y1:86, full:348, conf:2, src:'vm',
-      talous:'VM:n arvio: 90 milj. € vuonna 2028 ja 350 milj. € vuonna 2031.',
+      talous:'VM:n arvio: 86 milj. € vuonna 2028 ja 348 milj. € vuonna 2031.',
       ihmiset:'Korkeakoulut tarvitsevat muita tulonlähteitä, esimerkiksi lukuvuosimaksuja, tai karsivat opetusta ja tutkimusta.',
       aika:'Vaikutus osaamistasoon ja T&K-toimintaan näkyy viiveellä eikä ole mukana luvussa.',
       laki:'VM ei näe erityistä estettä.',
@@ -404,7 +404,7 @@ const TOPICS = [
 // Keksityt apurit. Eivät esitä ketään todellista henkilöä.
 const ADVISORS = [
  { id:'kam', name:'Kamreeri', role:'Laskee, täyttyykö tavoite', line:'Indeksilinja', color:'#6d5a9c',
-   pitch:'Yksi päätös, monta erää: jäädytetään indeksikorotukset koko vaalikaudeksi ja kanavoidaan eläkesäästö valtiolle. VM laskee tästä 8,1 mrd €.',
+   pitch:'Yksi päätös, monta erää: jäädytetään indeksikorotukset koko vaalikaudeksi ja kanavoidaan eläkesäästö valtiolle. Pelin luvuilla tästä kertyy noin 8 mrd €. Hyvinvointialueiden osuutta VM ei ottanut omaan indeksivaihtoehtoonsa.',
    picks:['e2','s1','t2','o1','p3','u3'], kanav:true },
  { id:'eko', name:'Ekonomisti', role:'Kysyy, mitä kasvulle tapahtuu', line:'Rakenne- ja kulutusverolinja', color:'#3f8f8a',
    pitch:'Valitaan veroista ne, joita VM pitää kasvulle vähiten haitallisina, ja rakenteista ne, joilla on työllisyysvaikutus. Summa jää vajaaksi, ja se kannattaa nähdä.',
