@@ -219,7 +219,15 @@ table.pay th{font-weight:500;color:var(--muted);font-size:.74rem}
 @keyframes titlein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.scene .bar,.scene h2,.scene p,.scene .btn{animation:none}}
 .intro{min-height:calc(100vh - 40px);min-height:calc(100dvh - 40px);display:flex;flex-direction:column;justify-content:center;gap:16px;padding:24px 4px}
-.intro h2{font-size:clamp(1.7rem,7.5vw,2.6rem);line-height:1.12}
+.intro h2{font-size:clamp(1.6rem,7vw,2.6rem);line-height:1.12;overflow-wrap:anywhere;hyphens:auto}
+.langs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.langs button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px;border:1.5px solid var(--rule);border-radius:10px;background:var(--card,#fff);color:var(--ink);font:inherit;cursor:pointer}
+.langs button b{font-family:var(--mono);font-size:1.15rem;letter-spacing:.06em}
+.langs button span{font-size:.8rem;color:var(--muted)}
+.langs button[aria-pressed="true"]{border-color:#1f4fa3;box-shadow:inset 0 0 0 1.5px #1f4fa3}
+.langs button[aria-pressed="true"] span{color:var(--ink)}
+.langs button:focus-visible{outline:3px solid #7fa8ee;outline-offset:2px}
+.langnote{border-left:3px solid #c98a1b;padding-left:10px}
 body:not(.is-intro) .intro{display:none}
 body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro main>.sheet,body.is-intro footer,body.is-intro main~*:not(script){display:none!important}
 .dec{display:flex;gap:4px;align-items:flex-end}
@@ -242,13 +250,19 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 
 <main class="wrap">
   <section class="intro" id="intro">
-    <span class="eyebrow">Valtiovarainministerisimulaattori</span>
-    <span class="eyebrow" style="color:var(--accent,inherit)">Toimeksianto</span>
-    <h2>Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.</h2>
-    <p class="lede">Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.</p>
-    <p class="lede"><b>Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.</b></p>
-    <p class="muted small">Pelissä ei voiteta. Jokaisen päätöksen kohdalla näet, mitä valtiovarainministeriö siitä arvioi, kehen se osuu, mikä sitä rajoittaa ja kuinka varma luku on.</p>
-    <div><button class="btn primary" type="button" id="introBtn">Ota tehtävä vastaan</button></div>
+    <div class="langs" role="group" aria-label="Kieli / Språk / Language">
+      <button type="button" data-lang="fi" aria-pressed="true"><b>FI</b><span>Suomi</span></button>
+      <button type="button" data-lang="sv" aria-pressed="false"><b>SV</b><span>Svenska</span></button>
+      <button type="button" data-lang="en" aria-pressed="false"><b>EN</b><span>English</span></button>
+    </div>
+    <span class="eyebrow" data-i="name"></span>
+    <span class="eyebrow" style="color:var(--accent,inherit)" data-i="brief"></span>
+    <h2 data-i="h"></h2>
+    <p class="lede" data-i="p1"></p>
+    <p class="lede"><b data-i="p2"></b></p>
+    <p class="muted small" data-i="p3"></p>
+    <p class="small langnote" data-i="note" hidden></p>
+    <div><button class="btn primary" type="button" id="introBtn" data-i="go"></button></div>
   </section>
   <header style="padding-top:22px;display:flex;flex-direction:column;gap:6px">
     <span class="eyebrow">Prototyyppi 6 · 10 aihetta · 61 korttia · tiedot 3.12.2026</span>
@@ -514,6 +528,15 @@ function renderHud(){
 }
 function confHTML(c){ const n=4-c.conf; return `<span class="conf c${c.conf}"><span class="dots">${[1,2,3].map(i=>`<i class="${i<=n?'f':''}"></i>`).join('')}</span>${c.src==='own'?'Oma valinta':CONF[c.conf]}</span>`; }
 function empTxt(e){ const f=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toString().replace(/\B(?=(\d{3})+$)/g,' '); return e[0]===e[1]?f(e[0]):f(e[0])+' … '+f(e[1]); }
+const INTRO = {
+ fi:{ name:'Valtiovarainministerisimulaattori', brief:'Toimeksianto', h:'Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.', p1:'Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.', p2:'Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.', p3:'Pelissä ei voiteta. Jokaisen päätöksen kohdalla näet, mitä valtiovarainministeriö siitä arvioi, kehen se osuu, mikä sitä rajoittaa ja kuinka varma luku on.', go:'Ota tehtävä vastaan', note:'' },
+ sv:{ name:'Finansministersimulatorn', brief:'Uppdraget', h:'Våren 2027. Regeringsförhandlingarna börjar, och du ansvarar för pengarna.', p1:'Staten använder i år 92,5 miljarder euro och får in 80,2 miljarder. Skillnaden, 12,3 miljarder, lånas.', p2:'Din uppgift är att göra budgeten för 2028 och dra upp linjen för hela valperioden 2028–2031.', p3:'Man kan inte vinna spelet. Vid varje beslut ser du vad finansministeriet bedömer, vem det drabbar, vad som begränsar det och hur säker siffran är.', go:'Ta emot uppdraget', note:'Den svenska versionen är under arbete. Den här sidan är översatt; resten av spelet är tills vidare på finska.' },
+ en:{ name:'Finance Minister Simulator', brief:'Your brief', h:'Spring 2027. Coalition talks begin, and the money is your job.', p1:'This year the Finnish state spends €92.5 billion and takes in €80.2 billion. The gap, €12.3 billion, is borrowed.', p2:'Your task is to write the 2028 budget and set the course for the whole 2028–2031 term.', p3:'There is no way to win. For every decision you see what the Ministry of Finance estimates, who it affects, what limits it and how certain the number is.', go:'Accept the brief', note:'The English version is in progress. This page is translated; the rest of the game is still in Finnish.' } };
+function setLang(l){ S.lang=l; const T=INTRO[l]; document.documentElement.lang=l;
+  document.querySelectorAll('#intro [data-i]').forEach(e=>{ e.textContent=T[e.dataset.i]||''; });
+  document.querySelector('#intro .langnote').hidden=!T.note;
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===l));
+  try{ localStorage.setItem('vmsim-lang',l); }catch(e){} }
 function taxable(m){ return Math.max(0, m*12.5*0.91-750); }
 function scaleTax(x,f){ let t=0; for(const [lo,base,r] of SCALE27){ if(x>=lo*f) t=base*f+(x-lo*f)*r; } return t; }
 function payHTML(p){
@@ -695,6 +718,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.adv){ const a=ADVISORS.find(a=>a.id===b.dataset.adv); S.adv=a.id; S.picked=new Set(a.picks.includes('p1')||a.picks.includes('p3')||a.picks.includes('p0')?a.picks:[...a.picks,'p0']); S.kanav=a.kanav; return go(SUM); }
   if(b.dataset.open){ const id=b.dataset.open; S.open[id]=S.open[id]?null:'talous'; return render(); }
   if(b.dataset.view){ const [id,v]=b.dataset.view.split(':'); S.open[id]=v; return render(); }
+  if(b.dataset.lang) return setLang(b.dataset.lang);
   if(b.id==='introBtn'){ document.body.classList.remove('is-intro'); window.scrollTo({top:0,behavior:'auto'}); return; }
   if(b.id==='startBtn') return go(1);
   if(b.id==='prevBtn') return go(S.step-1);
@@ -795,6 +819,7 @@ $('cpTxt').addEventListener('click',async()=>{ const t=reportText(); try{ await 
 if(!(window.claude&&window.claude.use)){ $('dlPng').hidden=false; $('dlHtml').hidden=false; }
 else{ window.claude.use('downloads').then(d=>{ DL=d; if(d){ $('dlPng').hidden=false; $('dlHtml').hidden=false; } else repMsg('Lataus ei ole käytettävissä tässä näkymässä. Voit kopioida raportin tekstinä.'); }).catch(()=>{}); }
 window.__report={reportPNG,reportHTML,reportText};
+(function(){ let l='fi'; try{ l=localStorage.getItem('vmsim-lang')||l; }catch(e){} setLang(INTRO[l]?l:'fi'); })();
 
 </script>
 </body>
