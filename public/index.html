@@ -426,6 +426,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 <div class="scene" id="scene" hidden><div class="scene-in"><div id="scIcon" class="sc-icon"></div><span class="stamp" id="scStamp"></span><div class="bar"></div><h2 id="scTitle"></h2><p id="scText"></p><button class="btn" type="button" id="scBtn">Jatka</button></div></div>
 
 <script src="data.js"></script>
+<script src="i18n.js"></script>
 <script>
 /*MODEL*/
 // All money in million euros. Positive effect = strengthens public finances.
@@ -530,9 +531,9 @@ function confHTML(c){ const n=4-c.conf; return `<span class="conf c${c.conf}"><s
 function empTxt(e){ const f=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toString().replace(/\B(?=(\d{3})+$)/g,' '); return e[0]===e[1]?f(e[0]):f(e[0])+' … '+f(e[1]); }
 const INTRO = {
  fi:{ name:'Valtiovarainministerisimulaattori', brief:'Toimeksianto', h:'Kevät 2027. Hallitusneuvottelut alkavat, ja sinä vastaat rahasta.', p1:'Valtio käyttää tänä vuonna 92,5 miljardia euroa ja saa tuloja 80,2 miljardia. Erotus, 12,3 miljardia, otetaan velaksi.', p2:'Tehtäväsi on tehdä vuoden 2028 budjetti ja linja koko vaalikaudelle 2028–2031.', p3:'Pelissä ei voiteta. Jokaisen päätöksen kohdalla näet, mitä valtiovarainministeriö siitä arvioi, kehen se osuu, mikä sitä rajoittaa ja kuinka varma luku on.', go:'Ota tehtävä vastaan', note:'' },
- sv:{ name:'Finansministersimulatorn', brief:'Uppdraget', h:'Våren 2027. Regeringsförhandlingarna börjar, och du ansvarar för pengarna.', p1:'Staten använder i år 92,5 miljarder euro och får in 80,2 miljarder. Skillnaden, 12,3 miljarder, lånas.', p2:'Din uppgift är att göra budgeten för 2028 och dra upp linjen för hela valperioden 2028–2031.', p3:'Man kan inte vinna spelet. Vid varje beslut ser du vad finansministeriet bedömer, vem det drabbar, vad som begränsar det och hur säker siffran är.', go:'Ta emot uppdraget', note:'Den svenska versionen är under arbete. Den här sidan är översatt; resten av spelet är tills vidare på finska.' },
- en:{ name:'Finance Minister Simulator', brief:'Your brief', h:'Spring 2027. Coalition talks begin, and the money is your job.', p1:'This year the Finnish state spends €92.5 billion and takes in €80.2 billion. The gap, €12.3 billion, is borrowed.', p2:'Your task is to write the 2028 budget and set the course for the whole 2028–2031 term.', p3:'There is no way to win. For every decision you see what the Ministry of Finance estimates, who it affects, what limits it and how certain the number is.', go:'Accept the brief', note:'The English version is in progress. This page is translated; the rest of the game is still in Finnish.' } };
-function setLang(l){ S.lang=l; const T=INTRO[l]; document.documentElement.lang=l;
+ sv:{ name:'Finansministersimulatorn', brief:'Uppdraget', h:'Våren 2027. Regeringsförhandlingarna börjar, och du ansvarar för pengarna.', p1:'Staten använder i år 92,5 miljarder euro och får in 80,2 miljarder. Skillnaden, 12,3 miljarder, lånas.', p2:'Din uppgift är att göra budgeten för 2028 och dra upp linjen för hela valperioden 2028–2031.', p3:'Man kan inte vinna spelet. Vid varje beslut ser du vad finansministeriet bedömer, vem det drabbar, vad som begränsar det och hur säker siffran är.', go:'Ta emot uppdraget', note:'Menyer, sammandrag och rapport är översatta. Kortens innehåll är tills vidare på finska; översättningen pågår.' },
+ en:{ name:'Finance Minister Simulator', brief:'Your brief', h:'Spring 2027. Coalition talks begin, and the money is your job.', p1:'This year the Finnish state spends €92.5 billion and takes in €80.2 billion. The gap, €12.3 billion, is borrowed.', p2:'Your task is to write the 2028 budget and set the course for the whole 2028–2031 term.', p3:'There is no way to win. For every decision you see what the Ministry of Finance estimates, who it affects, what limits it and how certain the number is.', go:'Accept the brief', note:'Menus, summary and report are translated. Card content is still in Finnish for now; translation is in progress.' } };
+function setLang(l){ S.lang=l; LANG=l; const T=INTRO[l]; document.documentElement.lang=l; trStart();
   document.querySelectorAll('#intro [data-i]').forEach(e=>{ e.textContent=T[e.dataset.i]||''; });
   document.querySelector('#intro .langnote').hidden=!T.note;
   document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===l));
@@ -749,7 +750,7 @@ function reportData(){
   const name=$('nameIn').value.trim(), date=new Date().toLocaleDateString('fi-FI');
   return {z,p,b,rows,name,date};
 }
-function reportText(){
+function reportTextFi(){
   const {z,p,b,rows,name,date}=reportData();
   const L=['MINUN VALINTANI VALTIOVARAINMINISTERINÄ'+(name?' – '+name:''), date, '',
     `Sopeutus vuoteen 2031: ${fmtB(z.full)} mrd € (tavoite ${fmtB(S.target)} mrd €, haarukka ${fmtB(z.lo)}–${fmtB(z.hi)})`,
@@ -762,7 +763,9 @@ function reportText(){
   L.push('','Luvut: VM:n meno- ja rakennekartoitus sekä verokartoitus 26.10.2026 ja pelin oma velkalaskuri. Staattisia arvioita, joita ei voi suoraan laskea yhteen. Peli ei ole valtiovarainministeriön tuottama.');
   return L.join('\n');
 }
-function reportHTML(){
+function reportText(){ return reportTextFi().split('\n').map(l=>tr(l)).join('\n'); }
+function reportHTML(){ const h0=reportHTMLFi(); if(LANG==='fi') return h0; const d=new DOMParser().parseFromString(h0,'text/html'); trDom(d.body); d.documentElement.lang=LANG; d.title=tr(d.title); return '<!DOCTYPE html>'+d.documentElement.outerHTML; }
+function reportHTMLFi(){
   const {z,p,b,rows,name,date}=reportData();
   const tr=rows.map(c=>`<tr><td><b>${esc(c.t)}</b><br><small>${esc(c.topic.name)} · ${esc(CONF[c.conf])}${c.ffull?(S.kanav?' · rahastosäästö kanavoitu mukaan':' · rahastosäästö '+esc(fmtM(c.ffull))+' ei summassa'):''}${c.emp?' · VM:n työllisyysarvio '+esc(empTxt(c.emp))+' htv':''}<br>${esc(c.talous)}<br><i>Lähde: ${esc(c.lahde)}</i></small></td><td class="r">${esc(tM(c.y1+(S.kanav?(c.fy1||0):0)))}</td><td class="r">${esc(tM(c.full+(S.kanav?(c.ffull||0):0)))}</td></tr>`).join('');
   return `<!DOCTYPE html><html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Minun valintani valtiovarainministerinä</title><style>body{font:16px/1.5 system-ui,sans-serif;color:#12233b;max-width:760px;margin:0 auto;padding:24px}h1{font-size:2rem;line-height:1.1;border-top:8px solid #1f4fa3;padding-top:16px}table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #d5dbe3;padding:8px 4px;text-align:left;vertical-align:top}.r{text-align:right;white-space:nowrap;font-family:ui-monospace,monospace}small{color:#5b6b80}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.k div{border:1px solid #d5dbe3;border-radius:8px;padding:12px}.k b{display:block;font-size:1.5rem;font-family:ui-monospace,monospace}.n{background:#f6ecd2;border-left:4px solid #8a6100;padding:10px 12px;font-size:.9rem}</style></head><body>
@@ -774,7 +777,7 @@ function reportHTML(){
 <p class="n">Luvut perustuvat valtiovarainministeriön meno- ja rakennekartoitukseen sekä verokartoitukseen (26.10.2026), talousarvioesitykseen 2027 ja pelin omaan yksinkertaiseen velkalaskuriin. Ne ovat pääosin staattisia arvioita, eikä VM:n mukaan toimien vaikutuksia voi suoraan laskea yhteen. Raportti ei ole valtiovarainministeriön tuottama eikä ennuste.</p></body></html>`;
 }
 function wrapText(ctx,text,x,y,maxW,lh,maxLines){
-  const words=text.split(' '); let line='', n=0;
+  text=tr(text); const words=text.split(' '); let line='', n=0;
   for(let i=0;i<words.length;i++){ const t=line?line+' '+words[i]:words[i];
     if(ctx.measureText(t).width>maxW&&line){ n++; if(maxLines&&n===maxLines){ while(ctx.measureText(line+'…').width>maxW) line=line.slice(0,-1); ctx.fillText(line+'…',x,y); return y+lh; } ctx.fillText(line,x,y); y+=lh; line=words[i]; } else line=t; }
   ctx.fillText(line,x,y); return y+lh;
@@ -782,10 +785,10 @@ function wrapText(ctx,text,x,y,maxW,lh,maxLines){
 async function reportPNG(){
   const {z,p,b,rows,name,date}=reportData();
   try{ await document.fonts.ready; }catch(e){}
-  const W=1080,H=1350,P=72, c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d');
+  const W=1080,H=1350,P=72, c=document.createElement('canvas'); c.width=W; c.height=H; const x=c.getContext('2d'); const _ft=x.fillText.bind(x); x.fillText=(t,...a)=>_ft(tr(String(t)),...a);
   const D='"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif', Bf='"IBM Plex Sans",system-ui,sans-serif', M='"IBM Plex Mono",ui-monospace,monospace';
   x.fillStyle='#0b1422'; x.fillRect(0,0,W,H); x.textBaseline='top';
-  x.fillStyle='#9aa9bc'; x.font='500 24px '+M; x.fillText('VALTIOVARAINMINISTERIÖ-SIMULAATTORI · '+date,P,P);
+  x.fillStyle='#9aa9bc'; x.font='500 24px '+M; x.fillText('VALTIOVARAINMINISTERISIMULAATTORI · '+date,P,P);
   x.fillStyle='#7fa8ee'; x.fillRect(P,P+48,W-2*P,8);
   x.fillStyle='#f3f5f7'; let fs=92; do{ fs-=4; x.font='700 '+fs+'px '+D; }while(x.measureText('VALTIOVARAINMINISTERINÄ').width>W-2*P&&fs>40); let y=wrapText(x,'MINUN VALINTANI VALTIOVARAINMINISTERINÄ',P,P+84,W-2*P,fs+6);
   if(name){ x.font='500 32px '+Bf; x.fillStyle='#7fa8ee'; x.fillText(name,P,y+4); y+=52; }
