@@ -302,7 +302,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
   <section class="sheet" data-step="0">
     <span class="eyebrow">Tilannekuva</span>
     <h2>Ennen kuin aloitat: tavoite ja lähtötilanne</h2>
-    <p class="lede">Valitse ensin, kuinka paljon aiot sopeuttaa. Sen alla näet, mihin rahat menevät, mistä ne tulevat ja miksi menot kasvavat.</p>
+    <p class="lede">Valitse tavoite ja pelitapa. Taustatiedot siitä, mihin rahat menevät ja miksi menot kasvavat, ovat alempana.</p>
 
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Valitse vaalikauden tavoite</h3>
@@ -314,6 +314,15 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
       <p class="muted small">Parlamentaarinen työryhmä asetti helmikuussa 2026 alustavaksi tavoitteeksi 8–11 miljardin euron sopeutuksen. Ensimmäisen vuoden osuus on pelissä neljännes tavoitteesta.</p>
     </div>
 
+    <div><button class="btn primary" type="button" id="startBtn" style="width:100%">Käy aiheet itse läpi</button></div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <h3>Pikapeli: kokeile valmista linjaa</h3>
+      <p class="muted small">Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti.</p>
+      <div class="advs" id="advs"></div>
+    </div>
+
+    <label class="switch small"><input type="checkbox" id="sceneChk" checked>Näytä välikohtaukset</label>
+    <h3 style="margin-top:6px">Taustaa ennen kuin aloitat</h3>
     <div style="display:flex;flex-direction:column;gap:8px">
       <h3>Mihin rahat menevät: 92,5 mrd €</h3>
       <div class="stack" id="expStack" role="img" aria-label="Valtion menot 2027 osina"></div>
@@ -342,13 +351,7 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
       </div>
     </div>
 
-    <div style="display:flex;flex-direction:column;gap:8px">
-      <h3>Pikapeli: kokeile valmista linjaa</h3>
-      <p class="muted small">Neljä keksittyä apuria ehdottaa kukin yhden mahdollisen kokonaisuuden. Ne ovat lähtökohtia, eivät suosituksia, ja voit muokata niitä vapaasti.</p>
-      <div class="advs" id="advs"></div>
-    </div>
-    <label class="switch small"><input type="checkbox" id="sceneChk" checked>Näytä välikohtaukset</label>
-    <div class="navrow"><span></span><button class="btn primary" type="button" id="startBtn">Käy aiheet itse läpi</button></div>
+    <div class="navrow"><span></span><button class="btn primary" type="button" id="startBtn2">Käy aiheet itse läpi</button></div>
   </section>
 
   <section class="sheet" data-step="topic" hidden>
@@ -762,7 +765,7 @@ document.addEventListener('click',e=>{
   if(b.dataset.lang) return setLang(b.dataset.lang);
   if(b.id==='playBtn'){ document.body.classList.remove('is-title'); window.scrollTo({top:0,behavior:'auto'}); return; }
   if(b.id==='introBtn'){ document.body.classList.remove('is-intro'); window.scrollTo({top:0,behavior:'auto'}); return; }
-  if(b.id==='startBtn') return go(1);
+  if(b.id==='startBtn'||b.id==='startBtn2') return go(1);
   if(b.id==='prevBtn') return go(S.step-1);
   if(b.id==='nextBtn') return go(S.step+1);
   if(b.id==='backBtn') return go(N);

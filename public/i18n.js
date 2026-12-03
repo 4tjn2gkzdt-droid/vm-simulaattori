@@ -1,6 +1,8 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Valitse tavoite ja pelitapa. Taustatiedot siitä, mihin rahat menevät ja miksi menot kasvavat, ovat alempana.':['Välj mål och spelsätt. Bakgrunden om vart pengarna går och varför utgifterna växer finns längre ner.','Choose your target and how to play. The background on where the money goes and why spending grows is further down.'],
+ 'Taustaa ennen kuin aloitat':['Bakgrund innan du börjar','Background before you start'],
  'Tuloveron linja':['Linjen för inkomstskatten','Income tax line'],
  'Valitse yksi linja. Vasemmalla kevennykset, oikealla kiristykset. Jokaisella on eri painotus.':['Välj en linje. Lättnader till vänster, skärpningar till höger. Var och en har sin egen tyngdpunkt.','Choose one line. Cuts on the left, increases on the right. Each has a different emphasis.'],
  'Kevennä':['Lätta','Cut'],
