@@ -864,20 +864,472 @@ Object.assign(L_CONTENT, {
 "Gäller mottagare av arv och gåvor i alla skatteklasser.",
 "Falls on recipients of inheritances and gifts in every tax class."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
+"Jäädytä työeläkeindeksi ja palkkakerroin vuosiksi 2028–2031": [
+"Frys arbetspensionsindex och lönekoefficienten åren 2028–2031",
+"Freeze the earnings-related pension index and the wage coefficient for 2028–2031"
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
+"VM:n laskelmassa eläkerahastot vahvistuvat 2,7 mrd € vuonna 2031, mutta valtio ja kunnat heikkenevät 0,7 mrd €, koska pienemmistä eläkkeistä maksetaan vähemmän veroa ja kansaneläkemenot kasvavat. Nettovaikutus julkiseen talouteen on noin 2 mrd €. Velan hillintään säästö auttaa vasta, jos se kanavoidaan valtiolle.": [
+"I FM:s beräkning stärks pensionsfonderna med 2,7 md € år 2031, men staten och kommunerna försvagas med 0,7 md €, eftersom mindre pensioner ger mindre skatt och folkpensionsutgifterna ökar. Nettoeffekten på de offentliga finanserna är cirka 2 md €. Besparingen hjälper till att dämpa skulden först om den kanaliseras till staten.",
+"In the Ministry's calculation the pension funds strengthen by €2.7bn in 2031, but central and local government weaken by €0.7bn, because smaller pensions pay less tax and national pension spending rises. The net effect on public finances is about €2bn. The saving only helps contain the debt if it is channelled to the state."
+],
+"Maksussa olevat työeläkkeet jäävät noin 8 % reaalisesti pienemmiksi. Eri aikoina eläkkeelle jäävien kohtelu eriarvoistuu.": [
+"De arbetspensioner som betalas ut blir cirka 8 % mindre i reala termer. De som går i pension vid olika tidpunkter behandlas olika.",
+"Earnings-related pensions in payment end up about 8% lower in real terms. People retiring at different times are treated unequally."
+],
+"Säästö kasvaa vuosi vuodelta jäädytyksen ajan ja häviää vähitellen sen jälkeen.": [
+"Besparingen växer år för år under frysningen och försvinner småningom efter den.",
+"The saving grows year by year during the freeze and gradually fades afterwards."
+],
+"VM:n mukaan aiemmat indeksimuutokset viittaavat siihen, ettei omaisuudensuoja kata indeksikorotuksia. Toimi on vastoin eläkejärjestelmän sääntöperustaisuutta ja ennakoitavuutta.": [
+"Enligt FM tyder tidigare indexändringar på att egendomsskyddet inte omfattar indexhöjningar. Åtgärden strider mot pensionssystemets regelbundenhet och förutsägbarhet.",
+"According to the Ministry, earlier index changes suggest that the protection of property does not cover index increases. The measure runs against the rule-based, predictable nature of the pension system."
+],
+"Ruotsissa eläkejärjestelmän automaattinen tasapainotus, niin sanottu jarru, pienensi eläkkeitä vuosina 2010, 2011 ja 2014; vuonna 2010 leikkaus oli 3 %. Hallitus kevensi samalla eläkeläisten verotusta, joten useimpien nettotulo ei laskenut. (Pensionsmyndigheten, Sveriges Radio)": [
+"I Sverige minskade pensionssystemets automatiska balansering, den så kallade bromsen, pensionerna åren 2010, 2011 och 2014; år 2010 var nedskärningen 3 %. Regeringen lättade samtidigt pensionärernas beskattning, så nettoinkomsten sjönk inte för de flesta. (Pensionsmyndigheten, Sveriges Radio)",
+"In Sweden the pension system's automatic balancing mechanism, the so-called brake, reduced pensions in 2010, 2011 and 2014; in 2010 the cut was 3%. The government eased pensioners' taxes at the same time, so most people's net income did not fall. (Pensionsmyndigheten, Sveriges Radio)"
+],
+"Sido työeläkeindeksi pelkkiin kuluttajahintoihin": [
+"Bind arbetspensionsindex enbart till konsumentpriserna",
+"Link the earnings-related pension index to consumer prices only"
+],
+"VM:n laskelmassa eläkerahastot vahvistuvat 202 milj. € vuonna 2031 ja valtio heikkenee 48 milj. €, koska verotulot pienenevät. Vaikutus kasvaa hitaasti.": [
+"I FM:s beräkning stärks pensionsfonderna med 202 mn € år 2031 och staten försvagas med 48 mn €, eftersom skatteinkomsterna minskar. Effekten växer långsamt.",
+"In the Ministry's calculation the pension funds strengthen by €202m in 2031 and the state weakens by €48m, because tax revenue falls. The effect grows slowly."
+],
+"Eläkkeiden korotukset jäävät noin 0,2 prosenttiyksikköä pienemmiksi joka vuosi.": [
+"Pensionshöjningarna blir cirka 0,2 procentenheter mindre varje år.",
+"Pension increases are about 0.2 percentage points smaller every year."
+],
+"Pieni vaikutus heti, kasvaa hitaasti vuosikymmenten ajan.": [
+"Liten effekt genast, växer långsamt under årtionden.",
+"A small effect at once, growing slowly over decades."
+],
+"VM:n mukaan aiemmat indeksimuutokset viittaavat siihen, ettei omaisuudensuoja kata indeksikorotuksia.": [
+"Enligt FM tyder tidigare indexändringar på att egendomsskyddet inte omfattar indexhöjningar.",
+"According to the Ministry, earlier index changes suggest that the protection of property does not cover index increases."
+],
+"vuonna 2035 rahastot +484 ja valtio −119 milj. €; 600–700 milj. € noin 30 vuoden päästä": [
+"år 2035 fonderna +484 och staten −119 mn €; 600–700 mn € om cirka 30 år",
+"in 2035 funds +484 and state −119 € million; €600–700m in about 30 years"
+],
+"Nosta alin eläkeikä asteittain 70 vuoteen": [
+"Höj den lägsta pensionsåldern stegvis till 70 år",
+"Raise the minimum retirement age gradually to 70"
+],
+"Nosto alkaisi vuonna 2032, puoli vuotta ikäluokkaa kohti. Vuonna 2031 vaikutus on lähes nolla. VM:n pitkän ajan arvio on 2–3 mrd € ja 50 000–120 000 työllistä lisää, mutta työkyvyttömyyseläkkeiden ja muiden varhaisen poistumisen reittien käyttö voi kasvaa.": [
+"Höjningen skulle börja 2032, ett halvt år per årskull. År 2031 är effekten nästan noll. FM:s bedömning på lång sikt är 2–3 md € och 50 000–120 000 fler sysselsatta, men användningen av invalidpensioner och andra vägar till tidigt utträde kan öka.",
+"The increase would start in 2032, half a year per birth cohort. In 2031 the effect is almost zero. The Ministry's long-run estimate is €2–3bn and 50,000–120,000 more people in work, but the use of disability pensions and other early exit routes may grow."
+],
+"Koskee nuorempia ikäluokkia. Fyysisesti raskaissa töissä pidempi työura on vaikeampi saavuttaa.": [
+"Gäller yngre årskullar. I fysiskt tunga arbeten är en längre arbetskarriär svårare att nå.",
+"Applies to younger cohorts. In physically heavy jobs a longer working life is harder to achieve."
+],
+"Ei auta vaalikauden tavoitteeseen. Hinta maksetaan nyt poliittisesti, hyöty tulee vuosikymmenten päästä.": [
+"Hjälper inte valperiodens mål. Priset betalas politiskt nu, nyttan kommer om årtionden.",
+"Does nothing for the term's target. The political price is paid now, the benefit arrives decades later."
+],
+"Ikäluokan 1967 eläkeikä vahvistetaan asetuksella marraskuun 2028 loppuun mennessä.": [
+"Pensionsåldern för årskullen 1967 fastställs genom förordning före utgången av november 2028.",
+"The retirement age for the 1967 cohort is confirmed by decree by the end of November 2028."
+],
+"Tanskan parlamentti päätti toukokuussa 2025 äänin 81–21 nostaa eläkeiän 70 vuoteen vuonna 2040 (68 vuonna 2030, 69 vuonna 2035). Eläkeikä on ollut sidottu elinajanodotteeseen vuodesta 2006. Ammattiliitot pitivät päätöstä epäreiluna, ja pääministeri on sanonut, ettei automaattinen nousu jatku samanlaisena.": [
+"Danmarks parlament beslöt i maj 2025 med rösterna 81–21 att höja pensionsåldern till 70 år 2040 (68 år 2030, 69 år 2035). Pensionsåldern har varit bunden till den förväntade livslängden sedan 2006. Fackförbunden ansåg beslutet orättvist, och statsministern har sagt att den automatiska höjningen inte fortsätter i samma form.",
+"In May 2025 the Danish parliament voted 81–21 to raise the retirement age to 70 in 2040 (68 in 2030, 69 in 2035). The retirement age has been tied to life expectancy since 2006. Trade unions called the decision unfair, and the prime minister has said the automatic increase will not continue in the same form."
+],
+"vuonna 2035 rahastot +876 ja valtio −232 milj. €; VM:n arvio pitkällä aikavälillä 2–3 mrd € ja 50 000–120 000 työllistä": [
+"år 2035 fonderna +876 och staten −232 mn €; FM:s bedömning på lång sikt 2–3 md € och 50 000–120 000 sysselsatta",
+"in 2035 funds +876 and state −232 € million; the Ministry's long-run estimate is €2–3bn and 50,000–120,000 people in work"
+],
+"Leikkaa kansaneläkettä jyrkemmin työeläkkeen kasvaessa (50 → 60 %)": [
+"Minska folkpensionen brantare när arbetspensionen växer (50 → 60 %)",
+"Withdraw the national pension faster as the earnings-related pension rises (50 → 60%)"
+],
+"VM:n arvio: 244 milj. € vuonna 2028 ja 219 milj. € vuonna 2031, kun verotulojen ja muiden etuuksien muutokset on huomioitu. Säästö tulee valtion budjettiin.": [
+"FM:s uppskattning: 244 mn € år 2028 och 219 mn € år 2031, när ändringarna i skatteinkomster och andra förmåner har beaktats. Besparingen kommer till statsbudgeten.",
+"The Ministry's estimate: €244m in 2028 and €219m in 2031, after changes in tax revenue and other benefits. The saving goes to the state budget."
+],
+"Osuu eniten yksin asuviin eläkeläisiin, joiden työeläke on noin 1 400 €/kk.": [
+"Träffar mest ensamboende pensionärer vars arbetspension är cirka 1 400 €/mån.",
+"Hits hardest pensioners living alone whose earnings-related pension is about €1,400 a month."
+],
+"VM ei tunnistanut oikeudellisia esteitä.": [
+"FM identifierade inga rättsliga hinder.",
+"The Ministry identified no legal obstacles."
+],
+"Rajaa lapsettomien leskeneläke kahteen vuoteen": [
+"Begränsa efterlevandepensionen för barnlösa till två år",
+"Limit the surviving spouse's pension for those without children to two years"
+],
+"VM:n arvio: noin 300 milj. € vuodessa (0,1 % BKT:sta), mutta täysi vaikutus vasta 2060-luvulla.": [
+"FM:s uppskattning: cirka 300 mn € per år (0,1 % av BNP), men full effekt först på 2060-talet.",
+"The Ministry's estimate: about €300m a year (0.1% of GDP), but the full effect only in the 2060s."
+],
+"Koskee vain lapsettomia leskiä. Lapsiperheiden leskeneläkkeet säilyvät.": [
+"Gäller bara barnlösa efterlevande. Barnfamiljernas efterlevandepensioner består.",
+"Applies only to surviving spouses without children. Survivors' pensions for families with children remain."
+],
+"noin 300 milj. € vuodessa, täysi vaikutus 2060-luvulla": [
+"cirka 300 mn € per år, full effekt på 2060-talet",
+"about €300m a year, full effect in the 2060s"
+],
+"Jäädytä hyvinvointialueiden indeksikorotukset vaalikaudeksi": [
+"Frys välfärdsområdenas indexhöjningar för valperioden",
+"Freeze index increases for the wellbeing services counties for the term"
+],
+"Suurin yksittäinen erä VM:n laskelmassa: 820 milj. € vuonna 2028 ja 3,3 mrd € vuonna 2031. VM ei kuitenkaan ottanut tätä mukaan omaan indeksivaihtoehtoonsa juridisen epävarmuuden vuoksi. Jos alueet tekevät alijäämää, valtio maksaa sen myöhemmin.": [
+"Den största enskilda posten i FM:s beräkning: 820 mn € år 2028 och 3,3 md € år 2031. FM tog ändå inte med den i sitt eget indexalternativ på grund av den juridiska osäkerheten. Om områdena gör underskott betalar staten det senare.",
+"The biggest single item in the Ministry's calculation: €820m in 2028 and €3.3bn in 2031. The Ministry nevertheless left it out of its own index option because of legal uncertainty. If the counties run deficits, the state pays later."
+],
+"Näkyy hoitoonpääsynä, henkilöstömääränä ja palveluverkkona. Palvelutarpeen kasvu on huomioitu rahoituksessa vain osittain.": [
+"Syns som tillgång till vård, personalstyrka och servicenät. Det ökade servicebehovet har beaktats bara delvis i finansieringen.",
+"Shows up in access to care, staffing levels and the service network. Growing service needs are only partly reflected in the funding."
+],
+"Säästö kasvaa nopeasti vuosi vuodelta. Riski kasvaa samaa tahtia: mitä pidempi jäädytys, sitä todennäköisemmin alueet eivät selviä lakisääteisistä tehtävistään.": [
+"Besparingen växer snabbt år för år. Risken växer i samma takt: ju längre frysning, desto sannolikare att områdena inte klarar sina lagstadgade uppgifter.",
+"The saving grows fast year by year. The risk grows at the same pace: the longer the freeze, the more likely the counties cannot meet their statutory duties."
+],
+"Perustuslain rahoitusperiaate: alueilla on oltava varat lakisääteisiin tehtäviinsä (19 §, 121 §). VM pitää toimea juridisesti epävarmana.": [
+"Grundlagens finansieringsprincip: områdena ska ha medel för sina lagstadgade uppgifter (19 §, 121 §). FM anser åtgärden vara juridiskt osäker.",
+"The constitutional funding principle: the counties must have the means for their statutory duties (sections 19 and 121). The Ministry regards the measure as legally uncertain."
+],
+"Keskitä erikoissairaanhoitoa ja tukipalveluja, tiivistä päivystysverkkoa": [
+"Koncentrera specialiserad sjukvård och stödtjänster, gallra journätet",
+"Centralise specialised care and support services, thin out the emergency network"
+],
+"VM:n Excel-liitteen kolme toimea yhteensä vuonna 2031: erikoissairaanhoidon keskittäminen 100, tukipalvelujen keskittäminen 125 ja päivystysverkon tiivistäminen 35 milj. €. Vuonna 2028 säästöä ei vielä synny. Laajemmasta rakennemuutoksesta VM arvioi 300–600 milj. €, mutta täysi vaikutus vie vähintään viisi vuotta.": [
+"De tre åtgärderna i FM:s Excel-bilaga sammanlagt år 2031: koncentrering av specialiserad sjukvård 100, koncentrering av stödtjänster 125 och ett tätare journät 35 mn €. År 2028 uppstår ännu ingen besparing. För en bredare strukturförändring uppskattar FM 300–600 mn €, men full effekt tar minst fem år.",
+"The three measures in the Ministry's Excel annex together in 2031: centralising specialised care 100, centralising support services 125 and thinning the emergency network 35 € million. No saving arises yet in 2028. For a broader structural change the Ministry estimates €300–600m, but the full effect takes at least five years."
+],
+"Matkat päivystykseen ja erikoissairaanhoitoon pitenevät. Henkilöstön saatavuus on keskeinen rajoite.": [
+"Resorna till jour och specialiserad sjukvård blir längre. Tillgången på personal är en central begränsning.",
+"Journeys to emergency and specialised care get longer. Staff availability is a key constraint."
+],
+"Alkuvuosina maksaa, säästää vasta myöhemmin. VM luokittelee epävarmuuden korkeaksi.": [
+"Kostar under de första åren, sparar först senare. FM klassar osäkerheten som hög.",
+"Costs money in the early years, saves only later. The Ministry rates the uncertainty as high."
+],
+"Osa vaatii lain tai asetuksen muutoksen.": [
+"En del kräver ändring av lag eller förordning.",
+"Part of it requires changes to legislation or decrees."
+],
+"310 milj. € vuonna 2035; kertaluonteiset muutoskustannukset satoja miljoonia": [
+"310 mn € år 2035; engångskostnader för förändringen på hundratals miljoner",
+"€310m in 2035; one-off transition costs in the hundreds of millions"
+],
+"Rajaa aikuisten hammashoito pois julkisesta järjestämisvastuusta": [
+"Lyft ut vuxnas tandvård ur det offentliga organiseringsansvaret",
+"Remove adult dental care from the public duty to provide services"
+],
+"VM:n arvio: 250 milj. € vuodesta 2029. Vaihtoehtona omavastuun kasvattaminen, 45 milj. €.": [
+"FM:s uppskattning: 250 mn € från 2029. Ett alternativ är att öka självrisken, 45 mn €.",
+"The Ministry's estimate: €250m from 2029. The alternative is a higher patient charge, €45m."
+],
+"Aikuiset maksaisivat hammashoitonsa pääosin itse yksityisellä puolella. Pienituloisilla hoito jää helposti väliin.": [
+"Vuxna skulle till största delen själva betala sin tandvård på den privata sidan. För låginkomsttagare blir vården lätt ogjord.",
+"Adults would mostly pay for their own dental care in the private sector. Low earners easily go without."
+],
+"Perustuslakivaliokunnan mukaan omavastuut ja rajaukset eivät saa muodostua esteeksi välttämättömien palvelujen saannille.": [
+"Enligt grundlagsutskottet får självrisker och avgränsningar inte bli ett hinder för att få nödvändiga tjänster.",
+"According to the Constitutional Law Committee, charges and exclusions must not become a barrier to essential services."
+],
+"Karsi vähähyötyisiä hoitoja": [
+"Gallra bort vård med liten nytta",
+"Cut low-value care"
+],
+"VM käyttää lukua vähintään 200 milj. €, mutta arviot vaihtelevat 31 milj. eurosta miljardiin. Säästö vaatii, että hoitokäytännöt todella muuttuvat jokaisella alueella.": [
+"FM använder siffran minst 200 mn €, men uppskattningarna varierar från 31 mn euro till en miljard. Besparingen kräver att vårdpraxis verkligen ändras i varje område.",
+"The Ministry uses a figure of at least €200m, but estimates range from €31m to a billion. The saving requires care practices actually to change in every county."
+],
+"Tavoite on karsia hoitoja, joista ei ole näyttöä. Rajanveto on vaikeaa, ja virheet osuvat potilaisiin.": [
+"Målet är att gallra bort vård som saknar evidens. Gränsdragningen är svår, och misstagen drabbar patienter.",
+"The aim is to cut treatments with no evidence behind them. Drawing the line is hard, and mistakes fall on patients."
+],
+"Terveydenhuoltolain 7 a §; aiheesta on vireillä hallituksen esityksiä.": [
+"Hälso- och sjukvårdslagens 7 a §; regeringspropositioner i ämnet är under behandling.",
+"Section 7a of the Health Care Act; government bills on the subject are pending."
+],
+"Kumoa ympärivuorokautisen hoivan henkilöstömitoitus": [
+"Upphäv personaldimensioneringen i vård dygnet runt",
+"Repeal the staffing ratio in round-the-clock care"
+],
+"VM:n arvio: 20 milj. € vuonna 2028 ja 40 milj. € vuodesta 2029. Vähennys on noin 730 henkilötyövuotta. Kaikkien mitoitussääntöjen purku yhteensä olisi VM:n mukaan 61–75 milj. €.": [
+"FM:s uppskattning: 20 mn € år 2028 och 40 mn € från 2029. Minskningen är cirka 730 årsverken. Att riva upp alla dimensioneringsregler skulle enligt FM ge sammanlagt 61–75 mn €.",
+"The Ministry's estimate: €20m in 2028 and €40m from 2029. The reduction is about 730 person-years. Removing all staffing rules would, according to the Ministry, total €61–75m."
+],
+"Vähemmän henkilöstöä asiakasta kohden. Laatu- ja turvallisuusriski etenkin pienissä yksiköissä.": [
+"Färre anställda per klient. Risk för kvalitet och säkerhet särskilt i små enheter.",
+"Fewer staff per client. A risk to quality and safety, especially in small units."
+],
+"VM:n mukaan perustuslaki ei edellytä mitoitusta, mutta laadun ja turvallisuuden vaatimukset on säilytettävä.": [
+"Enligt FM kräver grundlagen ingen dimensionering, men kraven på kvalitet och säkerhet måste bestå.",
+"According to the Ministry the Constitution does not require a staffing ratio, but quality and safety requirements must remain."
+],
+"Ota varallisuus huomioon ikääntyneiden hoivamaksuissa": [
+"Beakta förmögenheten i äldres vårdavgifter",
+"Take wealth into account in older people's care charges"
+],
+"VM:n neljä mallia tuottavat 45–245 milj. €. Peli käyttää mallia, jossa puolison asunto on suojattu (165 milj. €). Arvio ei huomioi käyttäytymisen muutoksia.": [
+"FM:s fyra modeller ger 45–245 mn €. Spelet använder modellen där makens bostad är skyddad (165 mn €). Uppskattningen beaktar inte beteendeförändringar.",
+"The Ministry's four models yield €45–245m. The game uses the model in which a spouse's home is protected (€165m). The estimate ignores changes in behaviour."
+],
+"Varakkaat maksavat hoivastaan enemmän. Perintöjen arvo pienenee, ja omaisuutta voidaan siirtää etukäteen.": [
+"De förmögna betalar mer för sin vård. Arvens värde minskar, och egendom kan flyttas i förväg.",
+"The wealthy pay more for their care. Inheritances shrink, and assets may be transferred in advance."
+],
+"Asiakasmaksujen kustannusvastaavuusperiaate voi rajoittaa maksun suuruutta.": [
+"Principen om att klientavgifter ska motsvara kostnaderna kan begränsa avgiftens storlek.",
+"The principle that client charges must match costs may limit the size of the charge."
+],
+"Lisää 300 milj. € hoitojonojen purkuun": [
+"Lägg 300 mn € till på att beta av vårdköerna",
+"Add €300 million to clear treatment queues"
+],
+"Lisärahoitus kasvattaa alijäämää täydellä summalla. Vaikutuksesta työkykyyn ei ole pelin aineistossa vielä arviota.": [
+"Tilläggsfinansieringen ökar underskottet med hela beloppet. I spelets material finns ännu ingen bedömning av effekten på arbetsförmågan.",
+"The extra funding raises the deficit by the full amount. The game's material does not yet include an estimate of the effect on work ability."
+],
+"Hyödyttää hoitoa odottavia, etenkin perusterveydenhuollossa.": [
+"Gynnar dem som väntar på vård, särskilt i primärvården.",
+"Benefits those waiting for care, especially in primary health care."
+],
+"Lakkauta lapsilisä": [
+"Slopa barnbidraget",
+"Abolish child benefit"
+],
+"VM:n Excel-liitteen mukaan säästö alkaa vuonna 2029 ja on 1,17 mrd € vuonna 2031, kun toimeentulotuen kasvu on vähennetty. VM arvioi työllisyyden kasvavan noin 5 800 henkilötyövuotta.": [
+"Enligt FM:s Excel-bilaga börjar besparingen 2029 och är 1,17 md € år 2031, när ökningen av utkomststödet har dragits av. FM uppskattar att sysselsättningen ökar med cirka 5 800 årsverken.",
+"According to the Ministry's Excel annex the saving starts in 2029 and is €1.17bn in 2031, net of the rise in social assistance. The Ministry estimates employment rises by about 5,800 person-years."
+],
+"Tuloerot kasvavat selvästi (Gini +0,37) ja pienituloisten lasten määrä kasvaa. Lapsilisää saa jokainen lapsiperhe tuloista riippumatta.": [
+"Inkomstskillnaderna ökar tydligt (Gini +0,37) och antalet barn i låginkomsthushåll växer. Barnbidrag får varje barnfamilj oberoende av inkomst.",
+"Income differences widen clearly (Gini +0.37) and the number of children in low-income households grows. Every family with children gets child benefit regardless of income."
+],
+"Säästö heti. Lapsiköyhyyden pitkän ajan kustannukset eivät ole mukana luvussa.": [
+"Besparing genast. Barnfattigdomens kostnader på lång sikt ingår inte i siffran.",
+"Saving at once. The long-run costs of child poverty are not in the figure."
+],
+"VM ei mainitse estettä. YK:n lapsen oikeuksien sopimus ja perustuslain 19 § on arvioitava lainvalmistelussa.": [
+"FM nämner inget hinder. FN:s konvention om barnets rättigheter och grundlagens 19 § måste bedömas i lagberedningen.",
+"The Ministry mentions no obstacle. The UN Convention on the Rights of the Child and section 19 of the Constitution must be assessed when drafting the law."
+],
+"Jäädytä kansaneläkeindeksiin sidotut etuudet vaalikaudeksi": [
+"Frys förmåner bundna till folkpensionsindex för valperioden",
+"Freeze benefits linked to the national pension index for the term"
+],
+"VM:n arvio: noin 990 milj. € vuonna 2031. Summasta noin 460 milj. € tulee siitä, että eläkeläisten verotus kiristyy, kun kansaneläkkeeseen sidottu eläketulovähennys jäätyy. Työllisyysarvio 9 500–19 000 riippuu joustooletuksesta.": [
+"FM:s uppskattning: cirka 990 mn € år 2031. Av summan kommer cirka 460 mn € av att pensionärernas beskattning skärps när pensionsinkomstavdraget, som är bundet till folkpensionen, fryser. Sysselsättningsbedömningen 9 500–19 000 beror på antagandet om elasticitet.",
+"The Ministry's estimate: about €990m in 2031. Roughly €460m of this comes from higher tax on pensioners, as the pension income allowance tied to the national pension freezes. The employment estimate of 9,500–19,000 depends on the elasticity assumed."
+],
+"Etuuksien ostovoima laskee noin 7 %. Vaikutus kohdistuu pienituloisiin, ja toimeentulotuen menot kasvavat.": [
+"Förmånernas köpkraft sjunker med cirka 7 %. Effekten träffar låginkomsttagare, och utgifterna för utkomststöd ökar.",
+"The purchasing power of benefits falls by about 7%. The effect falls on low earners, and social assistance spending rises."
+],
+"Säästö kasvaa vuosi vuodelta. Jos inflaatio kiihtyy, sekä säästö että leikkauksen kovuus kasvavat.": [
+"Besparingen växer år för år. Om inflationen tilltar ökar både besparingen och nedskärningens hårdhet.",
+"The saving grows year by year. If inflation picks up, both the saving and the severity of the cut increase."
+],
+"Vaatii perustuslakivaliokunnan käsittelyn; VM arvioi lausuntokäytännön perusteella toimen todennäköisesti mahdolliseksi. Toimeentulotuen jäädyttäminen on vaikeinta (19 §).": [
+"Kräver behandling i grundlagsutskottet; FM bedömer utifrån utlåtandepraxis att åtgärden sannolikt är möjlig. Att frysa utkomststödet är svårast (19 §).",
+"Requires review by the Constitutional Law Committee; on the basis of its past opinions the Ministry considers the measure probably feasible. Freezing social assistance is the hardest part (section 19)."
+],
+"Suomessa kansaneläkeindeksiä leikattiin ja jäädytettiin vuosina 2015–2019. Vaikutusarvio on vielä keräämättä.": [
+"I Finland skars och frystes folkpensionsindex åren 2015–2019. En konsekvensbedömning har ännu inte samlats in.",
+"In Finland the national pension index was cut and frozen in 2015–2019. An impact assessment has not yet been collected."
+],
+"Laske yleisen asumistuen korvausprosentti 70 %:sta 60 %:iin": [
+"Sänk ersättningsprocenten i det allmänna bostadsbidraget från 70 % till 60 %",
+"Lower the general housing allowance rate from 70% to 60%"
+],
+"Asumistuen menot pienenevät 140 milj. €, mutta toimeentulotuki kasvaa 72 milj. €. Nettosäästö jää noin 68 milj. euroon.": [
+"Utgifterna för bostadsbidrag minskar med 140 mn €, men utkomststödet ökar med 72 mn €. Nettobesparingen blir cirka 68 mn euro.",
+"Housing allowance spending falls by €140m, but social assistance rises by €72m. The net saving is about €68m."
+],
+"Regressiivinen: kohdistuu kahteen alimpaan tulokymmenykseen.": [
+"Regressivt: träffar de två lägsta inkomstdecilerna.",
+"Regressive: falls on the two lowest income deciles."
+],
+"Yli puolet säästöstä valuu toimeentulotukeen heti.": [
+"Över hälften av besparingen rinner genast över till utkomststödet.",
+"More than half of the saving leaks straight into social assistance."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.3. Nettoluku laskettu VM:n osaluvuista.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.3. Nettosiffran beräknad utifrån FM:s delsiffror.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.3. Net figure calculated from the Ministry's component figures."
+],
+"Lyhennä ansiosidonnainen päiväraha 300 päivään": [
+"Förkorta den inkomstrelaterade dagpenningen till 300 dagar",
+"Shorten earnings-related unemployment benefit to 300 days"
+],
+"Työttömyysturvan rahastot säästävät 64 milj. €, mutta valtio ja kunnat heikkenevät 21 milj. €, koska toimeentulotuki ja muut etuudet kasvavat. Nettovaikutus on noin 43 milj. €. VM arvioi työllisyyden kasvavan noin 3 000 henkilötyövuotta, mutta pitää arviota erittäin epävarmana.": [
+"Arbetslöshetsförsäkringens fonder sparar 64 mn €, men staten och kommunerna försvagas med 21 mn €, eftersom utkomststödet och andra förmåner ökar. Nettoeffekten är cirka 43 mn €. FM uppskattar att sysselsättningen ökar med cirka 3 000 årsverken men anser bedömningen vara mycket osäker.",
+"The unemployment insurance funds save €64m, but central and local government weaken by €21m, because social assistance and other benefits rise. The net effect is about €43m. The Ministry estimates employment rises by about 3,000 person-years but regards the estimate as highly uncertain."
+],
+"Tulot laskevat kaikissa tulokymmenyksissä, eniten alimmissa.": [
+"Inkomsterna sjunker i alla inkomstdeciler, mest i de lägsta.",
+"Incomes fall in every decile, most in the lowest."
+],
+"Säästö hyödyttää valtiota ja kuntia vain, jos se kanavoidaan niille työttömyysvakuutusmaksujen kautta.": [
+"Besparingen gynnar staten och kommunerna bara om den kanaliseras till dem via arbetslöshetsförsäkringsavgifterna.",
+"The saving benefits central and local government only if it is channelled to them through unemployment insurance contributions."
+],
+"Poista lapsilisän yksinhuoltajakorotus": [
+"Slopa barnbidragets ensamförsörjartillägg",
+"Abolish the single-parent supplement to child benefit"
+],
+"Staattinen säästö 149 milj. €, netto 126 milj. €.": [
+"Statisk besparing 149 mn €, netto 126 mn €.",
+"Static saving €149m, net €126m."
+],
+"Pienituloisuus kasvaa 0,19 prosenttiyksikköä (Gini +0,07). Osuu yhden vanhemman perheisiin.": [
+"Andelen låginkomsttagare ökar med 0,19 procentenheter (Gini +0,07). Träffar familjer med en förälder.",
+"The low-income rate rises by 0.19 percentage points (Gini +0.07). Falls on one-parent families."
+],
+"Ota puolison tulot huomioon työttömän yleistuessa": [
+"Beakta makens inkomster i den arbetslösas allmänna stöd",
+"Count a partner's income in the unemployed person's general support"
+],
+"Bruttosäästö 157 milj. €; verojen jälkeen julkinen talous vahvistuu noin 110 milj. €.": [
+"Bruttobesparing 157 mn €; efter skatter stärks de offentliga finanserna med cirka 110 mn €.",
+"Gross saving €157m; after taxes public finances strengthen by about €110m."
+],
+"Noin 27 000 ihmistä putoaa tuelta. Voi vaikuttaa siihen, muuttavatko parit yhteen.": [
+"Cirka 27 000 personer faller ur stödet. Kan påverka om par flyttar ihop.",
+"About 27,000 people lose the benefit. May affect whether couples move in together."
+],
+"Perustuslakivaliokunta on ottanut kantaa puolison tulojen tarveharkintaan (PeVL 46/2002).": [
+"Grundlagsutskottet har tagit ställning till behovsprövning utifrån makens inkomster (GrUU 46/2002).",
+"The Constitutional Law Committee has taken a position on means-testing against a partner's income (PeVL 46/2002)."
+],
+"Lakkauta takuueläke": [
+"Slopa garantipensionen",
+"Abolish the guarantee pension"
+],
+"Nettosäästö 160 milj. €, koska toimeentulotuki kasvaa 130 milj. €.": [
+"Nettobesparing 160 mn €, eftersom utkomststödet ökar med 130 mn €.",
+"Net saving €160m, because social assistance rises by €130m."
+],
+"Pienituloisten määrä kasvaa noin 11 500:lla (Gini +0,11). Toimeentulotukiriippuvuus kasvaa.": [
+"Antalet låginkomsttagare ökar med cirka 11 500 (Gini +0,11). Beroendet av utkomststöd ökar.",
+"The number of people on low incomes rises by about 11,500 (Gini +0.11). Dependence on social assistance grows."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
 ],
 "VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
 "FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
 "Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
 ],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.10.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
+],
 "VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
 "FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
 "Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.17.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.17.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.17."
 ]
 });
