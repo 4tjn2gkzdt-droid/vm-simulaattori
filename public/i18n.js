@@ -2,6 +2,9 @@
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
  'Koko budjetti':['Hela budgeten','Full budget'],
+ 'Missä tämä on budjetissa?':['Var finns detta i budgeten?','Where is this in the budget?'],
+ 'Valinta kohdistuu näihin budjetin momentteihin. Summa on koko momentti vuonna 2027, ei valinnan vaikutus.':['Valet gäller dessa moment i budgeten. Summan är hela momentet år 2027, inte valets effekt.','This choice affects these budget items. The amount is the whole item in 2027, not the effect of the choice.'],
+ 'Näytä koko budjetti':['Visa hela budgeten','Show the full budget'],
  'Koko budjetti 2027':['Hela budgeten 2027','The full 2027 budget'],
  'Valtion talousarvioesityksen jokainen momentti. Täällä voi selata ja hakea, mutta ei tehdä valintoja: yksittäisille momenteille ei ole VM:n vaikutusarviota.':['Varje moment i statens budgetproposition. Här kan du bläddra och söka men inte göra val: för enskilda moment finns ingen konsekvensbedömning från FM.','Every item in the central government budget proposal. You can browse and search here but not make choices: there is no Ministry impact estimate for individual items.'],
  'Hae: esim. poliisi, asumistuki, lapsilisä, 28.90.30':['Sök på finska: t.ex. poliisi, asumistuki, lapsilisä, 28.90.30','Search in Finnish: e.g. poliisi, asumistuki, lapsilisä, 28.90.30'],
