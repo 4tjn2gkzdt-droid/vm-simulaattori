@@ -1,6 +1,31 @@
 /* Käyttöliittymän käännökset (erä 1). Avain on suomenkielinen teksti, arvo [sv, en].
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
+ 'Koko budjetti':['Hela budgeten','Full budget'],
+ 'Koko budjetti 2027':['Hela budgeten 2027','The full 2027 budget'],
+ 'Valtion talousarvioesityksen jokainen momentti. Täällä voi selata ja hakea, mutta ei tehdä valintoja: yksittäisille momenteille ei ole VM:n vaikutusarviota.':['Varje moment i statens budgetproposition. Här kan du bläddra och söka men inte göra val: för enskilda moment finns ingen konsekvensbedömning från FM.','Every item in the central government budget proposal. You can browse and search here but not make choices: there is no Ministry impact estimate for individual items.'],
+ 'Hae: esim. poliisi, asumistuki, lapsilisä, 28.90.30':['Sök på finska: t.ex. poliisi, asumistuki, lapsilisä, 28.90.30','Search in Finnish: e.g. poliisi, asumistuki, lapsilisä, 28.90.30'],
+ 'Tällä nimellä ei ole omaa momenttia. Näytetään momentti, johon se sisältyy:':['Det finns inget eget moment med det namnet. Visar det moment där det ingår:','There is no item with that name. Showing the item that contains it:'],
+ 'alle':['under','under'],
+ 'Sulje':['Stäng','Close'],
+ 'Ladataan budjettia…':['Laddar budgeten…','Loading the budget…'],
+ 'Budjettiaineiston lataus ei onnistunut.':['Budgetmaterialet kunde inte laddas.','The budget data could not be loaded.'],
+ '2026':['2026','2026'],
+ 'lisätalousarviot':['tilläggsbudgetar','supplementary budgets'],
+ 'toteutuma 2025':['utfall 2025','outturn 2025'],
+ 'menoista':['av utgifterna','of spending'],
+ 'tuloista':['av inkomsterna','of revenue'],
+ 'osuma':['träff','result'],
+ 'osumaa':['träffar','results'],
+ 'yhteensä':['totalt','total'],
+ 'Näytetään 80 suurinta. Tarkenna hakua.':['De 80 största visas. Precisera sökningen.','Showing the 80 largest. Narrow your search.'],
+ 'Ei osumia. Haku etsii momenttien, lukujen ja pääluokkien nimistä.':['Inga träffar. Sökningen letar i namnen på moment, kapitel och huvudtitlar.','No results. The search looks in the names of items, chapters and main titles.'],
+ 'Menot yhteensä':['Utgifter totalt','Total spending'],
+ 'Tulot yhteensä':['Inkomster totalt','Total revenue'],
+ 'momenttia':['moment','items'],
+ 'Valtion talousarvioesitys 2027, hallituksen esitys (budjetti.vm.fi, avoin data, ladattu 3.12.2026)':['Statens budgetproposition 2027, regeringens proposition (budjetti.vm.fi, öppna data, hämtad 3.12.2026)','Central government budget proposal 2027, government proposal (budjetti.vm.fi, open data, retrieved 3 December 2026)'],
+ 'Muutosprosentti vertaa vuoden 2026 varsinaiseen talousarvioon.':['Förändringsprocenten jämför med den ordinarie budgeten för 2026.','The percentage change compares with the original 2026 budget.'],
+ 'Momenttien nimet ovat lähteessä suomeksi.':['Momentens namn är på finska i källan.','Item names are in Finnish in the source.'],
  'Ei tavoitetta':['Inget mål','No target'],
  'tutki vapaasti':['utforska fritt','explore freely'],
  'ei tavoitetta':['inget mål','no target'],
@@ -306,14 +331,14 @@ function tr(s){
 function trDom(root){
   if(!root) return;
   const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT); let n; const nodes=[];
-  while(n=w.nextNode()){ const p=n.parentElement; if(!p||p.closest('script,style,#intro,#title,.langs')) continue; nodes.push(n); }
+  while(n=w.nextNode()){ const p=n.parentElement; if(!p||p.closest('script,style,#intro,#title,.langs,#pro')) continue; nodes.push(n); }
   for(const n of nodes){
     if(n.__tr!==undefined && n.nodeValue===n.__tr){ /* jo käännetty: käännä alkuperäisestä uudelleen */ } else { n.__fi=n.nodeValue; }
     const src=n.__fi, core=src.replace(/\s+/g,' ').trim(); if(!core){ continue; }
     const out = LANG==='fi' ? src : src.replace(/^(\s*)[\s\S]*?(\s*)$/,(m,a,b)=>a+tr(core)+b);
     if(out!==n.nodeValue) n.nodeValue=out; n.__tr=out;
   }
-  root.querySelectorAll && root.querySelectorAll('[aria-label],[placeholder]').forEach(e=>{ if(e.closest('#intro,#title')) return; ['aria-label','placeholder'].forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const k='data-fi-'+a; if(e.getAttribute('data-tr-'+a)!==v) e.setAttribute(k,v); const t=LANG==='fi'?e.getAttribute(k):tr(e.getAttribute(k)); e.setAttribute(a,t); e.setAttribute('data-tr-'+a,t); }); });
+  root.querySelectorAll && root.querySelectorAll('[aria-label],[placeholder]').forEach(e=>{ if(e.closest('#intro,#title,#pro')) return; ['aria-label','placeholder'].forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const k='data-fi-'+a; if(e.getAttribute('data-tr-'+a)!==v) e.setAttribute(k,v); const t=LANG==='fi'?e.getAttribute(k):tr(e.getAttribute(k)); e.setAttribute(a,t); e.setAttribute('data-tr-'+a,t); }); });
 }
 let trObs=null;
 function trStart(){

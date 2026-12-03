@@ -268,6 +268,28 @@ body.is-intro .hud,body.is-intro main>header,body.is-intro .steps,body.is-intro 
 .slopt.on .dot{border-color:var(--accent);background:radial-gradient(var(--accent) 45%,transparent 50%)}
 .slopt:focus-visible{outline:3px solid #7fa8ee;outline-offset:2px}
 details.bg[open]{display:flex;flex-direction:column;gap:14px}
+.steps .propill{border-style:dashed;font-family:var(--mono);font-size:.78rem}
+.pro{position:fixed;inset:0;z-index:15;background:var(--bg,#f3f5f7);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.proin{max-width:760px;margin:0 auto;padding:16px 16px 40px;display:flex;flex-direction:column;gap:10px}
+.prohead{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;background:var(--paper);padding:10px 0;z-index:1}
+.pro{background-color:var(--paper)}
+#proQ{font:inherit;font-size:1rem;padding:12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--sheet);color:var(--ink);width:100%}
+#proQ:focus{outline:3px solid #7fa8ee;outline-offset:1px}
+#proSeg{display:grid;grid-template-columns:1fr 1fr}
+#proSeg button{padding:9px;font-weight:500}
+.ppl{border:1px solid var(--rule);border-radius:8px;background:var(--sheet);padding:10px 12px;margin-top:6px}
+.ppl summary{display:flex;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;align-items:baseline}
+.ppl summary::-webkit-details-marker{display:none}
+.ppl .num,.plh .num{font-family:var(--mono);font-size:.84rem;white-space:nowrap}
+.pbar{height:5px;background:var(--rule);border-radius:3px;margin-top:8px}.pbar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.pl{margin-top:12px}.plh{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:.9rem;border-bottom:1px solid var(--rule);padding-bottom:4px}
+.pm{padding:8px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr auto;gap:2px 10px}
+.pm:last-child{border-bottom:0}
+.pmn{font-size:.9rem;overflow-wrap:anywhere}.pno{font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+.pp{display:block;font-size:.74rem;color:var(--muted)}
+.pmv{text-align:right;font-family:var(--mono);font-size:.84rem;white-space:nowrap;display:flex;flex-direction:column;align-items:flex-end}
+.pc{font-size:.72rem;color:var(--muted)}
+.pmx{grid-column:1/-1;font-size:.72rem;color:var(--muted)}
 </style>
 </head>
 <body class="is-intro is-title">
@@ -472,6 +494,15 @@ details.bg[open]{display:flex;flex-direction:column;gap:14px}
 </main>
 <div class="scene" id="scene" hidden><div class="scene-in"><div id="scIcon" class="sc-icon"></div><span class="stamp" id="scStamp"></span><div class="bar"></div><h2 id="scTitle"></h2><p id="scText"></p><button class="btn" type="button" id="scBtn">Jatka</button></div></div>
 
+<div id="pro" class="pro" hidden role="dialog" aria-modal="true" aria-labelledby="proTitle">
+  <div class="proin">
+    <div class="prohead"><h2 id="proTitle"></h2><button class="btn" type="button" id="proClose" data-proclose="1"></button></div>
+    <p class="small muted" id="proLead"></p>
+    <input id="proQ" type="search" autocomplete="off" enterkeyhint="search">
+    <div class="seg" id="proSeg" role="group"><button type="button" data-prok="M"></button><button type="button" data-prok="T"></button></div>
+    <div id="proBody"></div>
+  </div>
+</div>
 <script src="data.js"></script>
 <script src="i18n.js"></script>
 <script src="i18n-content.js"></script>
@@ -564,7 +595,7 @@ function renderSteps(){
   const names = ['Tilannekuva',...TOPICS.map(t=>t.name),'Velka ja yhteenveto'];
   $('steps').innerHTML = names.map((n,i)=>{
     let cnt=''; if(i>=1&&i<=N){ const k=TOPICS[i-1].cards.filter(c=>S.picked.has(c.id)&&!c.def).length; if(k) cnt=`<span class="cnt">${k}</span>`; }
-    return `<button type="button" data-go="${i}" ${i===S.step?'aria-current="step"':''}>${n}${cnt}</button>`; }).join('');
+    return `<button type="button" data-go="${i}" ${i===S.step?'aria-current="step"':''}>${n}${cnt}</button>`; }).join('')+`<button type="button" class="propill" data-pro="1">Koko budjetti</button>`;
   const cur=$('steps').querySelector('[aria-current]'); if(cur){ const st=$('steps'); st.scrollLeft=cur.offsetLeft-(st.clientWidth-cur.offsetWidth)/2; }
 }
 function renderHud(){
@@ -781,6 +812,9 @@ function pick(id){
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b||b.id==='scBtn') return;
+  if(b.dataset.pro) return proOpen();
+  if(b.dataset.proclose) return proClose();
+  if(b.dataset.prok){ PRO.k=b.dataset.prok; return proRender(); }
   if(b.dataset.go!==undefined) return go(+b.dataset.go);
   if(b.dataset.t){ S.target=+b.dataset.t; return render(); }
   if(b.dataset.pick) return pick(b.dataset.pick);
@@ -896,6 +930,30 @@ else{ window.claude.use('downloads').then(d=>{ DL=d; if(d){ $('dlPng').hidden=fa
 window.__report={reportPNG,reportHTML,reportText};
 (function(){ let l='fi'; try{ l=localStorage.getItem('vmsim-lang')||l; }catch(e){} setLang(INTRO[l]?l:'fi'); const had=loadState(); S.ready=true; if(had){ $('gSl').value=S.g; $('rSl').value=S.r; if($('sceneChk')) $('sceneChk').checked=S.scenes; $('resumeNote').hidden=false; render(); } })();
 document.addEventListener('change',e=>{ const g=e.target.dataset&&e.target.dataset.slide; if(g) setSlide(g,+e.target.value); });
+/* ---------- Koko budjetti: selaus ja haku ---------- */
+const PRO={k:'M',q:'',loaded:false};
+const PRO_ALIAS={lapsilis:'perhe-etuudet',yle:'televisio',yleisradio:'televisio'};
+const eur=v=>{ if(v==null) return '–'; const a=Math.abs(v), sg=v<0?'−':''; const f=(x,d)=>x.toFixed(d).replace('.',','); return sg+(a>=1e9?f(a/1e9,2)+' mrd €':a>=1e6?f(a/1e6,a>=1e8?0:1)+' milj. €':Math.round(a).toString().replace(/\B(?=(\d{3})+$)/g,' ')+' €'); };
+function proOpen(){ $('pro').hidden=false; document.body.style.overflow='hidden'; if(window.BUDGET){ PRO.loaded=true; return proRender(); }
+  $('proBody').innerHTML='<p class="small muted">'+tr('Ladataan budjettia…')+'</p>'; const sc=document.createElement('script'); sc.src='budget.js'; sc.onload=()=>{ PRO.loaded=true; proRender(); }; sc.onerror=()=>{ $('proBody').innerHTML='<p class="small">'+tr('Budjettiaineiston lataus ei onnistunut.')+'</p>'; }; document.head.appendChild(sc); }
+function proClose(){ $('pro').hidden=true; document.body.style.overflow=''; }
+function proRender(){ if(!PRO.loaded) return;
+  const R=BUDGET.rows.filter(r=>r[0]===PRO.k), tot=R.reduce((a,r)=>a+(r[7]||0),0);
+  $('proTitle').textContent=tr('Koko budjetti 2027'); $('proLead').textContent=tr('Valtion talousarvioesityksen jokainen momentti. Täällä voi selata ja hakea, mutta ei tehdä valintoja: yksittäisille momenteille ei ole VM:n vaikutusarviota.');
+  $('proQ').placeholder=tr('Hae: esim. poliisi, asumistuki, lapsilisä, 28.90.30'); $('proClose').textContent=tr('Sulje');
+  document.querySelectorAll('#proSeg button').forEach(b=>{ b.setAttribute('aria-pressed',b.dataset.prok===PRO.k); b.textContent=tr(b.dataset.prok==='M'?'Menot':'Tulot'); });
+  const chg=r=>{ const b=r[8]; if(!b||r[7]==null) return ''; const d=(r[7]-b)/Math.abs(b); if(Math.abs(d)<0.005) return `<span class="pc">${trUnits('±0 %')}</span>`; return `<span class="pc ${d>0?'up':'dn'}">${trUnits((d>0?'+':'−')+(Math.abs(d*100)>=10?Math.round(Math.abs(d*100)):Math.abs(d*100).toFixed(1).replace('.',','))+' %')}</span>`; };
+  const row=(r,path)=>`<div class="pm"><div class="pmn"><span class="pno">${r[1]}.${r[3]}.${r[5]}</span> ${esc(r[6])}${path?`<span class="pp">${esc(r[2])} › ${esc(r[4])}</span>`:''}</div><div class="pmv"><b>${trUnits(eur(r[7]))}</b>${chg(r)}</div><div class="pmx">${tr('2026')}: ${trUnits(eur(r[8]))}${r[9]?' + '+tr('lisätalousarviot')+' '+trUnits(eur(r[9])):''} · ${tr('toteutuma 2025')}: ${trUnits(eur(r[10]))} · ${(r[7]||0)/tot<0.00005?tr('alle')+' '+trUnits('0,01 %'):trUnits(pct((r[7]||0)/tot,(r[7]||0)/tot<0.01?2:1))} ${tr(PRO.k==='M'?'menoista':'tuloista')}</div></div>`;
+  const q=PRO.q.trim().toLowerCase(); let html='';
+  if(q){ const al=Object.keys(PRO_ALIAS).find(k=>q===k||(k.length>3&&q.startsWith(k))); const toks=(al?PRO_ALIAS[al]:q).split(/\s+/); const hit=R.filter(r=>{ const t=(r[1]+'.'+r[3]+'.'+r[5]+' '+r[2]+' '+r[4]+' '+r[6]).toLowerCase(); return toks.every(k=>t.includes(k)); }).sort((a,b)=>(b[7]||0)-(a[7]||0));
+    html=(al?`<p class="small">${tr('Tällä nimellä ei ole omaa momenttia. Näytetään momentti, johon se sisältyy:')} <b>${esc(PRO_ALIAS[al])}</b></p>`:'')+`<p class="small muted">${hit.length} ${tr(hit.length===1?'osuma':'osumaa')} · ${tr('yhteensä')} ${trUnits(eur(hit.reduce((a,r)=>a+(r[7]||0),0)))}</p>`+(hit.length?hit.slice(0,80).map(r=>row(r,true)).join('')+(hit.length>80?`<p class="small muted">${tr('Näytetään 80 suurinta. Tarkenna hakua.')}</p>`:''):`<p class="small">${tr('Ei osumia. Haku etsii momenttien, lukujen ja pääluokkien nimistä.')}</p>`);
+  } else { const pls=[...new Set(R.map(r=>r[1]))];
+    html=`<p class="small muted">${tr(PRO.k==='M'?'Menot yhteensä':'Tulot yhteensä')} ${trUnits(eur(tot))} · ${R.length} ${tr('momenttia')}</p>`+pls.map(pl=>{ const P=R.filter(r=>r[1]===pl), ps=P.reduce((a,r)=>a+(r[7]||0),0), ls=[...new Set(P.map(r=>r[3]))];
+      return `<details class="ppl"><summary><span><b>${pl}. ${esc(P[0][2])}</b></span><span class="num">${trUnits(eur(ps))}</span></summary><div class="pbar"><i style="width:${Math.max(0.5,ps/tot*100)}%"></i></div>${ls.map(l=>{ const L=P.filter(r=>r[3]===l), lsum=L.reduce((a,r)=>a+(r[7]||0),0); return `<div class="pl"><div class="plh"><span>${pl}.${l} ${esc(L[0][4])}</span><span class="num">${trUnits(eur(lsum))}</span></div>${L.map(r=>row(r,false)).join('')}</div>`; }).join('')}</details>`; }).join(''); }
+  $('proBody').innerHTML=html+`<p class="small muted">${tr('Lähde')}: ${tr(BUDGET.src)}. ${tr('Muutosprosentti vertaa vuoden 2026 varsinaiseen talousarvioon.')}${LANG!=='fi'?' '+tr('Momenttien nimet ovat lähteessä suomeksi.'):''}</p>`;
+}
+$('proQ').addEventListener('input',e=>{ PRO.q=e.target.value; proRender(); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!$('pro').hidden) proClose(); });
 
 </script>
 </body>
