@@ -19,25 +19,31 @@ const TOPICS = [
       aika:'Kustannus syntyy heti. Mahdollinen työllisyyshyöty tulee vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.',
       laki:'EU:n alijäämämenettely edellyttää, että kevennys katetaan muualta.',
       lahde:'Pelin laskelma VM:n yksikkötuotosta (Verokartoitus 2026, liite 1). Alennus ei ole VM:n ehdotus.' },
-    { id:'a1', mom:['11.01.01'], slide:'itax', pos:5, sl:'Hiljainen kiristys kaikille', pay:{k:'idx',v:2.5}, age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
+    { id:'a1', mom:['11.01.01'], slide:'itax', pos:3, sl:'Hiljainen kiristys kaikille', pay:{k:'idx',v:2.5}, age:'work', t:'Jätä tuloveroasteikon indeksitarkistus tekemättä vuonna 2028', y1:815, full:815, conf:2, src:'vm',
       talous:'VM:n staattinen arvio on 815 milj. €. Kun tulorajoja ei koroteta ansiotason nousun mukana, verotus kiristyy ilman, että yhtäkään prosenttia muutetaan. VM:n mukaan työn verotuksen kiristäminen heikentää työllisyyttä, mutta laajalle joukolle jaettuna maltillisen kiristyksen työllisyyshaitta jää todennäköisesti suhteellisen pieneksi.',
       ihmiset:'Osuu kaikkiin ansiotuloa saaviin; palkkatuloon enemmän kuin eläkkeisiin ja päivärahoihin. Tuloerot kapenevat VM:n mukaan hieman (Gini −0,03).',
       aika:'Tuotto syntyy heti ja jää pysyväksi. Jos tarkistus jätetään väliin useana vuonna, vaikutus kertautuu.',
       laki:'Tuloveroasteikosta säädetään joka vuosi lailla. Kansainvälisiä esteitä ei ole.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.' },
-    { id:'a6', mom:['11.01.01'], slide:'itax', pos:6, sl:'Iso kiristys kaikille', pay:{k:'pp',v:1}, age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
+    { id:'a6', mom:['11.01.01'], slide:'itax', pos:4, sl:'Iso kiristys kaikille', pay:{k:'pp',v:1}, age:'work', t:'Korota tuloveroasteikon kaikkia prosentteja yhdellä prosenttiyksiköllä', y1:1500, full:1500, conf:3, src:'vm',
       talous:'VM:n staattinen arvio on noin 1,5 mrd € (sisältää valtion, kuntien, Kelan ja seurakuntien verot). Luku ei huomioi sitä, että työnteko voi vähentyä; VM toteaa toimen heikentävän työllisyyttä mutta ei anna sille lukua.',
       ihmiset:'Osuu kaikkiin ansiotuloveroa maksaviin. Euromääräisesti eniten maksavat suurituloiset.',
       aika:'Staattinen tuotto heti. Työllisyysvaikutus syntyy vuosien kuluessa, ja sen suuruudesta tutkijat ovat erimielisiä.',
       laki:'Säädetään vuotuisella tuloveroasteikkolailla.',
       lahde:'VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.' },
-    { id:'a2', mom:['11.01.01'], slide:'itax', pos:3, sl:'Kiristys suurituloisille', age:'work', t:'Peru ylimmän marginaaliveron alennus', y1:550, full:550, conf:3, src:'calc',
+    { id:'a2', mom:['11.01.01'], slide:'itaxhi', pos:1, sl:'Kiristys suurituloisille', age:'work', t:'Peru ylimmän marginaaliveron alennus', y1:550, full:550, conf:3, src:'calc',
       talous:'Ylin marginaalivero laskettiin noin 52 %:iin vuonna 2026; budjetin mukaan alennus pienensi verotuottoa 552 milj. €. Hallitus perusteli alennusta työnteon kannustimilla. Jos korkeampi vero vähentää työntekoa tai lisää tulonmuuntoa, tuotto jää pienemmäksi.',
       ihmiset:'Kohdistuu suurituloisimpiin palkansaajiin. Vuoden 2026 ansiotuloveromuutokset kasvattivat VM:n mukaan ylimmän tulokymmenyksen tuloja 1,63 % ja alimman 0,06 %.',
       aika:'Staattinen tuotto heti. Pitkän ajan tuotosta on erimielisyyttä.',
       laki:'Säädetään vuotuisella tuloveroasteikkolailla.',
       lahde:'Talousarvioesitys 2026: alennuksen vaikutus −552 milj. € vuositasolla. Peruminen laskettu samansuuruiseksi.' },
-    { id:'a3', mom:['11.01.01'], slide:'itax', pos:4, sl:'Kiristys pieni- ja keskituloisille', age:'work', t:'Peru vuoden 2026 työtulovähennyksen korotus', y1:600, full:600, conf:2, src:'calc',
+    { id:'a9', mom:['11.01.01'], slide:'itaxlo', pos:0, sl:'Kevennys pieni- ja keskituloisille', age:'work', t:'Korota työtulovähennystä saman verran kuin vuonna 2026', y1:-600, full:-600, conf:3, src:'calc',
+      talous:'Vuoden 2026 korotus pienensi verotuottoa budjetin mukaan noin 600 milj. €. Peli olettaa samankokoisen uuden korotuksen maksavan saman verran. Alijäämä kasvaa täydellä summalla, ellei työllisyys parane.',
+      ihmiset:'Hyödyttää pieni- ja keskituloisia palkansaajia ja yrittäjiä. Ei koske eläkkeitä eikä etuuksia.',
+      aika:'Kustannus syntyy heti. Mahdollinen työllisyyshyöty tulee vuosien kuluessa, eikä peli laske sitä.',
+      laki:'EU:n alijäämämenettely edellyttää, että kevennys katetaan muualta.',
+      lahde:'Pelin laskelma talousarvioesityksen 2026 luvuista: kevennykset −505 ja −89 milj. € vuositasolla. Uusi korotus ei ole VM:n ehdotus.' },
+    { id:'a3', mom:['11.01.01'], slide:'itaxlo', pos:2, sl:'Kiristys pieni- ja keskituloisille', age:'work', t:'Peru vuoden 2026 työtulovähennyksen korotus', y1:600, full:600, conf:2, src:'calc',
       talous:'Vuonna 2026 pieni- ja keskituloisten työn verotusta kevennettiin noin 600 milj. eurolla. Peruminen kiristää työn verotusta juuri näillä tulotasoilla.',
       ihmiset:'Osuu pieni- ja keskituloisiin palkansaajiin ja yrittäjiin. Ei koske eläkkeitä eikä etuuksia.',
       aika:'Tuotto heti. Työn vastaanottamisen kannustin heikkenee.',
@@ -489,5 +495,9 @@ const AGEING = {
 const AGES = { old:['Eläkeläiset ja ikääntyneet','#b3401c'], work:['Työikäiset ja yritykset','#1f4fa3'], young:['Lapset, nuoret ja opiskelijat','#3f8f8a'], all:['Kaikki ikäryhmät','#8b98a8'] };
 const SCALE27 = [[0,0,.1264],[22700,2869.28,.19],[33600,4940.28,.3025],[41400,7299.78,.3325],[53800,11422.78,.375]];
 const PAYS = [2500,3500,5000,8000];
-const SLIDES = { itax:{ title:'Tuloveron linja', lead:'Valitse yksi linja. Ylhäällä kevennykset, alhaalla kiristykset. Jokaisella on eri painotus.', lo:'Kevennä', hi:'Kiristä', zero:'Ei muutosta', zeroTxt:'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.', n:7 } };
+const SLIDES = {
+ itax:{ title:'Tulovero: kaikki', lead:'Muuttaa koko tuloveroasteikkoa. Valitse yksi. Kaksi seuraavaa ryhmää voi valita tämän lisäksi.', zero:'Ei muutosta', zeroTxt:'Tuloveroasteikko pysyy ennallaan ja tavanomainen indeksitarkistus tehdään.', n:5 },
+ itaxlo:{ title:'Tulovero: pieni- ja keskituloiset', lead:'Työtulovähennys kohdistuu pieni- ja keskituloisten palkka- ja yrittäjätuloon. Jokainen ryhmä on laskettu erikseen, joten yhdistelmän tuotto voi poiketa summasta.', zero:'Ei muutosta', zeroTxt:'Työtulovähennys pysyy vuoden 2027 tasolla.', n:3 },
+ itaxhi:{ title:'Tulovero: suurituloiset', lead:'Ylin marginaalivero koskee suurituloisimpia palkansaajia. Kevennykselle vain suurituloisille ei ole lähdelukua, joten sitä ei voi valita.', zero:'Ei muutosta', zeroTxt:'Ylin marginaalivero pysyy vuoden 2026 alennuksen jälkeisellä tasolla.', n:2 }
+};
 if (typeof module !== 'undefined') module.exports = { TOPICS, ADVISORS, SCENES, OVERLAPS, HORRORS, CRITICS, AGEING, AGES, SCALE27, PAYS, SLIDES };

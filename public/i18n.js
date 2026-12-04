@@ -2,6 +2,15 @@
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
  'Koko budjetti':['Hela budgeten','Full budget'],
+ "Tulovero: kaikki":["Inkomstskatt: alla", "Income tax: everyone"],
+ "Muuttaa koko tuloveroasteikkoa. Valitse yksi. Kaksi seuraavaa ryhmää voi valita tämän lisäksi.":["Ändrar hela inkomstskatteskalan. Välj en. De två följande grupperna kan väljas utöver detta.", "Changes the whole income tax schedule. Choose one. The next two groups can be chosen in addition."],
+ "Tulovero: pieni- ja keskituloiset":["Inkomstskatt: låg- och medelinkomsttagare", "Income tax: low and middle earners"],
+ "Työtulovähennys kohdistuu pieni- ja keskituloisten palkka- ja yrittäjätuloon. Jokainen ryhmä on laskettu erikseen, joten yhdistelmän tuotto voi poiketa summasta.":["Arbetsinkomstavdraget gäller låg- och medelinkomsttagares löne- och företagarinkomster. Varje grupp har räknats separat, så en kombination kan ge ett annat utfall än summan.", "The earned income deduction applies to the wage and business income of low and middle earners. Each group is calculated separately, so a combination may yield something other than the sum."],
+ "Työtulovähennys pysyy vuoden 2027 tasolla.":["Arbetsinkomstavdraget ligger kvar på 2027 års nivå.", "The earned income deduction stays at its 2027 level."],
+ "Tulovero: suurituloiset":["Inkomstskatt: höginkomsttagare", "Income tax: high earners"],
+ "Ylin marginaalivero koskee suurituloisimpia palkansaajia. Kevennykselle vain suurituloisille ei ole lähdelukua, joten sitä ei voi valita.":["Den högsta marginalskatten gäller löntagarna med de högsta inkomsterna. Det finns ingen källsiffra för en lättnad enbart för höginkomsttagare, så den kan inte väljas.", "The top marginal rate applies to the highest-paid employees. There is no sourced figure for a cut for high earners only, so it cannot be chosen."],
+ "Ylin marginaalivero pysyy vuoden 2026 alennuksen jälkeisellä tasolla.":["Den högsta marginalskatten ligger kvar på nivån efter sänkningen 2026.", "The top marginal rate stays at its level after the 2026 cut."],
+ "Kevennys pieni- ja keskituloisille":["Lättnad för låg- och medelinkomsttagare", "Cut for low and middle earners"],
  "Tutki koko budjettia":["Utforska hela budgeten", "Explore the full budget"],
  "Valtion budjetin jokainen 520 momentista summineen ja perusteluineen. Haku löytää esimerkiksi lapsilisän, oopperan tai hävittäjät. Täällä ei tehdä valintoja.":["Vart och ett av statsbudgetens 520 moment med belopp och motiveringar. Sökningen hittar till exempel barnbidraget, operan eller jaktplanen. Här gör du inga val.", "Each of the 520 items in the state budget, with amounts and explanatory texts. The search finds things like child benefit, the opera or fighter jets. No choices are made here."],
  "Avaa koko budjetti":["Öppna hela budgeten", "Open the full budget"],

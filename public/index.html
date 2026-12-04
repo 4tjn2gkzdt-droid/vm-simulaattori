@@ -678,7 +678,7 @@ function fundBox(){
     <p class="small muted">${S.kanav?'Säästö lasketaan nyt tavoitteeseen ja velkakäyrään.':'Säästö näkyy nyt vain tällä rivillä.'}</p></div>`;
 }
 function slideHTML(t){
-  const groups=[...new Set(t.cards.filter(c=>c.slide).map(c=>c.slide))];
+  const groups=Object.keys(SLIDES).filter(g=>t.cards.some(c=>c.slide===g));
   return groups.map(g=>{ const G=SLIDES[g], cs=t.cards.filter(c=>c.slide===g), cur=cs.find(c=>S.picked.has(c.id));
     const opt=(i,c)=>`<button type="button" class="slopt ${(c?cur===c:!cur)?'on':''}" data-slopt="${g}:${i}" role="radio" aria-checked="${c?cur===c:!cur}"><span class="dot"></span><span class="lab">${c?c.sl:G.zero}</span><span class="amt ${c?(c.full>0?'gain':'cost'):'zero'}">${c?fmtM(c.full):'±0 €'}</span></button>`;
     return `<div class="card slidebox ${cur?'on':''}"><h3>${G.title}</h3><p class="small muted">${G.lead}</p>

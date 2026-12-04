@@ -72,5 +72,9 @@ Huom: velka tarkoittaa tässä **valtionvelkaa**. Julkisyhteisöjen velka (EU:n 
 
 - **Momenttien luvut:** talousarvioesityksen 2027 avoin data (budjetti.vm.fi, ladattu 3.12.2026). 520 momenttia, tiedosto `public/budget.js`.
 - **Päätös- ja selvitysosat:** haettu 3.12.2026 budjetti.vm.fi:n talousarvioesityksen sivuilta kaikille 429 menomomentille, tiedosto `public/budget-text.js`. Tekstit ovat lähteen sanamuodossa ja vain suomeksi. Tulomomenttien tekstejä ei ole haettu.
-- **Korttien linkit momentteihin:** 45 kortilla on linkki momenttiin, johon valinta kohdistuu. Lapsilisän, takuueläkkeen, opintorahan ja maatalouden kansallisen CAP-rahoituksen kytkennät on tarkistettu päätösosista, muut momentin nimestä. Sote-palveluja koskevat kortit osoittavat hyvinvointialueiden yleiskatteiseen rahoitukseen, mikä on pelin oma tulkinta.
+- **Korttien linkit momentteihin:** 46 kortilla on linkki momenttiin, johon valinta kohdistuu. Lapsilisän, takuueläkkeen, opintorahan ja maatalouden kansallisen CAP-rahoituksen kytkennät on tarkistettu päätösosista, muut momentin nimestä. Sote-palveluja koskevat kortit osoittavat hyvinvointialueiden yleiskatteiseen rahoitukseen, mikä on pelin oma tulkinta.
 - Aineisto on hallituksen esitys. Eduskunnan tekemät muutokset eivät ole mukana.
+
+## Tuloveron kolme ryhmää
+
+Tulovero valitaan kolmessa ryhmässä: kaikki, pieni- ja keskituloiset sekä suurituloiset. Jokaisesta voi valita yhden vaihtoehdon, ja ryhmät lasketaan yhteen. Luvut on laskettu lähteissä erikseen, joten yhdistelmän todellinen tuotto voi poiketa summasta. Pieni- ja keskituloisten kevennys (−600 milj. €) on pelin oma laskelma: se olettaa, että vuoden 2026 työtulovähennyksen korotuksen toistaminen maksaa saman verran kuin alkuperäinen korotus talousarvioesityksen 2026 mukaan. Kevennystä vain suurituloisille ei ole, koska sille ei ole lähdelukua.
