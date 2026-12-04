@@ -72,5 +72,5 @@ Huom: velka tarkoittaa tässä **valtionvelkaa**. Julkisyhteisöjen velka (EU:n 
 
 - **Momenttien luvut:** talousarvioesityksen 2027 avoin data (budjetti.vm.fi, ladattu 3.12.2026). 520 momenttia, tiedosto `public/budget.js`.
 - **Päätös- ja selvitysosat:** haettu 3.12.2026 budjetti.vm.fi:n talousarvioesityksen sivuilta kaikille 429 menomomentille, tiedosto `public/budget-text.js`. Tekstit ovat lähteen sanamuodossa ja vain suomeksi. Tulomomenttien tekstejä ei ole haettu.
-- **Korttien linkit momentteihin:** 44 kortilla on linkki momenttiin, johon valinta kohdistuu. Lapsilisän, takuueläkkeen, opintorahan ja maatalouden kansallisen CAP-rahoituksen kytkennät on tarkistettu päätösosista, muut momentin nimestä. Sote-palveluja koskevat kortit osoittavat hyvinvointialueiden yleiskatteiseen rahoitukseen, mikä on pelin oma tulkinta.
+- **Korttien linkit momentteihin:** 45 kortilla on linkki momenttiin, johon valinta kohdistuu. Lapsilisän, takuueläkkeen, opintorahan ja maatalouden kansallisen CAP-rahoituksen kytkennät on tarkistettu päätösosista, muut momentin nimestä. Sote-palveluja koskevat kortit osoittavat hyvinvointialueiden yleiskatteiseen rahoitukseen, mikä on pelin oma tulkinta.
 - Aineisto on hallituksen esitys. Eduskunnan tekemät muutokset eivät ole mukana.

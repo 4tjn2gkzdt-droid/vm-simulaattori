@@ -336,7 +336,7 @@ const TOPICS = [
       lahde:'Laskettu VM:n yksikköhinnasta (0,1 %-yks. ≈ 0,32 mrd €).' }
    ]},
  { id:'tuet', name:'Tuet, kunnat ja kehitysyhteistyö', kind:'Menot',
-   lede:'Tähän on koottu pienempiä eriä, joita julkisessa keskustelussa usein tarjotaan ratkaisuksi. Mittakaava kannattaa katsoa tarkkaan: yksikään näistä ei yksin ratkaise tavoitetta.',
+   lede:'Tähän on koottu pienempiä eriä, joita julkisessa keskustelussa usein tarjotaan ratkaisuksi. Mittakaava kannattaa katsoa tarkkaan: yksikään näistä ei yksin ratkaise tavoitetta. Suorat yritystuet ovat tässä. Yritysten verotuet, kuten dieselin alempi vero, ovat verokorteissa.',
    scale:{v:5800,of:92500,txt:'Kuntien valtionavut 5,8 mrd € = 6 % valtion menoista'},
    cards:[
     { id:'u3', mom:['28.90.30'], t:'Jäädytä kuntien valtionosuuksien indeksikorotukset vaalikaudeksi', y1:190, full:690, conf:3, src:'vm',
@@ -358,6 +358,16 @@ const TOPICS = [
       talous:'VM:n esimerkkisarja: vähennys 15 % vuonna 2028, 30 % vuonna 2029 ja 50 % vuodesta 2030, jolloin säästö on 160 milj. €. Määräraha on pääosin pohjoista tukea. Koko tuen lakkauttaminen olisi 350 milj. €.',
       ihmiset:'Osuu Keski- ja Pohjois-Suomen tiloihin; nopeuttaa rakennemuutosta.',
       lahde:MRK+', luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).' },
+    { id:'u7', t:'Leikkaa suoria yritystukia 30 prosenttia', y1:84, full:89, conf:2, src:'vm',
+      talous:'VM:n arvio: 84 milj. € vuonna 2028 ja 89 milj. € vuonna 2031. Säästö kasvaa 214 milj. euroon vuoteen 2035 mennessä, koska T&K-rahoituslaki suojaa Business Finlandin avustuksia vuoteen 2030 asti.',
+      ihmiset:'Suurimmat suorat yritystuet liittyvät VM:n mukaan tutkimukseen ja kehitykseen, vähähiilistymiseen ja merenkulkuun. Maatalouden tuet eivät kuulu tähän lukuun.',
+      aika:'Osa määrärahoista on sidottu aiempiin päätöksiin, joten leikkaus toteutuu viiveellä.',
+      lahde:MRK+', luku 1.3 ja Excel-liite (tarkistettu 4.12.2026).' },
+    { id:'u8', mom:['31.20.43'], t:'Rajaa laivojen palveluhenkilökunta pois varustamotuesta', y1:45, full:45, conf:2, src:'vm',
+      talous:'VM:n arvio: 45 milj. € vuodessa. Merenkulun miehistötuki on noin 100 milj. € vuodessa, ja siitä noin 45 % kohdistuu ravintola-, hotelli- ja myymälähenkilökuntaan.',
+      ihmiset:'VM:n mukaan heikentäisi todennäköisesti Suomen lipun kilpailukykyä ja johtaisi ulosliputuksiin ja merenkulkijoiden työpaikkojen menetyksiin.',
+      laki:'Vaatii meriliikenteen alusten kilpailukykyä koskevan lain (1277/2007) muuttamista.',
+      lahde:MRK+', luku 1.3 ja Excel-liite (tarkistettu 4.12.2026).' },
     { id:'u6', mom:['26.10.01'], more:true, t:'Vähennä 400 poliisin henkilötyövuotta', y1:9, full:35, conf:2, src:'vm', staff:-400,
       talous:'VM:n arvio: 35 milj. € vuodesta 2031, kun vähennys on 100 henkilötyövuotta vuodessa.',
       laki:'Lakisääteiset vaatimukset ja poliisitoiminnan vähimmäistaso rajaavat.',
@@ -447,7 +457,9 @@ const OVERLAPS = [
  { a:'a2', b:'a6', cut:0, txt:'Ylin marginaalivero nousee kahdesta suunnasta. Mitä korkeampi se on, sitä epävarmempi on staattinen tuottoarvio.' },
  { a:'k1', b:'k2', cut:0, txt:'Molemmat nostavat kuluttajahintoja ja sitä kautta indeksisidonnaisia etuuksia. VM:n nettoluvut on laskettu kummallekin erikseen.' },
  { a:'k2', b:'k3', cut:0, txt:'Molemmat nostavat kuluttajahintoja ja sitä kautta indeksisidonnaisia etuuksia. VM:n nettoluvut on laskettu kummallekin erikseen.' },
- { a:'u3', b:'o3', cut:0, txt:'Varhaiskasvatusmaksut menevät kunnille. Jos kuntien valtionosuudet jäädytetään samalla, maksutulo paikkaa kuntien aukkoa eikä ole puhdasta lisäsäästöä.' }
+ { a:'u3', b:'o3', cut:0, txt:'Varhaiskasvatusmaksut menevät kunnille. Jos kuntien valtionosuudet jäädytetään samalla, maksutulo paikkaa kuntien aukkoa eikä ole puhdasta lisäsäästöä.' },
+ { a:'u7', b:'h3', cut:0, txt:'Jos T&K-rahoituslaki kumotaan, yritystukien leikkaus ulottuu VM:n mukaan heti myös Business Finlandin avustuksiin: 182 milj. € vuonna 2031 eikä 89 milj. €. Peli laskee pienemmällä luvulla.' },
+ { a:'u7', b:'h4', cut:0, txt:'Jos T&K-rahoituslaki kumotaan, yritystukien leikkaus ulottuu VM:n mukaan heti myös Business Finlandin avustuksiin: 182 milj. € vuonna 2031 eikä 89 milj. €. Peli laskee pienemmällä luvulla.' }
 ];
 const HORRORS = {
  ext:{ name:'Maailma kaatuu päälle', kind:'Ulkoinen sokki', scene:'hext', opt:{ shock:{year:2029,g:-0.04}, rAdd:0.015 },

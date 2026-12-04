@@ -156,9 +156,9 @@ Object.assign(L_CONTENT, {
 "Stöd, kommuner och utvecklingssamarbete",
 "Subsidies, municipalities and development aid"
 ],
-"Tähän on koottu pienempiä eriä, joita julkisessa keskustelussa usein tarjotaan ratkaisuksi. Mittakaava kannattaa katsoa tarkkaan: yksikään näistä ei yksin ratkaise tavoitetta.": [
-"Här finns mindre poster som ofta förs fram som lösningar i den offentliga debatten. Titta noga på skalan: ingen av dem löser ensam målet.",
-"Collected here are smaller items often offered as the answer in public debate. Look closely at the scale: none of them meets the target on its own."
+"Tähän on koottu pienempiä eriä, joita julkisessa keskustelussa usein tarjotaan ratkaisuksi. Mittakaava kannattaa katsoa tarkkaan: yksikään näistä ei yksin ratkaise tavoitetta. Suorat yritystuet ovat tässä. Yritysten verotuet, kuten dieselin alempi vero, ovat verokorteissa.": [
+"Här finns mindre poster som ofta förs fram som lösningar i den offentliga debatten. Titta noga på skalan: ingen av dem löser ensam målet. De direkta företagsstöden finns här. Skattestöden till företag, till exempel den lägre dieselskatten, finns bland skattekorten.",
+"Collected here are smaller items often offered as the answer in public debate. Look closely at the scale: none of them meets the target on its own. Direct business subsidies are here. Tax subsidies to business, such as the lower diesel tax, are among the tax cards."
 ],
 "Kuntien valtionavut 5,8 mrd € = 6 % valtion menoista": [
 "Statsbidrag till kommunerna 5,8 md € = 6 % av statens utgifter",
@@ -1756,124 +1756,164 @@ Object.assign(L_CONTENT, {
 "Linjens pris: de arbetspensioner som betalas ut blir cirka 8 % mindre i reala termer.",
 "The price of this line: earnings-related pensions in payment end up about 8% lower in real terms."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
+"Leikkaa suoria yritystukia 30 prosenttia": [
+"Skär ned de direkta företagsstöden med 30 procent",
+"Cut direct business subsidies by 30 per cent"
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.17.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.17.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.17."
+"VM:n arvio: 84 milj. € vuonna 2028 ja 89 milj. € vuonna 2031. Säästö kasvaa 214 milj. euroon vuoteen 2035 mennessä, koska T&K-rahoituslaki suojaa Business Finlandin avustuksia vuoteen 2030 asti.": [
+"FM:s uppskattning: 84 mn € år 2028 och 89 mn € år 2031. Besparingen växer till 214 mn € fram till 2035, eftersom FoU-finansieringslagen skyddar Business Finlands understöd till och med 2030.",
+"Ministry estimate: €84m in 2028 and €89m in 2031. The saving grows to €214m by 2035, because the R&D Funding Act protects Business Finland grants until 2030."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
+"Suurimmat suorat yritystuet liittyvät VM:n mukaan tutkimukseen ja kehitykseen, vähähiilistymiseen ja merenkulkuun. Maatalouden tuet eivät kuulu tähän lukuun.": [
+"Enligt FM gäller de största direkta företagsstöden forskning och utveckling, minskade utsläpp och sjöfart. Jordbruksstöden ingår inte i den här siffran.",
+"According to the Ministry the largest direct business subsidies go to research and development, decarbonisation and shipping. Agricultural support is not included in this figure."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
+"Osa määrärahoista on sidottu aiempiin päätöksiin, joten leikkaus toteutuu viiveellä.": [
+"En del av anslagen är bundna av tidigare beslut, så nedskärningen genomförs med fördröjning.",
+"Part of the appropriations is tied up by earlier decisions, so the cut takes effect with a delay."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.3 ja Excel-liite (tarkistettu 4.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.3 och Excel-bilagan (kontrollerad 4.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.3 and the Excel annex (checked 4 December 2026)."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
+"Rajaa laivojen palveluhenkilökunta pois varustamotuesta": [
+"Lämna fartygens servicepersonal utanför rederistödet",
+"Exclude ships' service staff from the shipping company subsidy"
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+"VM:n arvio: 45 milj. € vuodessa. Merenkulun miehistötuki on noin 100 milj. € vuodessa, ja siitä noin 45 % kohdistuu ravintola-, hotelli- ja myymälähenkilökuntaan.": [
+"FM:s uppskattning: 45 mn € per år. Sjöfartens bemanningsstöd är cirka 100 mn € per år, och cirka 45 % av det gäller restaurang-, hotell- och butikspersonal.",
+"Ministry estimate: €45m a year. The crew subsidy for shipping is about €100m a year, and about 45% of it goes to restaurant, hotel and shop staff."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+"VM:n mukaan heikentäisi todennäköisesti Suomen lipun kilpailukykyä ja johtaisi ulosliputuksiin ja merenkulkijoiden työpaikkojen menetyksiin.": [
+"Enligt FM skulle det sannolikt försvaga den finska flaggans konkurrenskraft och leda till utflaggningar och förlorade arbetsplatser för sjöfolk.",
+"According to the Ministry this would probably weaken the competitiveness of the Finnish flag and lead to ships flagging out and seafarers losing jobs."
 ],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
+"Vaatii meriliikenteen alusten kilpailukykyä koskevan lain (1277/2007) muuttamista.": [
+"Kräver en ändring av lagen om förbättrande av konkurrenskraften för fartyg som används för sjötransport (1277/2007).",
+"Requires amending the Act on improving the competitiveness of vessels used in maritime transport (1277/2007)."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
+"Jos T&K-rahoituslaki kumotaan, yritystukien leikkaus ulottuu VM:n mukaan heti myös Business Finlandin avustuksiin: 182 milj. € vuonna 2031 eikä 89 milj. €. Peli laskee pienemmällä luvulla.": [
+"Om FoU-finansieringslagen upphävs gäller nedskärningen av företagsstöden enligt FM genast också Business Finlands understöd: 182 mn € år 2031 i stället för 89 mn €. Spelet räknar med den mindre siffran.",
+"If the R&D Funding Act is repealed, the Ministry says the cut in business subsidies applies to Business Finland grants straight away: €182m in 2031 instead of €89m. The game uses the smaller figure."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.4.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.4.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.4."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
-],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.10.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
-],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.5.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.5.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.5."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.7."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.12.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.12.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.12."
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.1.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.1.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.1."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.17.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.17.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.17."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.4 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.4 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.4 and the Excel annex (checked 3 December 2026)."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.9.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.9.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.9."
 ],
-"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
-"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
-"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
-],
-"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
-"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
-"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
-],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.20 ja Excel-liite (tarkistettu 3.12.2026).": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.20 och Excel-bilagan (kontrollerad 3.12.2026).",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.20 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 2.10.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 2.10.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 2.10."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 3.3.2 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 3.3.2 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 3.3.2 and annex 1."
 ],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 6.": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 6.",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 6."
 ],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.14.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.14.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.14."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 6.3 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 6.3 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 6.3 and annex 1."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.2.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.2.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.2."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.8 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.8 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.8 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.25 ja 6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.25 och 6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.25 and 6."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.13.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.13.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.13."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.12.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.12.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.12."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 5.9 ja Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 5.9 och Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 5.9 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.6.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.6.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.6."
+],
 "VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11 ja Excel-liite (tarkistettu 3.12.2026).": [
 "FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11 och Excel-bilagan (kontrollerad 3.12.2026).",
 "Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 4.7.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 4.7.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 4.7."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, The Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 1.11.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 1.11.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 1.11."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.19.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.19.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.19."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luvut 3.20 ja 6 sekä Excel-liite (tarkistettu 3.12.2026).": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitlen 3.20 och 6 samt Excel-bilagan (kontrollerad 3.12.2026).",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapters 3.20 and 6 and the Excel annex (checked 3 December 2026)."
+],
+"VM: Julkisen talouden meno- ja rakennekartoitus 26.10.2026, luku 3.21.": [
+"FM: Utgifts- och strukturkartläggning av de offentliga finanserna 26.10.2026, kapitel 3.21.",
+"Ministry of Finance: Spending and structural review of public finances, 26 October 2026, chapter 3.21."
+],
+"VM: Verokartoitus 2026 (julkaisuja 2026:48), luku 8 ja liite 1.": [
+"FM: Skattekartläggning 2026 (publikationer 2026:48), kapitel 8 och bilaga 1.",
+"Ministry of Finance: Tax review 2026 (publications 2026:48), chapter 8 and annex 1."
 ]
 });
