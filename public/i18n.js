@@ -2,6 +2,11 @@
    Sisältökäännökset (kortit, aiheet, apurit) lisätään L_CONTENT-tauluun erässä 2. */
 const L_UI = {
  'Koko budjetti':['Hela budgeten','Full budget'],
+ "Tutki koko budjettia":["Utforska hela budgeten", "Explore the full budget"],
+ "Valtion budjetin jokainen 520 momentista summineen ja perusteluineen. Haku löytää esimerkiksi lapsilisän, oopperan tai hävittäjät. Täällä ei tehdä valintoja.":["Vart och ett av statsbudgetens 520 moment med belopp och motiveringar. Sökningen hittar till exempel barnbidraget, operan eller jaktplanen. Här gör du inga val.", "Each of the 520 items in the state budget, with amounts and explanatory texts. The search finds things like child benefit, the opera or fighter jets. No choices are made here."],
+ "Avaa koko budjetti":["Öppna hela budgeten", "Open the full budget"],
+ "Etkö löytänyt etsimääsi?":["Hittade du inte det du sökte?", "Didn't find what you were looking for?"],
+ "Hae koko budjetista":["Sök i hela budgeten", "Search the full budget"],
  "Valtion talousarvioesityksen jokainen momentti ja menomomenttien perustelut. Täällä voi selata ja hakea, mutta ei tehdä valintoja: yksittäisille momenteille ei ole VM:n vaikutusarviota.":["Varje moment i statens budgetproposition och motiveringarna till utgiftsmomenten. Här kan du bläddra och söka men inte göra val: för enskilda moment finns ingen konsekvensbedömning från FM.", "Every item in the central government budget proposal, with the explanatory texts for spending items. You can browse and search here but not make choices: there is no Ministry impact estimate for individual items."],
  "Hae: esim. lapsilisä, hävittäjä, ooppera, 28.90.30":["Sök på finska: t.ex. lapsilisä, hävittäjä, ooppera, 28.90.30", "Search in Finnish: e.g. lapsilisä, hävittäjä, ooppera, 28.90.30"],
  "Mihin raha käytetään":["Vad pengarna används till", "What the money is for"],
@@ -259,6 +264,7 @@ const L_UI = {
 const L_CONTENT = {};
 /* Säännöt: [regex, sv, en]; $1.. korvataan ryhmillä, {1} käännetään ensin tr():llä. */
 const L_RULES = [
+ [/^Näytä (\d+) vaihtoehtoa lisää$/, 'Visa $1 alternativ till', 'Show $1 more options'],
  [/^Valintasi yhteensä (.+) mrd €$/, 'Dina val totalt $1 md €', 'Your choices total €$1bn'],
  [/^Päätöksesi vahvistavat julkista taloutta (.+) mrd eurolla vuoteen 2031 mennessä\. Kun korttien haarukat lasketaan yhteen, tulos on (.+) mrd €\.$/, 'Dina beslut stärker de offentliga finanserna med $1 md euro fram till 2031. När kortens intervall läggs ihop blir resultatet $2 md €.', 'Your decisions strengthen public finances by €$1bn by 2031. Adding up the ranges on the cards gives €$2bn.'],
  [/^Tulopuolen toimet (.+) ja menopuolen toimet (.+) milj\. € vuoden 2031 tasossa\.$/, 'Åtgärder på inkomstsidan $1 och på utgiftssidan $2 mn € på 2031 års nivå.', 'Revenue measures $1 and spending measures $2 € million at the 2031 level.'],

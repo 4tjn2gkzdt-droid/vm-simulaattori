@@ -133,7 +133,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 .vbody{font-size:.94rem;max-width:62ch}
 .note{background:var(--warn-soft);border-left:4px solid var(--warn);padding:10px 12px;border-radius:4px;font-size:.88rem}
 .navrow{display:flex;justify-content:space-between;gap:10px}
-.navrow .btn{min-width:0;flex:1 1 0;white-space:normal;overflow-wrap:break-word}
+.navrow .btn{hyphens:auto;-webkit-hyphens:auto;min-width:0;flex:1 1 0;white-space:normal;overflow-wrap:break-word}
 
 /* Debt panel */
 .chart{width:100%;height:auto;display:block}
@@ -367,6 +367,12 @@ details.bg[open]{display:flex;flex-direction:column;gap:14px}
       <div class="advs" id="advs"></div>
     </div>
 
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <h3>Tutki koko budjettia</h3>
+      <p class="muted small">Valtion budjetin jokainen 520 momentista summineen ja perusteluineen. Haku löytää esimerkiksi lapsilisän, oopperan tai hävittäjät. Täällä ei tehdä valintoja.</p>
+      <div><button class="btn ghost" type="button" data-pro="1" style="width:100%">Avaa koko budjetti</button></div>
+    </div>
+
     <label class="switch small"><input type="checkbox" id="sceneChk" checked>Näytä välikohtaukset</label>
     <details class="box info bg">
       <summary><b>Taustaa: mihin rahat menevät ja miksi menot kasvavat</b></summary>
@@ -410,6 +416,7 @@ details.bg[open]{display:flex;flex-direction:column;gap:14px}
     <div id="tInfo"></div>
     <div class="cards" id="cards"></div>
     <div id="tFund"></div>
+    <p class="small muted" style="margin:0">Etkö löytänyt etsimääsi? <button type="button" class="momlink" data-pro="1" style="display:inline;padding:0">Hae koko budjetista</button></p>
     <div class="navrow"><button class="btn ghost" type="button" id="prevBtn">Edellinen</button><button class="btn primary" type="button" id="nextBtn">Seuraava</button></div>
   </section>
 
